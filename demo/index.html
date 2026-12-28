@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web &amp; motion · Akshit Tiwari</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ee;color:#222921;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1140px,92%);margin:3rem auto}
+header,footer{display:flex;gap:1rem;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+h1{font:normal clamp(2.4rem,6vw,5.2rem)/1 Georgia,serif;letter-spacing:-.055em;margin:.3em 0}
+a{color:inherit;text-underline-offset:.2em}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:24px 0}
+article{background:#fff;border:1px solid #d9dacf;border-radius:16px;overflow:hidden}
+h2{font:600 15px system-ui;margin:0;padding:16px 20px;display:flex;justify-content:space-between}
+h2 a,footer,header a{font:13px ui-monospace,monospace}
+.stage{display:grid;place-items:center;isolation:isolate;height:210px;position:relative;overflow:hidden;background:#edf0e6}
+.stage>svg{max-width:90%;max-height:175px}
+button{border:none;border-radius:10px;padding:14px 20px;font:600 16px system-ui;background:#253b34;color:white;cursor:pointer}
+#foil{background:#224a5a;color:white;padding:40px;width:75%;text-align:center;border-radius:14px;font:italic 28px Georgia,serif}
+#note{font:italic 30px Georgia,serif}
+#room{text-align:center;max-width:240px}
+</style>
+<!-- imports -->
+<main>
+<header><h1>Web &amp; motion</h1><a href="https://akshittiwari.cv">Akshit Tiwari ↗</a></header>
+<p>Move over the foil, trigger the confetti or open a library’s playground. Presence connects only when you choose to join.</p>
+<div id="grid"></div>
+<footer><span id="result" role="status">Loading examples…</span><a href="https://akshittiwari.cv/open-source">Explore the collection ↗</a></footer>
+</main>
+<script type="module" src="/demo/examples.mjs"></script>
+</html>

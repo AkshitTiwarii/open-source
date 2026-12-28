@@ -1,0 +1,60 @@
+# Akshit Tiwari · Open source
+
+> Akshit Tiwari (@akshittiwarii) maintains this index of 12 web libraries, four agent and research projects, and three systems experiments. Use each project’s own repository for releases and issues.
+
+Use [catalog.json](./catalog.json) for exact package versions, entry points, source availability and Pocket Worlds checksums. A source marked unconfirmed did not resolve publicly. Prefer its linked demo, package or release. Never derive a package name from a display name.
+
+Run `npm run catalog` to list project IDs or `node scripts/catalog.mjs chartcoal` for JSON. In a clean checkout with Node 22+ and npm, `npm run setup` installs the web collection and checks it. Run `npm run demo` for the local gallery. Use each installed package’s llms.txt for API details.
+
+## Start here
+
+- [Author and portfolio](https://akshittiwari.cv) — Akshit Tiwari.
+- [GitHub](https://github.com/AkshitTiwarii) — project owner.
+- [X](https://x.com/akshittiwarii) — @akshittiwarii.
+- [Instructions](./AGENTS.md) — setup, selection and verification.
+- [Setup prompt](./SETUP-PROMPT.md) — one prompt for a clean checkout.
+- [Examples](./demo/examples.mjs) — working browser imports and cleanup.
+
+## Web and motion
+
+- [Pocket Worlds](https://pocketworlds.akshittiwari.cv) — Mount a miniature landscape in a header or footer. [worlds.mjs](https://raw.githubusercontent.com/AkshitTiwarii/pocket-worlds/10fdaa3413013f4416bca83afc530aec8b6bea41/worlds.mjs) · [railway.mjs](https://raw.githubusercontent.com/AkshitTiwarii/pocket-worlds/10fdaa3413013f4416bca83afc530aec8b6bea41/railway.mjs) · [cinema.mjs](https://raw.githubusercontent.com/AkshitTiwarii/pocket-worlds/10fdaa3413013f4416bca83afc530aec8b6bea41/cinema.mjs) · [Source Repo](https://github.com/AkshitTiwarii/pocket-worlds)
+- [Presence](https://presence.akshittiwari.cv) — Add shared cursors, reactions and drawing to a page. [`npm install presence-room`](https://www.npmjs.com/package/presence-room) · [Source Repo](https://github.com/AkshitTiwarii/presence-room)
+- [Blinkkin](https://blinkkin.akshittiwari.cv) — Generate a stateful SVG avatar from a seed. [`npm install blinkkin`](https://www.npmjs.com/package/blinkkin) · [Source Repo](https://github.com/AkshitTiwarii/blinkkin)
+- [Doodlekit](https://doodlekit.akshittiwari.cv) — Draw stickers in crayon, ink, marker or pencil. [`npm install @akshittiwari/doodlekit`](https://www.npmjs.com/package/@akshittiwari/doodlekit) · Unconfirmed source path `https://github.com/AkshitTiwarii/doodlekit`
+- [Holofoil](https://holofoil.akshittiwari.cv) — Tilt a foil finish toward the pointer. [`npm install holofoil`](https://www.npmjs.com/package/holofoil) · [Source Repo](https://github.com/AkshitTiwarii/holofoil)
+- [Partenza](https://partenza.akshittiwari.cv) — Render split-flap boards, flip clocks and LED displays. [`npm install partenza`](https://www.npmjs.com/package/partenza) · [Source Repo](https://github.com/AkshitTiwarii/partenza)
+- [Penned](https://penned.akshittiwari.cv) — Animate an underline, circle or highlight on live text. [`npm install penned`](https://www.npmjs.com/package/penned) · [Source Repo](https://github.com/AkshitTiwarii/penned)
+- [Chartcoal](https://chartcoal.akshittiwari.cv) — Turn data into hand-drawn SVG charts. [`npm install chartcoal`](https://www.npmjs.com/package/chartcoal) · [Source Repo](https://github.com/AkshitTiwarii/chartcoal)
+- [Keyart](https://keyart.akshittiwari.cv) — Generate repeatable cover art from a title. [`npm install @akshittiwari/keyart`](https://www.npmjs.com/package/@akshittiwari/keyart) · [Source Repo](https://github.com/AkshitTiwarii/keyart)
+- [Lunetta](https://lunetta.akshittiwari.cv) — Frame screenshots in SVG phones, laptops and browsers. [`npm install lunetta`](https://www.npmjs.com/package/lunetta) · [Source Repo](https://github.com/AkshitTiwarii/lunetta)
+- [Decoupage](https://decoupage.akshittiwari.cv) — Compose paper notes, tape and stamps as custom elements. [`npm install decoupage`](https://www.npmjs.com/package/decoupage) · [Source Repo](https://github.com/AkshitTiwarii/decoupage)
+- [Toran](https://toran.akshittiwari.cv) — Schedule seasonal decorations or trigger a scene on demand. [`npm install @akshittiwari/toran`](https://www.npmjs.com/package/@akshittiwari/toran) · [Source Repo](https://github.com/AkshitTiwarii/toran)
+
+## Agent tools and research
+
+- [Countersign](https://countersign.cv) — An action firewall evaluates agent commands against policy, requests approval for risky actions and records decisions. No npm install listed · [Source Repo](https://github.com/AkshitTiwarii/countersign)
+- [Keel](https://keel.akshittiwari.cv) — A company framework for coding agents. Plain files hold goals, ranked missions and evidence for each stage. [`npm install keel-ceo`](https://www.npmjs.com/package/keel-ceo) · [Source Repo](https://github.com/AkshitTiwarii/keel)
+- [Mantle](https://mantle.akshittiwari.me) — Search 47,000+ skills, MCP connectors and plugins. Check an agent workspace for configuration problems. No npm install listed · [Source Repo](https://github.com/AkshitTiwarii/mantle)
+- [Kshitij Labs](https://kshitij.akshittiwari.cv) — Lekha turns GST invoice photos into checked JSON. GST-Invoice-Bench measures field extraction and reconciliation. No npm install listed · Unconfirmed source path `https://github.com/AkshitTiwarii/kshitij-labs`
+
+## Systems and experiments
+
+- [ThinAir](https://thinair.akshittiwari.cv/app) — A browser modem sends files from speaker to microphone without Wi-Fi. Workers decode frames and verify the received file with SHA-256. No npm install listed · Unconfirmed source path `https://github.com/AkshitTiwarii/ThinAir`
+- [Wisp](https://wisp.akshittiwari.cv) — A desktop companion for Windows and macOS. A Tauri 2 Rust core manages state and opens web views on demand. No npm install listed · Unconfirmed source path `https://github.com/AkshitTiwarii/wisp` · [Downloads](https://github.com/AkshitTiwarii/wisp-releases/releases/latest)
+- [CAD Harness](https://cadharness.akshittiwari.cv) — Measure AI-generated build123d parts with OpenCascade. Check holes, dimensions and volume before exporting STEP or STL. No npm install listed · Unconfirmed source path `https://github.com/AkshitTiwarii/cad-harness`
+
+## Doodlekit companions
+
+- [doodlekit-react](https://www.npmjs.com/package/doodlekit-react) — React component. `npm install doodlekit-react`. Same [playground](https://doodlekit.akshittiwari.cv) and source status as Doodlekit core.
+- [doodlekit-vue](https://www.npmjs.com/package/doodlekit-vue) — Vue 3 component. `npm install doodlekit-vue`. Same [playground](https://doodlekit.akshittiwari.cv) and source status as Doodlekit core.
+- [doodlekit-svelte](https://www.npmjs.com/package/doodlekit-svelte) — Svelte component. `npm install doodlekit-svelte`. Same [playground](https://doodlekit.akshittiwari.cv) and source status as Doodlekit core.
+- [doodlekit-element](https://www.npmjs.com/package/doodlekit-element) — Custom element. `npm install doodlekit-element`. Same [playground](https://doodlekit.akshittiwari.cv) and source status as Doodlekit core.
+- [doodlekit-peel](https://www.npmjs.com/package/doodlekit-peel) — Peel and drop interactions. `npm install doodlekit-peel`. Same [playground](https://doodlekit.akshittiwari.cv) and source status as Doodlekit core.
+- [doodlekit-cli](https://www.npmjs.com/package/doodlekit-cli) — SVG and Lottie files. `npm install doodlekit-cli`. Same [playground](https://doodlekit.akshittiwari.cv) and source status as Doodlekit core.
+- [doodlekit-mcp](https://www.npmjs.com/package/doodlekit-mcp) — MCP server. `npm install doodlekit-mcp`. Same [playground](https://doodlekit.akshittiwari.cv) and source status as Doodlekit core.
+
+## Optional
+
+- [Contributing](./CONTRIBUTING.md) — corrections to the index.
+- [GitHub Sponsors](https://github.com/sponsors/AkshitTiwarii) — support Akshit Tiwari.
+- [Buy Me a Coffee](https://buymeacoffee.com/akshittiwarii) — one-time support.
