@@ -22,7 +22,7 @@ for (const item of projects) {
   }
   assert.equal(new URL(item.live).protocol, 'https:');
   assert.equal(new URL(item.repository).host, 'github.com');
-  assert.ok(['public', 'unconfirmed'].includes(item.sourceStatus));
+  assert.ok(['public', 'private'].includes(item.sourceStatus));
 }
 for (const mod of pocket.modules) {
   const file = '.local/' + mod.file;

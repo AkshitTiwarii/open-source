@@ -34,7 +34,9 @@
           "url": "https://raw.githubusercontent.com/AkshitTiwarii/pocket-worlds/10fdaa3413013f4416bca83afc530aec8b6bea41/cinema.mjs",
           "sha256": "878808829c863e3203c21e67338ed82369f074c8af9ef72da341caa99d86fb46"
         }
-      ]
+      ],
+      "usageNote": "Mount one scene in a sized container. Review the pinned modules before redistribution.",
+      "licenseNote": "No license file found"
     },
     {
       "name": "Presence",
@@ -47,7 +49,9 @@
       "npm": "presence-room",
       "version": "0.2.1",
       "install": "npm install presence-room",
-      "entry": "presence"
+      "entry": "presence",
+      "usageNote": "Try two local tabs first. Internet sessions require transport and access controls.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Blinkkin",
@@ -60,7 +64,9 @@
       "npm": "blinkkin",
       "version": "0.6.1",
       "install": "npm install blinkkin",
-      "entry": "blinkkin"
+      "entry": "blinkkin",
+      "usageNote": "Reuse a seed for a consistent face. Provide a text name for assistive technology.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Doodlekit",
@@ -69,7 +75,7 @@
       "summary": "Draw stickers in crayon, ink, marker or pencil.",
       "live": "https://doodlekit.akshittiwari.cv",
       "repository": "https://github.com/AkshitTiwarii/doodlekit",
-      "sourceStatus": "unconfirmed",
+      "sourceStatus": "private",
       "npm": "@akshittiwari/doodlekit",
       "version": "0.2.1",
       "install": "npm install @akshittiwari/doodlekit",
@@ -110,7 +116,9 @@
           "version": "0.2.2",
           "purpose": "MCP server"
         }
-      ]
+      ],
+      "usageNote": "Start with the rocket sticker. Check the art license separately from the code.",
+      "licenseNote": "MIT code, CC0 stickers"
     },
     {
       "name": "Holofoil",
@@ -123,7 +131,9 @@
       "npm": "holofoil",
       "version": "0.1.1",
       "install": "npm install holofoil",
-      "entry": "foil"
+      "entry": "foil",
+      "usageNote": "Test on touch screens and offer a static finish when motion is reduced.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Partenza",
@@ -136,7 +146,9 @@
       "npm": "partenza",
       "version": "0.1.1",
       "install": "npm install partenza",
-      "entry": "render"
+      "entry": "render",
+      "usageNote": "Try a short label first. Check font coverage for every glyph.",
+      "licenseNote": "MIT, see FONTS.md"
     },
     {
       "name": "Penned",
@@ -149,7 +161,9 @@
       "npm": "penned",
       "version": "0.1.1",
       "install": "npm install penned",
-      "entry": "pen"
+      "entry": "pen",
+      "usageNote": "Apply a mark after layout settles. Recheck wrapping after fonts load.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Chartcoal",
@@ -162,7 +176,9 @@
       "npm": "chartcoal",
       "version": "0.1.1",
       "install": "npm install chartcoal",
-      "entry": "chart"
+      "entry": "chart",
+      "usageNote": "Test a small data series. Supply the values in an accessible table as well.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Keyart",
@@ -175,7 +191,9 @@
       "npm": "@akshittiwari/keyart",
       "version": "0.1.1",
       "install": "npm install @akshittiwari/keyart",
-      "entry": "keyart"
+      "entry": "keyart",
+      "usageNote": "Keep inputs stable for repeatable covers. Check font terms before embedding.",
+      "licenseNote": "MIT, see FONTS.md"
     },
     {
       "name": "Lunetta",
@@ -188,7 +206,9 @@
       "npm": "lunetta",
       "version": "0.1.1",
       "install": "npm install lunetta",
-      "entry": "svg"
+      "entry": "svg",
+      "usageNote": "Try a local screenshot. Remote images can restrict canvas exports.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Decoupage",
@@ -201,7 +221,9 @@
       "npm": "decoupage",
       "version": "0.1.1",
       "install": "npm install decoupage",
-      "entry": "side-effect"
+      "entry": "side-effect",
+      "usageNote": "Register elements once in the browser. Defer registration during server rendering.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Toran",
@@ -214,7 +236,9 @@
       "npm": "@akshittiwari/toran",
       "version": "0.1.1",
       "install": "npm install @akshittiwari/toran",
-      "entry": "play"
+      "entry": "play",
+      "usageNote": "Start with a manual trigger. Test dates and reduced motion before scheduling.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Countersign",
@@ -224,7 +248,9 @@
       "live": "https://countersign.cv",
       "repository": "https://github.com/AkshitTiwarii/countersign",
       "sourceStatus": "public",
-      "npm": null
+      "npm": null,
+      "usageNote": "Test an approval rule with a harmless command. Actions outside the enforcement path need separate controls.",
+      "licenseNote": "Apache-2.0"
     },
     {
       "name": "Keel",
@@ -236,7 +262,9 @@
       "sourceStatus": "public",
       "npm": "keel-ceo",
       "version": "0.2.1",
-      "install": "npm install keel-ceo"
+      "install": "npm install keel-ceo",
+      "usageNote": "Define one mission and its evidence. Review side effects before giving an agent write access.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Mantle",
@@ -246,7 +274,9 @@
       "live": "https://mantle.akshittiwari.me",
       "repository": "https://github.com/AkshitTiwarii/mantle",
       "sourceStatus": "public",
-      "npm": null
+      "npm": null,
+      "usageNote": "Search for one connector. Review its publisher and permissions before installation.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Kshitij Labs",
@@ -255,8 +285,10 @@
       "summary": "Lekha turns GST invoice photos into checked JSON. GST-Invoice-Bench measures field extraction and reconciliation.",
       "live": "https://kshitij.akshittiwari.cv",
       "repository": "https://github.com/AkshitTiwarii/kshitij-labs",
-      "sourceStatus": "unconfirmed",
-      "npm": null
+      "sourceStatus": "private",
+      "npm": null,
+      "usageNote": "Use a sample invoice. Compare totals to the original document and review extraction errors.",
+      "licenseNote": "No license file found"
     },
     {
       "name": "ThinAir",
@@ -265,8 +297,10 @@
       "summary": "A browser modem sends files from speaker to microphone without Wi-Fi. Workers decode frames and verify the received file with SHA-256.",
       "live": "https://thinair.akshittiwari.cv/app",
       "repository": "https://github.com/AkshitTiwarii/ThinAir",
-      "sourceStatus": "unconfirmed",
-      "npm": null
+      "sourceStatus": "private",
+      "npm": null,
+      "usageNote": "Use two nearby devices and a tiny file. Allow microphone access and minimize room noise.",
+      "licenseNote": "MIT"
     },
     {
       "name": "Wisp",
@@ -275,9 +309,11 @@
       "summary": "A desktop companion for Windows and macOS. A Tauri 2 Rust core manages state and opens web views on demand.",
       "live": "https://wisp.akshittiwari.cv",
       "repository": "https://github.com/AkshitTiwarii/wisp",
-      "sourceStatus": "unconfirmed",
+      "sourceStatus": "private",
       "npm": null,
-      "releases": "https://github.com/AkshitTiwarii/wisp-releases/releases/latest"
+      "releases": "https://github.com/AkshitTiwarii/wisp-releases/releases/latest",
+      "usageNote": "Choose the release matching your desktop OS. Check platform permissions before enabling integrations.",
+      "licenseNote": "Apache-2.0"
     },
     {
       "name": "CAD Harness",
@@ -286,8 +322,10 @@
       "summary": "Measure AI-generated build123d parts with OpenCascade. Check holes, dimensions and volume before exporting STEP or STL.",
       "live": "https://cadharness.akshittiwari.cv",
       "repository": "https://github.com/AkshitTiwarii/cad-harness",
-      "sourceStatus": "unconfirmed",
-      "npm": null
+      "sourceStatus": "private",
+      "npm": null,
+      "usageNote": "Compare a known part against expected dimensions. Geometry checks alone cannot establish manufacturability.",
+      "licenseNote": "No license file found"
     }
   ]
 }

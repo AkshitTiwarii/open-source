@@ -10,6 +10,12 @@ const imports = Object.fromEntries(modules.map(name =>
   [name, '/' + relative('.', fileURLToPath(import.meta.resolve(name))).split(sep).join('/')]));
 const html = readFileSync('demo/index.html', 'utf8').replace('<!-- imports -->',
   '<script type="importmap">' + JSON.stringify({ imports }) + '</script>');
+const assets = new Map([
+  ['/demo/gallery.css', 'text/css'],
+  ['/catalog.json', 'application/json'],
+  ['/assets/tour.mp4', 'video/mp4'],
+  ...['geist','geist-mono','instrument-serif-italic'].map(f => ['/demo/fonts/' + f + '.woff2', 'font/woff2'])
+]);
 const roots = ['demo', '.local', ...names.map(n => 'node_modules/' + n)].map(d => realpathSync(d) + sep);
 const server = createServer((req, res) => {
   try {
@@ -17,6 +23,11 @@ const server = createServer((req, res) => {
     if (path === '/') {
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       return res.end(html);
+    }
+    if (assets.has(path)) {
+      const body = readFileSync('.' + path);
+      res.setHeader('Content-Type', assets.get(path));
+      return res.end(body);
     }
     if (!/^[\w@./-]+\.m?js$/.test(path) || path.includes('..')) throw Error();
     const file = realpathSync('.' + path);

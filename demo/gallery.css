@@ -1,0 +1,42 @@
+@font-face{font-family:Geist;src:url(fonts/geist.woff2)}
+@font-face{font-family:Mono;src:url(fonts/geist-mono.woff2)}
+@font-face{font-family:Serif;src:url(fonts/instrument-serif-italic.woff2);font-style:italic}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ef;color:#111318;font:16px/1.48 Geist,system-ui,sans-serif}
+main{width:min(1296px,92%);margin:0 auto}
+header,footer,nav,.tools,.hero,h2,.actions,.tools label,.brand{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header,footer{padding:24px 0}
+nav,footer,small,.tools,.actions,h2 a{font:13px Mono,monospace}
+.brand{font-size:20px;font-weight:600;gap:10px;letter-spacing:-.06em}
+.brand span{font-size:32px;color:#6542c4}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero{background:#111318;color:#f6f5eb;padding:clamp(24px,4vw,60px);border-radius:28px;overflow:hidden;position:relative}
+.hero>div:first-child{max-width:75%;position:relative;z-index:1}
+h1{font:550 clamp(58px,8.3vw,124px)/.98 Geist,sans-serif;letter-spacing:-.074em;margin:.25em 0}
+h1 em{font:italic 1.12em/.94 Serif,serif;color:#c2abff;letter-spacing:-.032em}
+.hero p{color:#dcdbdf;max-width:540px;margin:0;font-size:18px}
+small{color:#ddff64;letter-spacing:.1em}
+.seal{font:clamp(230px,26vw,375px)/1 Arial;color:#ddff64;position:absolute;right:2.5%;top:50%;transform:translateY(-50%) rotate(15deg)}
+.tools{margin:32px 0 19px}
+input{font:15px Geist,sans-serif;border:1px solid #b9bab1;border-radius:24px;background:white;padding:10px 16px;width:min(270px,80vw)}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin-bottom:32px}
+article{background:#fff;border:1px solid #dad9d1;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+[hidden]{display:none!important}
+h2{font:600 21px Geist,sans-serif;letter-spacing:-.035em;margin:0;padding:18px 20px}
+h2 a{letter-spacing:0}
+.stage{display:grid;place-items:center;isolation:isolate;height:222px;position:relative;overflow:hidden;background:#efeee8}
+article:nth-child(3n+2) .stage{background:#e6defe}
+article:nth-child(3n) .stage{background:#e0f2e7}
+.stage>svg{max-width:90%;max-height:182px}
+article>p{margin:16px 20px 12px;color:#515257;font-size:15px}
+button{border:none;border-radius:12px;padding:14px 20px;font:600 16px Geist,sans-serif;background:#16171b;color:white;cursor:pointer}
+button:hover{background:#593dad}
+.actions{margin-top:auto;padding:6px 20px 18px;gap:8px}
+.actions button{font:12px Mono,monospace;border-radius:40px;padding:10px 14px}
+.actions button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #8357fc;outline-offset:2px}
+#foil{background:#224a5a;color:white;padding:40px 14px;width:78%;text-align:center;border-radius:16px;font:italic 34px Serif,serif}
+#note{font:italic 44px Serif,serif}
+#room{text-align:center;max-width:240px}
+footer{border-top:1px solid #c9c9bf}
+@media(max-width:740px){.seal{display:none}.hero>div:first-child{max-width:100%}.hero p{font-size:16px}.tools{gap:10px}.tools label{justify-content:flex-start;gap:7px}.brand{font-size:18px}nav{font-size:12px}h1{max-width:350px}}

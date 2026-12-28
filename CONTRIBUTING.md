@@ -12,7 +12,7 @@ Thanks for helping developers find the right library. This repository covers the
 
 1. Create a branch in your fork. No installation is needed for text edits.
 2. Edit [catalog.json](catalog.json). Keep IDs unique and stable. Use `web`, `agents` or `systems` for the group. Use the exact npm name and version or `null` for the npm field when no package is listed.
-3. Check live and source URLs without signing in. Confirm the owner. Mark a repository `public` only if its source is accessible. Otherwise use `unconfirmed` and provide a working alternative.
+3. Check live and source URLs without signing in. Confirm the owner. Mark a repository `public` only if its source is accessible. Otherwise use `private` and provide a working alternative.
 4. Update the matching [README](README.md) row and [llms.txt](llms.txt) entry. Keep the one-prompt setup in sync with [SETUP-PROMPT.md](SETUP-PROMPT.md). Check whether the description or counts changed.
 5. For web dependency changes, update the pinned version in `package.json`, refresh the lock with `npm install --package-lock-only --ignore-scripts` and update the browser example. Review any additional dependencies. For Pocket Worlds, verify the upstream commit and the raw bytes of each module before changing its checksum.
 

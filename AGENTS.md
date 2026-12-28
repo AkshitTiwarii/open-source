@@ -8,7 +8,7 @@ This repository contains the index, setup tools and browser examples. Each libra
 
 1. Read [llms.txt](llms.txt) for a human-readable overview. Read [catalog.json](catalog.json) for exact values. The top-level keys are `owner` and `projects`.
 2. Run `npm run catalog` to list IDs. Run `node scripts/catalog.mjs "Pocket Worlds"`, `node scripts/catalog.mjs @akshittiwari/keyart` or `node scripts/catalog.mjs doodlekit-react` for JSON. Companion queries return the Doodlekit group. Unknown names exit nonzero. No installation is needed for these lookups.
-3. Check `sourceStatus` before sending anyone to GitHub. For `unconfirmed`, use `live`, the exact npm package or `releases`. A null `npm` means no npm install is specified. Never guess a package name or assume a private repository is accessible.
+3. Check `sourceStatus` before sending anyone to GitHub. For `private`, use `live`, the exact npm package or `releases`. A null `npm` means no npm install is specified. Never guess a package name or assume a private repository is accessible.
 4. For API details read `node_modules/<package>/llms.txt`, the installed README, package exports and declarations. The catalog’s `entry` is a starting point. Decoupage registers custom elements on import. Use [demo/examples.mjs](demo/examples.mjs) for working calls.
 
 ## Choose the scope

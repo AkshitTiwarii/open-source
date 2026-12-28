@@ -1,11 +1,15 @@
 # Akshit Tiwari · Open source
 
+[![Watch the 32-second tour of the local gallery, agent setup and systems projects](assets/cover.jpg)](assets/tour.mp4)
+
+[Download the tour · MP4](https://github.com/AkshitTiwarii/open-source/raw/refs/heads/main/assets/tour.mp4) · [Text version](docs/TOUR.md) · [Project guide and limitations](docs/PROJECTS.md)
+
 Explore my zero-dependency web libraries, AI agent safety and orchestration tools, and systems experiments in one place.
 
 [![GitHub Stars](https://img.shields.io/badge/GitHub-%E2%98%85_Star_this_repo-20262e?style=flat-square&logo=github)](https://github.com/AkshitTiwarii/open-source)
 [![Portfolio](https://img.shields.io/badge/Portfolio-akshittiwari.cv-12584b?style=flat-square)](https://akshittiwari.cv)
 [![X](https://img.shields.io/badge/X-%40akshittiwarii-171717?style=flat-square&logo=x)](https://x.com/akshittiwarii)
-[![License](https://img.shields.io/badge/License-per_project-535866?style=flat-square)](#licenses)
+[![License](https://img.shields.io/badge/Hub-MIT-535866?style=flat-square)](#licenses)
 [![Live previews](https://img.shields.io/badge/Live-12_playgrounds-c44b25?style=flat-square)](https://akshittiwari.cv/open-source#libraries)
 
 > [!TIP]
@@ -121,9 +125,9 @@ For Keel’s command list, run [`npx keel-ceo --help`](https://www.npmjs.com/pac
 | **[CAD Harness](https://cadharness.akshittiwari.cv)** | Measure AI-generated build123d parts with OpenCascade. Check holes, dimensions and volume before exporting STEP or STL. | [Case study](https://akshittiwari.cv/work/cadharness) |
 
 <details>
-<summary>Source paths awaiting public access checks</summary>
+<summary>Five projects with private source</summary>
 
-These paths did not open when signed out. Use the resources in the tables above until the source is public.
+These repositories are private. Use the resources in the tables above until the source is public.
 
 - Doodlekit · `https://github.com/AkshitTiwarii/doodlekit`
 - Kshitij Labs · `https://github.com/AkshitTiwarii/kshitij-labs`
@@ -139,7 +143,7 @@ Found a stale link or an example that fails on your platform? [Contribute a corr
 
 ## Licenses
 
-Each project sets its own terms. Check its license before reuse, including separate artwork and model terms. This index grants no additional rights to those projects.
+The original hub code and documentation use the [MIT license](LICENSE). The [project guide](docs/PROJECTS.md) lists source access, licenses and media credits. Each project sets its own terms. Check its license before reuse, including separate artwork and model terms. This index grants no additional rights to those projects.
 
 ---
 
