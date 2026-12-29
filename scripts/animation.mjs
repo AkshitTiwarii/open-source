@@ -29,16 +29,21 @@ async function main() {
     for (const x of matches) console.log(x.title, '·', x.category, '·', x.page);
     return;
   }
-  if (!['show', 'source'].includes(action) || !query)
-    throw Error('Use search <words>, show <name or URL>, or source <name or URL>.');
+  if (!['show', 'source', 'offline'].includes(action) || !query)
+    throw Error('Use search <words>, show <name or URL>, source <name or URL>, or offline <slug>.');
   const hits = entries.filter(x => x.page === query || x.registry === query ||
     [x.slug, x.title].some(name => normalize(name) === normalize(query)));
   if (hits.length !== 1) throw Error('Use search to find an exact animation URL.');
   const item = hits[0];
   if (action === 'show') return console.log(JSON.stringify(item, null, 2));
-  const response = await fetch(item.registry, { redirect: 'error', signal: AbortSignal.timeout(20000) });
-  if (!response.ok) throw Error('Registry HTTP ' + response.status);
-  const bytes = Buffer.from(await response.arrayBuffer());
+  let bytes;
+  if (action === 'offline') {
+    bytes = readFileSync(new URL('../registry/' + item.slug + '.json', import.meta.url));
+  } else {
+    const response = await fetch(item.registry, { redirect: 'error', signal: AbortSignal.timeout(20000) });
+    if (!response.ok) throw Error('Registry HTTP ' + response.status);
+    bytes = Buffer.from(await response.arrayBuffer());
+  }
   if (createHash('sha256').update(bytes).digest('hex') !== item.sha256)
     throw Error('Registry changed. Review ' + item.registry + ' before updating the digest.');
   const data = JSON.parse(bytes);

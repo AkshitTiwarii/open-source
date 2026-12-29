@@ -4,6 +4,7 @@ import { projects, web, pocket, sha256 } from './data.mjs';
 
 const read = path => readFileSync(path, 'utf8');
 const readme = read('README.md');
+const expanded = read('docs/EXPANDED.md');
 const agentMap = read('llms.txt');
 const animations = JSON.parse(read('animations.json'));
 const directory = read('docs/ANIMATIONS.md');
@@ -27,10 +28,11 @@ assert.equal(new Set(projects.map(p => p.id)).size, projects.length);
 assert.equal(Object.keys(manifest.dependencies).length, web.length - 1);
 
 for (const p of packages) {
-  assert.ok(readme.includes(p.npm) && agentMap.includes(p.npm), p.npm);
+  assert.ok((readme.includes(p.npm) || expanded.includes(p.npm)) && agentMap.includes(p.npm), p.npm);
 }
 for (const item of projects) {
-  for (const doc of [readme, agentMap]) {
+  if (item.sourceStatus === 'private') assert(!readme.includes(item.live) && !readme.includes(item.repository), item.name);
+  for (const doc of [item.sourceStatus === 'private' ? expanded : readme, agentMap]) {
     assert.ok(doc.includes(item.live) && doc.includes(item.repository), item.name);
   }
   assert.equal(new URL(item.live).protocol, 'https:');

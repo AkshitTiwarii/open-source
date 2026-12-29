@@ -1,0 +1,5 @@
+registry/*.json -text
+*.mjs text eol=lf
+*.md text eol=lf
+animations.json text eol=lf
+llms.txt text eol=lf

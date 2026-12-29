@@ -18,9 +18,11 @@ Thanks for helping developers find the right library. This repository covers the
 
 ## Maintain the animation directory
 
-Check the [live gallery](https://akshittiwari.cv/animations) against [animations.json](animations.json). For a new or changed effect, open its page and inspect its registry JSON. Review every file, target, dependency and prop before recording the SHA-256 of the response bytes. Update [the directory](docs/ANIMATIONS.md), the catalog and any displayed totals together. Keep the actual registry target paths even if the portfolio imports its components from a different directory.
+Publish the preview page, registry item and its entry in [registry.json](https://akshittiwari.cv/registry.json). The [workflow](../.github/workflows/animations.yml) checks at minute 23 of each hour. GitHub can delay scheduled jobs. Use **Actions → Sync website animations → Run workflow** to check sooner. No portfolio credentials are required.
 
-Run `node scripts/animation.mjs show <slug>` to inspect the metadata and `node scripts/animation.mjs source <slug>` to verify the live source. Installation belongs in a separate test app.
+Run `node scripts/sync-animations.mjs` locally to add new entries. It saves the original JSON bytes, builds the directory, and writes each record’s install command and agent instructions. Check the result with `node scripts/sync-animations.mjs --check`. The workflow never executes downloaded code. Existing records survive removal from the site.
+
+Use `node scripts/sync-animations.mjs --audit` to compare existing snapshots with the live source. Review changed files and metadata before replacing a snapshot and its digest. Run the offline check again. The live install command always targets the website’s current release.
 
 ## Verify the change
 
