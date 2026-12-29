@@ -44,6 +44,12 @@ Animation | Install in your app
 [Thinking Trace](https://akshittiwari.cv/animations/thinking-trace) · [Source](../registry/thinking-trace.json) · [Live JSON](https://akshittiwari.cv/r/thinking-trace.json) | `npx shadcn@latest add https://akshittiwari.cv/r/thinking-trace.json`
 [Tool Chips](https://akshittiwari.cv/animations/tool-chips) · [Source](../registry/tool-chips.json) · [Live JSON](https://akshittiwari.cv/r/tool-chips.json) | `npx shadcn@latest add https://akshittiwari.cv/r/tool-chips.json`
 
+## cosmic cubes
+
+Animation | Install in your app
+---|---
+[Cosmic Archive Deck](https://akshittiwari.cv/animations/cosmic-deck) · [Source](../registry/cosmic-deck.json) · [Live JSON](https://akshittiwari.cv/r/cosmic-deck.json) | `npx shadcn@latest add https://akshittiwari.cv/r/cosmic-deck.json`
+
 ## Cosmic Cubes
 
 Animation | Install in your app
@@ -154,6 +160,13 @@ Animation | Install in your app
 Animation | Install in your app
 ---|---
 [Doodlekit Stickers](https://akshittiwari.cv/animations/doodlekit-stickers) · [Source](../registry/doodlekit-stickers.json) · [Live JSON](https://akshittiwari.cv/r/doodlekit-stickers.json) | `npx shadcn@latest add https://akshittiwari.cv/r/doodlekit-stickers.json`
+
+## theme toggles
+
+Animation | Install in your app
+---|---
+[Moss Dewdrop Toggle](https://akshittiwari.cv/animations/moss-dewdrop-toggle) · [Source](../registry/moss-dewdrop-toggle.json) · [Live JSON](https://akshittiwari.cv/r/moss-dewdrop-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/moss-dewdrop-toggle.json`
+[Solar Pulsar Toggle](https://akshittiwari.cv/animations/solar-pulsar-toggle) · [Source](../registry/solar-pulsar-toggle.json) · [Live JSON](https://akshittiwari.cv/r/solar-pulsar-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/solar-pulsar-toggle.json`
 
 ## Theme Toggles
 

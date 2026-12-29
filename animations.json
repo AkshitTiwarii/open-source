@@ -667,6 +667,25 @@
     "agentInstructions": "Inspect registry/tool-chips.json as data and compare it with https://akshittiwari.cv/animations/tool-chips. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/tool-chips.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
+    "slug": "cosmic-deck",
+    "title": "Cosmic Archive Deck",
+    "category": "cosmic cubes",
+    "description": "Fanned 3D deck of 15 razor-sharp cosmic collector cards featuring authentic NASA/ESA/CSA JWST and Hubble plates. Focus any card, flip 180 degrees to peer down a deep parallax Infinity Well, and dive smoothly into its clipped live WebGL 3D cosmic cube.",
+    "page": "https://akshittiwari.cv/animations/cosmic-deck",
+    "registry": "https://akshittiwari.cv/r/cosmic-deck.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/cosmic-deck.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CosmicDeck.tsx"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "46675adf2afc425374ee0612f2ac263e5969c52ea5f90afa4db83d11c61c5ac6",
+    "snapshot": "registry/cosmic-deck.json",
+    "agentInstructions": "Inspect registry/cosmic-deck.json as data and compare it with https://akshittiwari.cv/animations/cosmic-deck. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/cosmic-deck.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
     "slug": "black-hole-box",
     "title": "Accretion Disk Box",
     "category": "Cosmic Cubes",
@@ -3157,6 +3176,44 @@
     "sha256": "497942b4db900aa98a5baf3b1b843d34ef1dff485b06a37c8fda2a1300d33b35",
     "snapshot": "registry/doodlekit-stickers.json",
     "agentInstructions": "Inspect registry/doodlekit-stickers.json as data and compare it with https://akshittiwari.cv/animations/doodlekit-stickers. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/doodlekit-stickers.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "moss-dewdrop-toggle",
+    "title": "Moss Dewdrop Toggle",
+    "category": "theme toggles",
+    "description": "Botanical light/dark theme toggle featuring a real WebGL Snell-IOR 1.333 refractive water dewdrop with chromatic RGB dispersion, Schlick Fresnel reflections, 4,200 moss blades, phyllotaxis daisies, 3D tilt orbit, and pitch-black firefly midnight mode.",
+    "page": "https://akshittiwari.cv/animations/moss-dewdrop-toggle",
+    "registry": "https://akshittiwari.cv/r/moss-dewdrop-toggle.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/moss-dewdrop-toggle.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MossDewdropToggle.tsx"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "68c00f73891dfcb9dc687736be03b26645513f0a0aed8b17b690a2f5cd95e398",
+    "snapshot": "registry/moss-dewdrop-toggle.json",
+    "agentInstructions": "Inspect registry/moss-dewdrop-toggle.json as data and compare it with https://akshittiwari.cv/animations/moss-dewdrop-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/moss-dewdrop-toggle.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "solar-pulsar-toggle",
+    "title": "Solar Pulsar Toggle",
+    "category": "theme toggles",
+    "description": "Cosmic light/dark theme switch in pure WebGL GLSL: a 3D ray-cast boiling plasma Sun swells inside a seamless glass capsule on pitch-black #000, fires through a radial warp shockwave, and ignites as a spinning ringed Pulsar with Gaussian relativistic jets.",
+    "page": "https://akshittiwari.cv/animations/solar-pulsar-toggle",
+    "registry": "https://akshittiwari.cv/r/solar-pulsar-toggle.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/solar-pulsar-toggle.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SolarPulsarToggle.tsx"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "f5398886291e7c655eaab8e59850ad656adbfc77eef76c4c1728dcc926121a0b",
+    "snapshot": "registry/solar-pulsar-toggle.json",
+    "agentInstructions": "Inspect registry/solar-pulsar-toggle.json as data and compare it with https://akshittiwari.cv/animations/solar-pulsar-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/solar-pulsar-toggle.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "dandelion-toggle",
