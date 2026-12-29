@@ -1,0 +1,74 @@
+{
+  "name": "doodlekit-react",
+  "version": "0.2.2",
+  "description": "React component for Doodlekit hand-drawn SVG stickers.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "llms.txt"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@akshittiwari/doodlekit": "0.2.1"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "keywords": [
+    "react",
+    "react-component",
+    "svg",
+    "stickers",
+    "animation",
+    "hand-drawn",
+    "typescript",
+    "doodlekit",
+    "akshittiwari"
+  ],
+  "devDependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/doodlekit.git",
+    "directory": "packages/react"
+  },
+  "homepage": "https://doodlekit.akshittiwari.cv",
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/doodlekit/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
+}

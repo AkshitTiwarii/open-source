@@ -3,3 +3,5 @@ registry/*.json -text
 *.md text eol=lf
 animations.json text eol=lf
 llms.txt text eol=lf
+npm/** -text
+npm.json text eol=lf

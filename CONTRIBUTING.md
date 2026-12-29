@@ -16,6 +16,14 @@ Thanks for helping developers find the right library. This repository covers the
 4. Update the matching [README](README.md) row and [llms.txt](llms.txt) entry. Keep the one-prompt setup in sync with [SETUP-PROMPT.md](SETUP-PROMPT.md). Check whether the description or counts changed.
 5. For web dependency changes, update the pinned version in `package.json`, refresh the lock with `npm install --package-lock-only --ignore-scripts` and update the browser example. Review any additional dependencies. For Pocket Worlds, verify the upstream commit and the raw bytes of each module before changing its checksum.
 
+## Maintain npm releases
+
+The [npm workflow](.github/workflows/npm.yml) checks at minute 43 of each hour. To refresh sooner use **Actions → Sync published npm packages → Run workflow**. GitHub scheduling and npm search indexing can delay discovery. No publishing credential is needed.
+
+The sync discovers public packages maintained by the npm account `akshittiwari` and rechecks known names even when search lags. It follows the latest tag and records other tags separately. New versions must pass npm SHA-512 integrity and manifest checks. Only documentation, the license and the manifest are copied. The original distribution is linked. An unavailable package, ownership change or checksum mismatch stops publication for review.
+
+With Python 3.11+, run `python scripts/sync-npm.py` followed by `python scripts/sync-npm.py --check`. Commit the generated `npm/`, `npm.json` and `docs/NPM.md` together. Add curated gallery examples and update their locked versions separately after testing.
+
 ## Maintain the animation directory
 
 Publish the preview page, registry item and its entry in [registry.json](https://akshittiwari.cv/registry.json). The [workflow](../.github/workflows/animations.yml) checks at minute 23 of each hour. GitHub can delay scheduled jobs. Use **Actions → Sync website animations → Run workflow** to check sooner. No portfolio credentials are required.

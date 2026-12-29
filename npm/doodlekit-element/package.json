@@ -1,0 +1,64 @@
+{
+  "name": "doodlekit-element",
+  "version": "0.2.2",
+  "description": "<doodlekit-sticker>: a framework-free custom element for Doodlekit hand-drawn SVG stickers.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./attributes": "./src/attributes.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "llms.txt"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@akshittiwari/doodlekit": "0.2.1"
+  },
+  "keywords": [
+    "web-components",
+    "custom-elements",
+    "svg",
+    "stickers",
+    "hand-drawn",
+    "html",
+    "animation",
+    "doodlekit",
+    "akshittiwari"
+  ],
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/doodlekit.git",
+    "directory": "packages/element"
+  },
+  "homepage": "https://doodlekit.akshittiwari.cv",
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/doodlekit/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
+}

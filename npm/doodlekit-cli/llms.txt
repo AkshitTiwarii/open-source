@@ -1,0 +1,31 @@
+# doodlekit-cli
+
+> Export Doodlekit stickers as SVG or Lottie from the terminal.
+
+Runtime dependencies: @akshittiwari/doodlekit.
+
+Node.js CLI for generating assets. No framework required.
+
+## Install
+
+```sh
+npm install doodlekit-cli
+```
+
+## Quick start
+
+```sh
+npx doodlekit-cli list --category food
+```
+
+## API
+
+doodlekit-cli list [--category food]
+doodlekit-cli add rocket [--pen ink] [--out ./stickers] [--size 200] [--draw]
+doodlekit-cli lottie rocket [--idle float] [--out rocket.json]
+
+## Links
+
+- [Playground and docs](https://doodlekit.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/doodlekit)
+- [Akshit Tiwari](https://akshittiwari.cv)

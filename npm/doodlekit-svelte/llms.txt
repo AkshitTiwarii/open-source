@@ -1,0 +1,34 @@
+# doodlekit-svelte
+
+> Animate hand-drawn stickers in Svelte 4 and 5.
+
+Runtime dependencies: @akshittiwari/doodlekit. Peers: svelte >=4.0.0.
+
+Svelte 4 or 5
+
+## Install
+
+```sh
+npm install doodlekit-svelte @akshittiwari/doodlekit
+```
+
+## Quick start
+
+```svelte
+<script>
+  import { Sticker } from 'doodlekit-svelte';
+  import { rocket } from '@akshittiwari/doodlekit/stickers/rocket';
+</script>
+
+<Sticker sticker={rocket} pen="ink" draw />
+```
+
+## API
+
+Sticker accepts data via sticker or a context lookup via name. Props: sticker, name, pen, draw, duration, boil, idle, colors, vars, cut, shadow, seed, size, title, css, id, replayOnHover, style. Use a pen of crayon, ink, marker or pencil. draw and boil are booleans.
+
+## Links
+
+- [Playground and docs](https://doodlekit.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/doodlekit)
+- [Akshit Tiwari](https://akshittiwari.cv)

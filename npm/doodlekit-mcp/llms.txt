@@ -1,0 +1,29 @@
+# doodlekit-mcp
+
+> Give AI apps an MCP server for finding and rendering stickers.
+
+Runtime dependencies: @modelcontextprotocol/sdk, @resvg/resvg-js, @akshittiwari/doodlekit, zod.
+
+Node.js MCP server for AI clients. No UI framework required.
+
+## Install
+
+```sh
+npm install doodlekit-mcp
+```
+
+## Quick start
+
+```sh
+npx doodlekit-mcp
+```
+
+## API
+
+npx doodlekit-mcp starts stdio. Use --http for Streamable HTTP. Programmatic entry points include startStdioServer({ logger } = {}) and createMcpServer({ runtime, logger }).
+
+## Links
+
+- [Playground and docs](https://doodlekit.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/doodlekit)
+- [Akshit Tiwari](https://akshittiwari.cv)

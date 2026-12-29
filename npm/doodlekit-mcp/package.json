@@ -1,0 +1,75 @@
+{
+  "name": "doodlekit-mcp",
+  "version": "0.2.2",
+  "description": "MCP server for Doodlekit hand-drawn SVG stickers: search, render, suggest and export stickers from any AI app, over Streamable HTTP (OAuth 2.1) or stdio.",
+  "license": "MIT",
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
+  "type": "module",
+  "bin": {
+    "doodlekit-mcp": "./bin/doodlekit-mcp.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./remote": "./src/remote.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "llms.txt"
+  ],
+  "scripts": {
+    "start": "node bin/doodlekit-mcp.js --http",
+    "start:stdio": "node bin/doodlekit-mcp.js --stdio",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "@akshittiwari/doodlekit": "0.2.1",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "svg",
+    "stickers",
+    "lottie",
+    "ai-agents",
+    "nodejs",
+    "doodlekit",
+    "akshittiwari"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/doodlekit.git",
+    "directory": "packages/mcp"
+  },
+  "homepage": "https://doodlekit.akshittiwari.cv",
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/doodlekit/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
+}

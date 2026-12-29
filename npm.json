@@ -1,0 +1,1185 @@
+[
+  {
+    "agentInstructions": "Read npm/@akshittiwari/doodlekit/llms.txt and npm/@akshittiwari/doodlekit/README.txt and npm/@akshittiwari/doodlekit/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install @akshittiwari/doodlekit@0.2.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "checksums": {
+      "LICENSE.txt": "ffe5614c0a204dbfd77d0fa060894ff2148abe9c14762ac7410cbb09ab132d16",
+      "README.txt": "efaba45b0a63beaab3d8f6fffee2f009caf4cbd08b9ad00deb7e6caf48269c69",
+      "llms.txt": "d227f75d71551c2da957b3a3717351e30ff3c053f87f0936995c7dbd7220ec19",
+      "package.json": "8ab4f83e41488f00c41cf48ec317687042efa470fbb2af9429f4ac986a7544b6"
+    },
+    "description": "Hand-drawn SVG stickers with crayon, ink, marker and pencil pens, draw-on animation and Lottie export. Art is CC0, code is MIT.",
+    "documents": {
+      "LICENSE.txt": "npm/@akshittiwari/doodlekit/LICENSE.txt",
+      "README.txt": "npm/@akshittiwari/doodlekit/README.txt",
+      "llms.txt": "npm/@akshittiwari/doodlekit/llms.txt",
+      "package.json": "npm/@akshittiwari/doodlekit/package.json"
+    },
+    "engines": {
+      "node": ">=18"
+    },
+    "exports": {
+      ".": "./src/index.js",
+      "./lottie": "./src/lottie.js",
+      "./manifest.json": "./manifest.json",
+      "./package.json": "./package.json",
+      "./render": "./src/render.js",
+      "./stickers": "./src/stickers/index.js",
+      "./stickers/*": "./src/stickers/*.js",
+      "./svg/*": "./dist/svg/*"
+    },
+    "homepage": "https://doodlekit.akshittiwari.cv",
+    "install": "npm install @akshittiwari/doodlekit@0.2.1",
+    "integrity": "sha512-Z301v4s/pVK8fLDQygwk/Ek45LT0wMhM2VEBiH5O/7s5XpzkvPI6LP31QAn6KI/ZOw41TzjEFlevecIwrrMW4Q==",
+    "license": "MIT",
+    "name": "@akshittiwari/doodlekit",
+    "npm": "https://www.npmjs.com/package/@akshittiwari/doodlekit/v/0.2.1",
+    "pack": "npm pack --ignore-scripts @akshittiwari/doodlekit@0.2.1",
+    "published": "2026-12-28T20:25:12.989Z",
+    "repository": {
+      "directory": "packages/core",
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/doodlekit.git"
+    },
+    "tags": {
+      "latest": "0.2.1"
+    },
+    "tarball": "https://registry.npmjs.org/@akshittiwari/doodlekit/-/doodlekit-0.2.1.tgz",
+    "version": "0.2.1"
+  },
+  {
+    "agentInstructions": "Read npm/@akshittiwari/keyart/llms.txt and npm/@akshittiwari/keyart/README.txt and npm/@akshittiwari/keyart/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install @akshittiwari/keyart@0.1.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "bin": {
+      "keyart": "bin/keyart.js"
+    },
+    "checksums": {
+      "LICENSE.txt": "ac87223e68220dc2dc202a3a56ccfbd14f3f98386f55a759f0e82ffee00304e1",
+      "README.txt": "4d0bb986dbf07333484cdadd158aab2c1132e77072a71fa4eccd540db4f3edcf",
+      "llms.txt": "36c5d145a0e5cad42e70a72b6c5ecbbdf0f4bb58a206d49e011888c81f451327",
+      "package.json": "411887d9a9efda9b272d46c6b023fb7685530640cd8c4b22bd771ddc68f3c8eb"
+    },
+    "description": "Covers from a name. Give it the name of a project, a post or a person and get a finished banner or thumbnail as SVG, with the same result every time.",
+    "documents": {
+      "LICENSE.txt": "npm/@akshittiwari/keyart/LICENSE.txt",
+      "README.txt": "npm/@akshittiwari/keyart/README.txt",
+      "llms.txt": "npm/@akshittiwari/keyart/llms.txt",
+      "package.json": "npm/@akshittiwari/keyart/package.json"
+    },
+    "engines": {
+      "node": ">=18"
+    },
+    "exports": {
+      ".": {
+        "default": "./src/index.js",
+        "types": "./types/index.d.ts"
+      },
+      "./element": {
+        "default": "./src/element.js",
+        "types": "./types/element.d.ts"
+      },
+      "./package.json": "./package.json",
+      "./react": {
+        "default": "./src/react.js",
+        "types": "./types/react.d.ts"
+      },
+      "./server": {
+        "default": "./src/server.js",
+        "types": "./types/server.d.ts"
+      },
+      "./svelte": {
+        "default": "./src/svelte/index.js",
+        "svelte": "./src/svelte/index.js",
+        "types": "./types/svelte.d.ts"
+      },
+      "./vue": {
+        "default": "./src/vue.js",
+        "types": "./types/vue.d.ts"
+      }
+    },
+    "homepage": "https://keyart.akshittiwari.cv",
+    "install": "npm install @akshittiwari/keyart@0.1.1",
+    "integrity": "sha512-3QaZqFiC3/VXHwk2CLaEEU2meoD9yL7ZKY4ZoLYME1KmTV6ng626BXmFOi06SfSWp4NzJuGm2gJl20tYXp2zyA==",
+    "license": "MIT",
+    "name": "@akshittiwari/keyart",
+    "npm": "https://www.npmjs.com/package/@akshittiwari/keyart/v/0.1.1",
+    "pack": "npm pack --ignore-scripts @akshittiwari/keyart@0.1.1",
+    "peerDependencies": {
+      "@resvg/resvg-js": ">=2",
+      "react": ">=17",
+      "svelte": ">=4",
+      "vue": ">=3"
+    },
+    "peerDependenciesMeta": {
+      "@resvg/resvg-js": {
+        "optional": true
+      },
+      "react": {
+        "optional": true
+      },
+      "svelte": {
+        "optional": true
+      },
+      "vue": {
+        "optional": true
+      }
+    },
+    "published": "2026-12-28T20:25:38.991Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/keyart.git"
+    },
+    "tags": {
+      "latest": "0.1.1"
+    },
+    "tarball": "https://registry.npmjs.org/@akshittiwari/keyart/-/keyart-0.1.1.tgz",
+    "version": "0.1.1"
+  },
+  {
+    "agentInstructions": "Read npm/@akshittiwari/toran/llms.txt and npm/@akshittiwari/toran/README.txt and npm/@akshittiwari/toran/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install @akshittiwari/toran@0.1.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "bin": {
+      "toran": "bin/toran.js"
+    },
+    "checksums": {
+      "LICENSE.txt": "ac87223e68220dc2dc202a3a56ccfbd14f3f98386f55a759f0e82ffee00304e1",
+      "README.txt": "bf23c655014cd4a48b01ed7670e736b8e2eca995f2bedce0dc8b89f14682398d",
+      "llms.txt": "836211a5364909a7d8ded3e2111cfebd644f433a87f03a14a13f019d5ddef790",
+      "package.json": "5bbc5b6da2d140fff705dd0696f905e360fafc2ffa24ee8f5200cb906d9b671b"
+    },
+    "description": "Decorations that know the calendar. Snow, lamps, fireworks, garlands and 350 more pieces that switch on by date, with a festival calendar for India and the world.",
+    "documents": {
+      "LICENSE.txt": "npm/@akshittiwari/toran/LICENSE.txt",
+      "README.txt": "npm/@akshittiwari/toran/README.txt",
+      "llms.txt": "npm/@akshittiwari/toran/llms.txt",
+      "package.json": "npm/@akshittiwari/toran/package.json"
+    },
+    "engines": {
+      "node": ">=18"
+    },
+    "exports": {
+      ".": {
+        "default": "./src/index.js",
+        "types": "./types/index.d.ts"
+      },
+      "./calendar": "./src/calendar.js",
+      "./element": {
+        "default": "./src/element.js",
+        "types": "./types/element.d.ts"
+      },
+      "./min": "./dist/toran.min.js",
+      "./ornaments": "./src/ornaments.js",
+      "./package.json": "./package.json",
+      "./react": {
+        "default": "./src/react.js",
+        "types": "./types/react.d.ts"
+      },
+      "./svelte": {
+        "default": "./src/svelte.js",
+        "types": "./types/svelte.d.ts"
+      },
+      "./trims": "./src/trims.js",
+      "./vue": {
+        "default": "./src/vue.js",
+        "types": "./types/vue.d.ts"
+      }
+    },
+    "homepage": "https://toran.akshittiwari.cv",
+    "install": "npm install @akshittiwari/toran@0.1.1",
+    "integrity": "sha512-tFbax6/teHf3m9vOYpswb03t3zUZZqXqgg/nDFGtnLauekr2SWH+gK2NX2OWOQviyHNnvlzBL5p2AhC7e4UFdg==",
+    "license": "MIT",
+    "name": "@akshittiwari/toran",
+    "npm": "https://www.npmjs.com/package/@akshittiwari/toran/v/0.1.1",
+    "pack": "npm pack --ignore-scripts @akshittiwari/toran@0.1.1",
+    "peerDependencies": {
+      "react": ">=17",
+      "svelte": ">=3",
+      "vue": ">=3"
+    },
+    "peerDependenciesMeta": {
+      "react": {
+        "optional": true
+      },
+      "svelte": {
+        "optional": true
+      },
+      "vue": {
+        "optional": true
+      }
+    },
+    "published": "2026-12-28T20:25:39.664Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/toran.git"
+    },
+    "tags": {
+      "latest": "0.1.1"
+    },
+    "tarball": "https://registry.npmjs.org/@akshittiwari/toran/-/toran-0.1.1.tgz",
+    "version": "0.1.1"
+  },
+  {
+    "agentInstructions": "Read npm/blinkkin/llms.txt and npm/blinkkin/README.txt and npm/blinkkin/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install blinkkin@0.6.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "checksums": {
+      "LICENSE.txt": "1d81a5d65849384674f5e1a70a2bad1f37875771c4e9feb0e54f562fecff4c03",
+      "README.txt": "741398c042b525853e7e690488f9c09990f35c6a1b22ae6a9c66918d15b40b77",
+      "llms.txt": "5bb80447cfb3aa3f1b9090c4a5599ac92262c02923cd17764307485071abc516",
+      "package.json": "0aec0147d0dce483631d590f14d95c11b4f0c60ee15e90d32728cc7afe3a47b5"
+    },
+    "description": "300 animated SVG avatars and icons for React, Next.js and vanilla JavaScript with pointer tracking and 12 app states.",
+    "documents": {
+      "LICENSE.txt": "npm/blinkkin/LICENSE.txt",
+      "README.txt": "npm/blinkkin/README.txt",
+      "llms.txt": "npm/blinkkin/llms.txt",
+      "package.json": "npm/blinkkin/package.json"
+    },
+    "exports": {
+      ".": {
+        "default": "./blinkkin.mjs",
+        "import": "./blinkkin.mjs",
+        "types": "./blinkkin.d.mts"
+      },
+      "./*": {
+        "default": "./packs/*.mjs",
+        "import": "./packs/*.mjs",
+        "types": "./packs/*.d.mts"
+      },
+      "./catalog.json": "./catalog.json",
+      "./react": {
+        "default": "./react.mjs",
+        "import": "./react.mjs",
+        "types": "./react.d.mts"
+      },
+      "./server": {
+        "default": "./server.mjs",
+        "import": "./server.mjs",
+        "types": "./server.d.mts"
+      },
+      "./svg/*": "./svg/*"
+    },
+    "homepage": "https://blinkkin.akshittiwari.cv",
+    "install": "npm install blinkkin@0.6.1",
+    "integrity": "sha512-PocG+TxX7Bs4MPDqIaKem2B7887P035osTrGLukzJXxOeWIz3+XZKAgYsAJ0JhprjYtbLsxR4XNr0yPJf+b+SA==",
+    "license": "MIT",
+    "name": "blinkkin",
+    "npm": "https://www.npmjs.com/package/blinkkin/v/0.6.1",
+    "pack": "npm pack --ignore-scripts blinkkin@0.6.1",
+    "peerDependencies": {
+      "react": "^18.2.0 || ^19.0.0"
+    },
+    "peerDependenciesMeta": {
+      "react": {
+        "optional": true
+      }
+    },
+    "published": "2026-12-28T20:25:41.991Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/blinkkin.git"
+    },
+    "tags": {
+      "latest": "0.6.1"
+    },
+    "tarball": "https://registry.npmjs.org/blinkkin/-/blinkkin-0.6.1.tgz",
+    "version": "0.6.1"
+  },
+  {
+    "agentInstructions": "Read npm/chartcoal/llms.txt and npm/chartcoal/README.txt and npm/chartcoal/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install chartcoal@0.1.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "bin": {
+      "chartcoal": "bin/chartcoal.js"
+    },
+    "checksums": {
+      "LICENSE.txt": "ac87223e68220dc2dc202a3a56ccfbd14f3f98386f55a759f0e82ffee00304e1",
+      "README.txt": "5662bfda79d1586f1789ab1e161ac15a805547f0dd638307b46c2f3dfeb0433f",
+      "llms.txt": "7793629b6af491bab1ce650c44bc505afa2ccf1d4be4fcf4e0939732c07ada0f",
+      "package.json": "7c66af6a6c6ebe7847f7cbf9934d0004b9bde90af5f6bc4cccccc58c9403400b"
+    },
+    "description": "Hand-drawn charts as plain SVG. 68 chart types, 12 pens, 20 themes, no dependencies. Works on the server, in the browser, in React, Vue and Svelte, and from the command line.",
+    "documents": {
+      "LICENSE.txt": "npm/chartcoal/LICENSE.txt",
+      "README.txt": "npm/chartcoal/README.txt",
+      "llms.txt": "npm/chartcoal/llms.txt",
+      "package.json": "npm/chartcoal/package.json"
+    },
+    "engines": {
+      "node": ">=18"
+    },
+    "exports": {
+      ".": {
+        "default": "./src/index.js",
+        "types": "./types/index.d.ts"
+      },
+      "./dist/*": "./dist/*",
+      "./element": {
+        "default": "./src/element.js",
+        "types": "./types/element.d.ts"
+      },
+      "./package.json": "./package.json",
+      "./react": {
+        "default": "./src/react.js",
+        "types": "./types/react.d.ts"
+      },
+      "./recipes": {
+        "default": "./src/recipes.js",
+        "types": "./types/recipes.d.ts"
+      },
+      "./samples": {
+        "default": "./src/samples.js",
+        "types": "./types/samples.d.ts"
+      },
+      "./svelte": {
+        "default": "./src/svelte.js",
+        "types": "./types/svelte.d.ts"
+      },
+      "./vue": {
+        "default": "./src/vue.js",
+        "types": "./types/vue.d.ts"
+      }
+    },
+    "homepage": "https://chartcoal.akshittiwari.cv",
+    "install": "npm install chartcoal@0.1.1",
+    "integrity": "sha512-GqGe/swhmN/1EvczqWGuN5jevh4UAKx+EdJ+pex16jyePKQnxj0SYzFCThOqAGlFtekqbPm+9k94/W1ULS/q+w==",
+    "license": "MIT",
+    "name": "chartcoal",
+    "npm": "https://www.npmjs.com/package/chartcoal/v/0.1.1",
+    "pack": "npm pack --ignore-scripts chartcoal@0.1.1",
+    "peerDependencies": {
+      "react": ">=17",
+      "vue": ">=3"
+    },
+    "peerDependenciesMeta": {
+      "react": {
+        "optional": true
+      },
+      "vue": {
+        "optional": true
+      }
+    },
+    "published": "2026-12-28T20:22:47.257Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/chartcoal.git"
+    },
+    "tags": {
+      "latest": "0.1.1"
+    },
+    "tarball": "https://registry.npmjs.org/chartcoal/-/chartcoal-0.1.1.tgz",
+    "version": "0.1.1"
+  },
+  {
+    "agentInstructions": "Read npm/decoupage/llms.txt and npm/decoupage/README.txt and npm/decoupage/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install decoupage@0.1.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "checksums": {
+      "LICENSE.txt": "ac87223e68220dc2dc202a3a56ccfbd14f3f98386f55a759f0e82ffee00304e1",
+      "README.txt": "4d4fb94cb1c5e1c24ac8f2a011bf1a3e8f53b2494d26694a4f5a55119576c269",
+      "llms.txt": "e20e958fbef76afc419b2931c1f0f7c38c2db2a0e7f87d50fb5eed4c6ff0134b",
+      "package.json": "bb514cb057e4c3181abe2a79e79eb85c442ecc97d75166bdbfe93fc9341e1181"
+    },
+    "description": "Paper pieces for the web. Tape, sticky notes, instant photos, stamps, tickets and 300 more ready-made scrapbook pieces as framework-free web components.",
+    "documents": {
+      "LICENSE.txt": "npm/decoupage/LICENSE.txt",
+      "README.txt": "npm/decoupage/README.txt",
+      "llms.txt": "npm/decoupage/llms.txt",
+      "package.json": "npm/decoupage/package.json"
+    },
+    "exports": {
+      ".": {
+        "import": "./dist/decoupage.js",
+        "types": "./types/index.d.ts"
+      },
+      "./custom-elements.json": "./custom-elements.json",
+      "./global": "./dist/decoupage.global.js",
+      "./html-data.json": "./html-data.json",
+      "./meta": {
+        "import": "./dist/meta.js",
+        "types": "./types/meta.d.ts"
+      },
+      "./package.json": "./package.json",
+      "./react": {
+        "import": "./dist/react.js",
+        "types": "./types/react.d.ts"
+      }
+    },
+    "homepage": "https://decoupage.akshittiwari.cv",
+    "install": "npm install decoupage@0.1.1",
+    "integrity": "sha512-UXuXKCE8TdmhD6WXHuCg4oHPq1SbKnpjyotxXjJi5rxAVjKWQQ01UAi3IVPg/6r+NCl9yk98m53pFSCJI43d6Q==",
+    "license": "MIT",
+    "name": "decoupage",
+    "npm": "https://www.npmjs.com/package/decoupage/v/0.1.1",
+    "pack": "npm pack --ignore-scripts decoupage@0.1.1",
+    "peerDependencies": {
+      "react": ">=18"
+    },
+    "peerDependenciesMeta": {
+      "react": {
+        "optional": true
+      }
+    },
+    "published": "2026-12-28T20:26:45.376Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/decoupage.git"
+    },
+    "tags": {
+      "latest": "0.1.1"
+    },
+    "tarball": "https://registry.npmjs.org/decoupage/-/decoupage-0.1.1.tgz",
+    "version": "0.1.1"
+  },
+  {
+    "agentInstructions": "Read npm/doodlekit-cli/llms.txt and npm/doodlekit-cli/README.txt and npm/doodlekit-cli/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install doodlekit-cli@0.2.2 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "bin": {
+      "doodlekit": "bin/doodlekit.js"
+    },
+    "checksums": {
+      "LICENSE.txt": "ffe5614c0a204dbfd77d0fa060894ff2148abe9c14762ac7410cbb09ab132d16",
+      "README.txt": "46ef28d3ddb854df862101885683a18bf58464e9af2e379f8ed34529f90c8e36",
+      "llms.txt": "20ae5ebea5aa61354815c7e541eba4180b260c496936f86e27e732e828c21a4f",
+      "package.json": "8aea967d4c1f29a774e68fb3e2ddd93ebefc42613c68229f674bd9ab348c38a7"
+    },
+    "dependencies": {
+      "@akshittiwari/doodlekit": "0.2.1"
+    },
+    "description": "doodlekit: write Doodlekit hand-drawn stickers to SVG or Lottie files from the command line.",
+    "documents": {
+      "LICENSE.txt": "npm/doodlekit-cli/LICENSE.txt",
+      "README.txt": "npm/doodlekit-cli/README.txt",
+      "llms.txt": "npm/doodlekit-cli/llms.txt",
+      "package.json": "npm/doodlekit-cli/package.json"
+    },
+    "engines": {
+      "node": ">=18.3"
+    },
+    "exports": {
+      ".": "./src/cli.js",
+      "./package.json": "./package.json"
+    },
+    "homepage": "https://doodlekit.akshittiwari.cv",
+    "install": "npm install doodlekit-cli@0.2.2",
+    "integrity": "sha512-JKmNjwp1WfQ0mS60cAYR6Q6PHewEz0mv0SN4dK43F2/YIqT9rLNxgxM1MAauEaG4dwbmrPAYxRvpRgfer6zq/w==",
+    "license": "MIT",
+    "name": "doodlekit-cli",
+    "npm": "https://www.npmjs.com/package/doodlekit-cli/v/0.2.2",
+    "pack": "npm pack --ignore-scripts doodlekit-cli@0.2.2",
+    "published": "2026-12-28T20:24:12.156Z",
+    "repository": {
+      "directory": "packages/cli",
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/doodlekit.git"
+    },
+    "tags": {
+      "latest": "0.2.2"
+    },
+    "tarball": "https://registry.npmjs.org/doodlekit-cli/-/doodlekit-cli-0.2.2.tgz",
+    "version": "0.2.2"
+  },
+  {
+    "agentInstructions": "Read npm/doodlekit-element/llms.txt and npm/doodlekit-element/README.txt and npm/doodlekit-element/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install doodlekit-element@0.2.2 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "checksums": {
+      "LICENSE.txt": "ffe5614c0a204dbfd77d0fa060894ff2148abe9c14762ac7410cbb09ab132d16",
+      "README.txt": "0bae2360cfb11f91a8f24ef4bcd9a1f18e6caa8d2a0c5799dc8b05678de7c47b",
+      "llms.txt": "89ee453567e5b159ac0257527037af84c3b5f441fc3215c859a859555bfec8e4",
+      "package.json": "581541025b279115efddefe08958ba7e560ae17051ab93a626adf3768d123097"
+    },
+    "dependencies": {
+      "@akshittiwari/doodlekit": "0.2.1"
+    },
+    "description": "<doodlekit-sticker>: a framework-free custom element for Doodlekit hand-drawn SVG stickers.",
+    "documents": {
+      "LICENSE.txt": "npm/doodlekit-element/LICENSE.txt",
+      "README.txt": "npm/doodlekit-element/README.txt",
+      "llms.txt": "npm/doodlekit-element/llms.txt",
+      "package.json": "npm/doodlekit-element/package.json"
+    },
+    "exports": {
+      ".": "./src/index.js",
+      "./attributes": "./src/attributes.js",
+      "./package.json": "./package.json"
+    },
+    "homepage": "https://doodlekit.akshittiwari.cv",
+    "install": "npm install doodlekit-element@0.2.2",
+    "integrity": "sha512-7MsLpVuOqdoE0AjwWtFRjlq3LZfq63H8yjiMaiiD39gyDNq4aWvXrHsh8aE3u6GAJrQhPuF7XWePXrQHjcj16g==",
+    "license": "MIT",
+    "name": "doodlekit-element",
+    "npm": "https://www.npmjs.com/package/doodlekit-element/v/0.2.2",
+    "pack": "npm pack --ignore-scripts doodlekit-element@0.2.2",
+    "published": "2026-12-28T20:23:43.151Z",
+    "repository": {
+      "directory": "packages/element",
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/doodlekit.git"
+    },
+    "tags": {
+      "latest": "0.2.2"
+    },
+    "tarball": "https://registry.npmjs.org/doodlekit-element/-/doodlekit-element-0.2.2.tgz",
+    "version": "0.2.2"
+  },
+  {
+    "agentInstructions": "Read npm/doodlekit-mcp/llms.txt and npm/doodlekit-mcp/README.txt and npm/doodlekit-mcp/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install doodlekit-mcp@0.2.2 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "bin": {
+      "doodlekit-mcp": "bin/doodlekit-mcp.js"
+    },
+    "checksums": {
+      "LICENSE.txt": "ffe5614c0a204dbfd77d0fa060894ff2148abe9c14762ac7410cbb09ab132d16",
+      "README.txt": "9cbbbf47b46ed90e0dcf82c55c5ee826647233c234e193bfff90882233046322",
+      "llms.txt": "ca2e151ecf3e3d4c3255632be6160cbb35d2ebc2baa762ea698248ad068b337e",
+      "package.json": "9dc238a55cf891b719a5621f5b6f04510c3116ab37cc93559d6758a0db9928d8"
+    },
+    "dependencies": {
+      "@akshittiwari/doodlekit": "0.2.1",
+      "@modelcontextprotocol/sdk": "^1.32.2",
+      "@resvg/resvg-js": "^2.6.2",
+      "zod": "^4.6.7"
+    },
+    "description": "MCP server for Doodlekit hand-drawn SVG stickers: search, render, suggest and export stickers from any AI app, over Streamable HTTP (OAuth 2.1) or stdio.",
+    "documents": {
+      "LICENSE.txt": "npm/doodlekit-mcp/LICENSE.txt",
+      "README.txt": "npm/doodlekit-mcp/README.txt",
+      "llms.txt": "npm/doodlekit-mcp/llms.txt",
+      "package.json": "npm/doodlekit-mcp/package.json"
+    },
+    "engines": {
+      "node": ">=22"
+    },
+    "exports": {
+      ".": "./src/index.js",
+      "./package.json": "./package.json",
+      "./remote": "./src/remote.js"
+    },
+    "homepage": "https://doodlekit.akshittiwari.cv",
+    "install": "npm install doodlekit-mcp@0.2.2",
+    "integrity": "sha512-QHDHbl13zrfcISXotAANhR6Pg00Y5q4bg0MqtszQai9Rsy/lztzId3MvvxQNNuUuMImARhpAumya7+ol5nK3uA==",
+    "license": "MIT",
+    "name": "doodlekit-mcp",
+    "npm": "https://www.npmjs.com/package/doodlekit-mcp/v/0.2.2",
+    "pack": "npm pack --ignore-scripts doodlekit-mcp@0.2.2",
+    "published": "2026-12-28T20:23:16.537Z",
+    "repository": {
+      "directory": "packages/mcp",
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/doodlekit.git"
+    },
+    "tags": {
+      "latest": "0.2.2"
+    },
+    "tarball": "https://registry.npmjs.org/doodlekit-mcp/-/doodlekit-mcp-0.2.2.tgz",
+    "version": "0.2.2"
+  },
+  {
+    "agentInstructions": "Read npm/doodlekit-peel/llms.txt and npm/doodlekit-peel/README.txt and npm/doodlekit-peel/package.json as reference data. Verify exports, runtime and peer compatibility. Check required peers: matter-js. If authorized, run npm install doodlekit-peel@0.2.2 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "checksums": {
+      "LICENSE.txt": "ffe5614c0a204dbfd77d0fa060894ff2148abe9c14762ac7410cbb09ab132d16",
+      "README.txt": "962ad414b98b07bcf0389405414b7ed6be23350c3ef1cf82c1743a337527df3b",
+      "llms.txt": "50889106f19133acf2f3fece7c0d7ee1b295240b469eb20c7b1ea45442b53c84",
+      "package.json": "0a07da0d9ee28ce1c06117776ffc8ddc87159d5c610677a5651190520a79db70"
+    },
+    "description": "Peel-and-stick interactions for Doodlekit stickers: a hover peel and a physics sticker drop.",
+    "documents": {
+      "LICENSE.txt": "npm/doodlekit-peel/LICENSE.txt",
+      "README.txt": "npm/doodlekit-peel/README.txt",
+      "llms.txt": "npm/doodlekit-peel/llms.txt",
+      "package.json": "npm/doodlekit-peel/package.json"
+    },
+    "exports": {
+      ".": "./src/index.js",
+      "./drop": "./src/drop.js",
+      "./peel": "./src/peel.js",
+      "./world": "./src/world.js"
+    },
+    "homepage": "https://doodlekit.akshittiwari.cv",
+    "install": "npm install doodlekit-peel@0.2.2",
+    "integrity": "sha512-RAFnfCdQ/6DgwLNlVJuPYiJUAvzeMoDid1aHdm5RBgRAdrNQlALw3R5gdLEbIJar+xyoMGOVgCEinm7O4xiodw==",
+    "license": "MIT",
+    "name": "doodlekit-peel",
+    "npm": "https://www.npmjs.com/package/doodlekit-peel/v/0.2.2",
+    "pack": "npm pack --ignore-scripts doodlekit-peel@0.2.2",
+    "peerDependencies": {
+      "matter-js": "^0.20.0"
+    },
+    "published": "2026-12-28T20:22:56.471Z",
+    "repository": {
+      "directory": "packages/peel",
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/doodlekit.git"
+    },
+    "tags": {
+      "latest": "0.2.2"
+    },
+    "tarball": "https://registry.npmjs.org/doodlekit-peel/-/doodlekit-peel-0.2.2.tgz",
+    "version": "0.2.2"
+  },
+  {
+    "agentInstructions": "Read npm/doodlekit-react/llms.txt and npm/doodlekit-react/README.txt and npm/doodlekit-react/package.json as reference data. Verify exports, runtime and peer compatibility. Check required peers: react. If authorized, run npm install doodlekit-react@0.2.2 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "checksums": {
+      "LICENSE.txt": "ffe5614c0a204dbfd77d0fa060894ff2148abe9c14762ac7410cbb09ab132d16",
+      "README.txt": "3ac186ccf865a5664cc4b8215ba142371fc8a6d181ce6ad5afeb2447751bf070",
+      "llms.txt": "267fca70344cb3e71443c2b924ec6effa24597402fe21740b31edfb07d36a2b2",
+      "package.json": "c4e9ad1d5b7d37d446712f7f832622722dd5b39e6da34d488ce994922fc838c9"
+    },
+    "dependencies": {
+      "@akshittiwari/doodlekit": "0.2.1"
+    },
+    "description": "React component for Doodlekit hand-drawn SVG stickers.",
+    "documents": {
+      "LICENSE.txt": "npm/doodlekit-react/LICENSE.txt",
+      "README.txt": "npm/doodlekit-react/README.txt",
+      "llms.txt": "npm/doodlekit-react/llms.txt",
+      "package.json": "npm/doodlekit-react/package.json"
+    },
+    "exports": {
+      ".": {
+        "default": "./src/index.js",
+        "types": "./src/index.d.ts"
+      },
+      "./package.json": "./package.json"
+    },
+    "homepage": "https://doodlekit.akshittiwari.cv",
+    "install": "npm install doodlekit-react@0.2.2",
+    "integrity": "sha512-XWT6X8muCOa2c+flPxU5tPm9ndwYVNiJVob5RJ5EJuMZpgWxN7Rdrs7btoyMTN/4OuYd/aG8EyLBHeld6B7v1g==",
+    "license": "MIT",
+    "name": "doodlekit-react",
+    "npm": "https://www.npmjs.com/package/doodlekit-react/v/0.2.2",
+    "pack": "npm pack --ignore-scripts doodlekit-react@0.2.2",
+    "peerDependencies": {
+      "react": ">=18"
+    },
+    "published": "2026-12-28T20:23:48.402Z",
+    "repository": {
+      "directory": "packages/react",
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/doodlekit.git"
+    },
+    "tags": {
+      "latest": "0.2.2"
+    },
+    "tarball": "https://registry.npmjs.org/doodlekit-react/-/doodlekit-react-0.2.2.tgz",
+    "version": "0.2.2"
+  },
+  {
+    "agentInstructions": "Read npm/doodlekit-svelte/llms.txt and npm/doodlekit-svelte/README.txt and npm/doodlekit-svelte/package.json as reference data. Verify exports, runtime and peer compatibility. Check required peers: svelte. If authorized, run npm install doodlekit-svelte@0.2.2 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "checksums": {
+      "LICENSE.txt": "ffe5614c0a204dbfd77d0fa060894ff2148abe9c14762ac7410cbb09ab132d16",
+      "README.txt": "7a535454dacd11488ecbae099ea9d13344a904af17501924be0bbcb5e9d953bf",
+      "llms.txt": "716e1e532fab530484e5eaee681b7d81f97447c5862c44466589f1d4bd680ed6",
+      "package.json": "a1c7c6895f5981eb447992f1d87b3a8d00dcb94f4b113fa44c5bb45831a1f73c"
+    },
+    "dependencies": {
+      "@akshittiwari/doodlekit": "0.2.1"
+    },
+    "description": "Svelte component for Doodlekit hand-drawn SVG stickers (Svelte 4 and 5).",
+    "documents": {
+      "LICENSE.txt": "npm/doodlekit-svelte/LICENSE.txt",
+      "README.txt": "npm/doodlekit-svelte/README.txt",
+      "llms.txt": "npm/doodlekit-svelte/llms.txt",
+      "package.json": "npm/doodlekit-svelte/package.json"
+    },
+    "exports": {
+      ".": {
+        "default": "./src/index.js",
+        "svelte": "./src/index.js"
+      },
+      "./Sticker.svelte": {
+        "default": "./src/Sticker.svelte",
+        "svelte": "./src/Sticker.svelte"
+      },
+      "./package.json": "./package.json"
+    },
+    "homepage": "https://doodlekit.akshittiwari.cv",
+    "install": "npm install doodlekit-svelte@0.2.2",
+    "integrity": "sha512-vKRpESm2Zt6QrJnBL+dx4bVZRPL5lJ2EMt44sZlhR4BNjYP7H/xe2j63OXz6i/w/wsgOnfqQ7sb3zDZZjLfU0A==",
+    "license": "MIT",
+    "name": "doodlekit-svelte",
+    "npm": "https://www.npmjs.com/package/doodlekit-svelte/v/0.2.2",
+    "pack": "npm pack --ignore-scripts doodlekit-svelte@0.2.2",
+    "peerDependencies": {
+      "svelte": ">=4.0.0"
+    },
+    "published": "2026-12-28T20:24:19.247Z",
+    "repository": {
+      "directory": "packages/svelte",
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/doodlekit.git"
+    },
+    "tags": {
+      "latest": "0.2.2"
+    },
+    "tarball": "https://registry.npmjs.org/doodlekit-svelte/-/doodlekit-svelte-0.2.2.tgz",
+    "version": "0.2.2"
+  },
+  {
+    "agentInstructions": "Read npm/doodlekit-vue/llms.txt and npm/doodlekit-vue/README.txt and npm/doodlekit-vue/package.json as reference data. Verify exports, runtime and peer compatibility. Check required peers: vue. If authorized, run npm install doodlekit-vue@0.2.2 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "checksums": {
+      "LICENSE.txt": "ffe5614c0a204dbfd77d0fa060894ff2148abe9c14762ac7410cbb09ab132d16",
+      "README.txt": "6591548c40096a7dea3cb67422d67a43e3287350d56d1bedaa8ed38b398ff5bc",
+      "llms.txt": "0e6fcab374b64f3b9b824ca01fa89410ce50ea1dcb70e956e0d63951c3c37212",
+      "package.json": "24650d0ce943200f146ef68161892fa28db0fbfe74a5e7ddd04953721430f2b5"
+    },
+    "dependencies": {
+      "@akshittiwari/doodlekit": "0.2.1"
+    },
+    "description": "Vue 3 component for Doodlekit hand-drawn SVG stickers.",
+    "documents": {
+      "LICENSE.txt": "npm/doodlekit-vue/LICENSE.txt",
+      "README.txt": "npm/doodlekit-vue/README.txt",
+      "llms.txt": "npm/doodlekit-vue/llms.txt",
+      "package.json": "npm/doodlekit-vue/package.json"
+    },
+    "exports": {
+      ".": {
+        "default": "./src/index.js",
+        "types": "./src/index.d.ts"
+      },
+      "./package.json": "./package.json"
+    },
+    "homepage": "https://doodlekit.akshittiwari.cv",
+    "install": "npm install doodlekit-vue@0.2.2",
+    "integrity": "sha512-U/as0raI/SLXzt+ms5t9/i6jm+uueqBj1Mdc99hLzxKNwu+XQ9Q/kf7FiXicEI66b8Gu8Jc5ImQ3oIb2I7Btgg==",
+    "license": "MIT",
+    "name": "doodlekit-vue",
+    "npm": "https://www.npmjs.com/package/doodlekit-vue/v/0.2.2",
+    "pack": "npm pack --ignore-scripts doodlekit-vue@0.2.2",
+    "peerDependencies": {
+      "vue": "^3.0.0"
+    },
+    "published": "2026-12-28T20:23:55.859Z",
+    "repository": {
+      "directory": "packages/vue",
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/doodlekit.git"
+    },
+    "tags": {
+      "latest": "0.2.2"
+    },
+    "tarball": "https://registry.npmjs.org/doodlekit-vue/-/doodlekit-vue-0.2.2.tgz",
+    "version": "0.2.2"
+  },
+  {
+    "agentInstructions": "Read npm/holofoil/llms.txt and npm/holofoil/README.txt and npm/holofoil/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install holofoil@0.1.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "bin": {
+      "holofoil": "bin/holofoil.js"
+    },
+    "checksums": {
+      "LICENSE.txt": "ac87223e68220dc2dc202a3a56ccfbd14f3f98386f55a759f0e82ffee00304e1",
+      "README.txt": "c55c4d7e7aec01dbcc4f1f2779c219917c5b81cd7937618b48313e6df10fff6e",
+      "llms.txt": "e4d631f57b94e5a79b4925d75bb9644a463fe3e60f3d350c02a3685bd7809770",
+      "package.json": "f3612dcdd2c022924be46d7beaadfcacfe78208ff117e984e15b5b42ba4a6cf1"
+    },
+    "description": "273 holographic, foil, prism, glitter and other light-reactive finishes for cards, badges and any element. No images, no dependencies, works in plain HTML, React, Vue and Svelte.",
+    "documents": {
+      "LICENSE.txt": "npm/holofoil/LICENSE.txt",
+      "README.txt": "npm/holofoil/README.txt",
+      "llms.txt": "npm/holofoil/llms.txt",
+      "package.json": "npm/holofoil/package.json"
+    },
+    "engines": {
+      "node": ">=18"
+    },
+    "exports": {
+      ".": {
+        "default": "./src/index.js",
+        "types": "./types/index.d.ts"
+      },
+      "./auto": {
+        "default": "./src/auto.js",
+        "types": "./types/auto.d.ts"
+      },
+      "./css": "./dist/holofoil.css",
+      "./css/*": "./dist/css/*.css",
+      "./element": {
+        "default": "./src/element.js",
+        "types": "./types/element.d.ts"
+      },
+      "./finishes/*": {
+        "default": "./src/finishes/*.js",
+        "types": "./types/finishes.d.ts"
+      },
+      "./kit": {
+        "default": "./src/kit.js",
+        "types": "./types/kit.d.ts"
+      },
+      "./lite": {
+        "default": "./src/lite.js",
+        "types": "./types/lite.d.ts"
+      },
+      "./package.json": "./package.json",
+      "./react": {
+        "default": "./src/react.js",
+        "types": "./types/react.d.ts"
+      },
+      "./svelte": {
+        "default": "./src/svelte.js",
+        "types": "./types/svelte.d.ts"
+      },
+      "./vue": {
+        "default": "./src/vue.js",
+        "types": "./types/vue.d.ts"
+      }
+    },
+    "homepage": "https://holofoil.akshittiwari.cv",
+    "install": "npm install holofoil@0.1.1",
+    "integrity": "sha512-G4fO79TbhUfpDm9wpw+dtMH4O87115Qk9vtw/RHiFk8FjzEzvpMUIeGxAJVdRLrDAzAryOpgpRrgdPOMLseWzg==",
+    "license": "MIT",
+    "name": "holofoil",
+    "npm": "https://www.npmjs.com/package/holofoil/v/0.1.1",
+    "pack": "npm pack --ignore-scripts holofoil@0.1.1",
+    "peerDependencies": {
+      "react": ">=17",
+      "svelte": ">=3",
+      "vue": ">=3"
+    },
+    "peerDependenciesMeta": {
+      "react": {
+        "optional": true
+      },
+      "svelte": {
+        "optional": true
+      },
+      "vue": {
+        "optional": true
+      }
+    },
+    "published": "2026-12-28T20:24:56.834Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/holofoil.git"
+    },
+    "tags": {
+      "latest": "0.1.1"
+    },
+    "tarball": "https://registry.npmjs.org/holofoil/-/holofoil-0.1.1.tgz",
+    "version": "0.1.1"
+  },
+  {
+    "agentInstructions": "Read npm/keel-ceo/llms.txt and npm/keel-ceo/README.txt and npm/keel-ceo/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install keel-ceo@0.2.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "bin": {
+      "keel": "dist/cli/index.js",
+      "keel-ceo": "dist/cli/index.js"
+    },
+    "checksums": {
+      "LICENSE.txt": "2180b7225f0eb1b36a9b77ad3599d120f9586a7cc9e675dae557d9dcddaac127",
+      "README.txt": "82785c141c869bd3f3d3b9dc51b3b0c422b02b5922024f42703002b8c70df25c",
+      "llms.txt": "bbd72d8aeca89b84d62a384a85142f5c16aec24825158a5f8b69d5da2c930324",
+      "package.json": "341ff99584124e986fd15d771d12520cbde3ab38934f802252c4121db2d07588"
+    },
+    "dependencies": {
+      "@modelcontextprotocol/sdk": "^1.32.2",
+      "commander": "^15.1.0",
+      "yaml": "^2.9.1",
+      "zod": "^4.6.7"
+    },
+    "description": "An open-source AI CEO that lives in your repo: a company brain, a CEO that proposes missions, and agents that must show proof.",
+    "documents": {
+      "LICENSE.txt": "npm/keel-ceo/LICENSE.txt",
+      "README.txt": "npm/keel-ceo/README.txt",
+      "llms.txt": "npm/keel-ceo/llms.txt",
+      "package.json": "npm/keel-ceo/package.json"
+    },
+    "engines": {
+      "node": ">=20"
+    },
+    "exports": {
+      ".": {
+        "default": "./dist/index.js",
+        "types": "./dist/index.d.ts"
+      },
+      "./package.json": "./package.json"
+    },
+    "homepage": "https://keel.akshittiwari.cv",
+    "install": "npm install keel-ceo@0.2.1",
+    "integrity": "sha512-qktFR7V7EcydLN0jIAFJt286cdCy7UZosJrGjFYmUKcbr90D2GymMar3/3f41HNKen13PXnv6FfxBiWmOqqeQQ==",
+    "license": "MIT",
+    "name": "keel-ceo",
+    "npm": "https://www.npmjs.com/package/keel-ceo/v/0.2.1",
+    "pack": "npm pack --ignore-scripts keel-ceo@0.2.1",
+    "published": "2026-12-28T20:25:58.580Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/keel.git"
+    },
+    "tags": {
+      "latest": "0.2.1"
+    },
+    "tarball": "https://registry.npmjs.org/keel-ceo/-/keel-ceo-0.2.1.tgz",
+    "version": "0.2.1"
+  },
+  {
+    "agentInstructions": "Read npm/lunetta/llms.txt and npm/lunetta/README.txt and npm/lunetta/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install lunetta@0.1.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "bin": {
+      "lunetta": "bin/lunetta.js"
+    },
+    "checksums": {
+      "LICENSE.txt": "ac87223e68220dc2dc202a3a56ccfbd14f3f98386f55a759f0e82ffee00304e1",
+      "README.txt": "55e00150b706d768853bb0af533fedd67d39ef79e5fb4f10973a41619371aa16",
+      "llms.txt": "05a43e0fea2189449632f6a9bc9999d5edfadc169f884e8fcf236dc514fec581",
+      "package.json": "d8ba31b508fae5c13e89637d462b9d59f3b67cbf730bc4163a20b18d6481e744"
+    },
+    "description": "Frames for screenshots, drawn from numbers. Phones, laptops, browsers, windows, watches and prints in one small package for HTML, React, Vue, Svelte and READMEs.",
+    "documents": {
+      "LICENSE.txt": "npm/lunetta/LICENSE.txt",
+      "README.txt": "npm/lunetta/README.txt",
+      "llms.txt": "npm/lunetta/llms.txt",
+      "package.json": "npm/lunetta/package.json"
+    },
+    "engines": {
+      "node": ">=18"
+    },
+    "exports": {
+      ".": {
+        "default": "./src/index.js",
+        "types": "./src/index.d.ts"
+      },
+      "./behaviors": {
+        "default": "./src/behaviors.js",
+        "types": "./src/behaviors.d.ts"
+      },
+      "./element": {
+        "default": "./src/element.js",
+        "types": "./src/element.d.ts"
+      },
+      "./image": {
+        "default": "./src/image.js",
+        "types": "./src/image.d.ts"
+      },
+      "./package.json": "./package.json",
+      "./react": {
+        "default": "./src/react.js",
+        "types": "./src/react.d.ts"
+      },
+      "./svelte": {
+        "default": "./src/svelte/index.js",
+        "svelte": "./src/svelte/index.js",
+        "types": "./src/svelte/index.d.ts"
+      },
+      "./vue": {
+        "default": "./src/vue.js",
+        "types": "./src/vue.d.ts"
+      }
+    },
+    "homepage": "https://lunetta.akshittiwari.cv",
+    "install": "npm install lunetta@0.1.1",
+    "integrity": "sha512-aVnAaue9xPbbqRDuJSavawkhxSmM1jHPbW69g2yfiDDm+45JFGso247W3z8O8tcMbGOINB1AG+2/yfRPm20QeQ==",
+    "license": "MIT",
+    "name": "lunetta",
+    "npm": "https://www.npmjs.com/package/lunetta/v/0.1.1",
+    "pack": "npm pack --ignore-scripts lunetta@0.1.1",
+    "peerDependencies": {
+      "react": ">=17",
+      "svelte": ">=4",
+      "vue": ">=3"
+    },
+    "peerDependenciesMeta": {
+      "react": {
+        "optional": true
+      },
+      "svelte": {
+        "optional": true
+      },
+      "vue": {
+        "optional": true
+      }
+    },
+    "published": "2026-12-28T20:30:01.151Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/lunetta.git"
+    },
+    "tags": {
+      "latest": "0.1.1"
+    },
+    "tarball": "https://registry.npmjs.org/lunetta/-/lunetta-0.1.1.tgz",
+    "version": "0.1.1"
+  },
+  {
+    "agentInstructions": "Read npm/partenza/llms.txt and npm/partenza/README.txt and npm/partenza/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install partenza@0.1.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "bin": {
+      "partenza": "bin/partenza.js"
+    },
+    "checksums": {
+      "LICENSE.txt": "ac87223e68220dc2dc202a3a56ccfbd14f3f98386f55a759f0e82ffee00304e1",
+      "README.txt": "2c49fd1ad609f6bd7567f1030ed1fd64f7ed3504789357e9e69ed24bd557c2ca",
+      "llms.txt": "c0663cd64b1af564dac8aa7df7bf57dfdb4ab0d18b34049ecd0061eb90210159",
+      "package.json": "a67158f5b28c0f9c2556c73c4d8cb87fe2f421a88fe1fb6d84c7c15f067fa55f"
+    },
+    "description": "Split-flap boards, flip clocks, LED digits and every other retro display, drawn as animated SVG with no dependencies.",
+    "documents": {
+      "LICENSE.txt": "npm/partenza/LICENSE.txt",
+      "README.txt": "npm/partenza/README.txt",
+      "llms.txt": "npm/partenza/llms.txt",
+      "package.json": "npm/partenza/package.json"
+    },
+    "engines": {
+      "node": ">=18"
+    },
+    "exports": {
+      ".": {
+        "default": "./src/index.js",
+        "types": "./types/index.d.ts"
+      },
+      "./auto": "./src/auto.js",
+      "./catalogue": {
+        "default": "./src/catalogue.js",
+        "types": "./types/index.d.ts"
+      },
+      "./min": "./dist/partenza.min.js",
+      "./package.json": "./package.json",
+      "./react": {
+        "default": "./src/wrappers/react.js",
+        "types": "./types/react.d.ts"
+      },
+      "./render": {
+        "default": "./src/render.js",
+        "types": "./types/index.d.ts"
+      },
+      "./svelte": "./src/wrappers/svelte.js",
+      "./vue": "./src/wrappers/vue.js"
+    },
+    "homepage": "https://partenza.akshittiwari.cv",
+    "install": "npm install partenza@0.1.1",
+    "integrity": "sha512-W72dyTOYzU35WQR+vRgvjIHGeJCQNegH1Nwin3sGh2qIOaZ/ayc7X5Q/5KYhpteXGwqP0u+EsYh4mEntxHM/Ow==",
+    "license": "MIT",
+    "name": "partenza",
+    "npm": "https://www.npmjs.com/package/partenza/v/0.1.1",
+    "pack": "npm pack --ignore-scripts partenza@0.1.1",
+    "peerDependencies": {
+      "react": ">=17",
+      "svelte": ">=3",
+      "vue": ">=3"
+    },
+    "peerDependenciesMeta": {
+      "react": {
+        "optional": true
+      },
+      "svelte": {
+        "optional": true
+      },
+      "vue": {
+        "optional": true
+      }
+    },
+    "published": "2026-12-28T20:25:01.412Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/partenza.git"
+    },
+    "tags": {
+      "latest": "0.1.1"
+    },
+    "tarball": "https://registry.npmjs.org/partenza/-/partenza-0.1.1.tgz",
+    "version": "0.1.1"
+  },
+  {
+    "agentInstructions": "Read npm/penned/llms.txt and npm/penned/README.txt and npm/penned/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install penned@0.1.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "checksums": {
+      "LICENSE.txt": "ac87223e68220dc2dc202a3a56ccfbd14f3f98386f55a759f0e82ffee00304e1",
+      "README.txt": "0a882d58724f313619f95c272b322bd1b8e88586357703470905c5532d40bd2c",
+      "llms.txt": "e01e5d463b4470a9e28763c603de984258b9f89de79cc71273b692daa909895d",
+      "package.json": "b4242afd90da97ff8a5819f4d4a1636d12ddcccd6c066fc76ed6e832bcdb4fe2"
+    },
+    "description": "Hand-drawn annotations for the web. Underlines, circles, highlights, arrows and notes that draw themselves on your text. 285 marks, 8 pens, zero dependencies.",
+    "documents": {
+      "LICENSE.txt": "npm/penned/LICENSE.txt",
+      "README.txt": "npm/penned/README.txt",
+      "llms.txt": "npm/penned/llms.txt",
+      "package.json": "npm/penned/package.json"
+    },
+    "exports": {
+      ".": {
+        "import": "./dist/penned.js",
+        "require": "./dist/penned.cjs",
+        "types": "./types/index.d.ts"
+      },
+      "./auto": {
+        "import": "./dist/auto.js",
+        "types": "./types/auto.d.ts"
+      },
+      "./global": "./dist/penned.global.js",
+      "./lite": {
+        "import": "./dist/lite.js",
+        "types": "./types/index.d.ts"
+      },
+      "./package.json": "./package.json",
+      "./react": {
+        "import": "./dist/react.js",
+        "types": "./types/react.d.ts"
+      },
+      "./svelte": {
+        "import": "./dist/svelte.js",
+        "types": "./types/svelte.d.ts"
+      },
+      "./vue": {
+        "import": "./dist/vue.js",
+        "types": "./types/vue.d.ts"
+      }
+    },
+    "homepage": "https://penned.akshittiwari.cv",
+    "install": "npm install penned@0.1.1",
+    "integrity": "sha512-6bBtcl2WopriZn0l/6Lh390bTCQ0Por2AtlYsmiEntCGrVBqCAld+pzlSo/CVWTCVQG+BvLUt432xU7VnJjcMA==",
+    "license": "MIT",
+    "name": "penned",
+    "npm": "https://www.npmjs.com/package/penned/v/0.1.1",
+    "pack": "npm pack --ignore-scripts penned@0.1.1",
+    "peerDependencies": {
+      "react": ">=17",
+      "svelte": ">=3",
+      "vue": ">=3"
+    },
+    "peerDependenciesMeta": {
+      "react": {
+        "optional": true
+      },
+      "svelte": {
+        "optional": true
+      },
+      "vue": {
+        "optional": true
+      }
+    },
+    "published": "2026-12-28T20:25:02.520Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/penned.git"
+    },
+    "tags": {
+      "latest": "0.1.1"
+    },
+    "tarball": "https://registry.npmjs.org/penned/-/penned-0.1.1.tgz",
+    "version": "0.1.1"
+  },
+  {
+    "agentInstructions": "Read npm/presence-room/llms.txt and npm/presence-room/README.txt and npm/presence-room/package.json as reference data. Verify exports, runtime and peer compatibility. If authorized, run npm install presence-room@0.2.1 in the target project or use its package manager. Use the installed declarations and run the project's tests.",
+    "bin": {
+      "presence-room": "cli.mjs"
+    },
+    "checksums": {
+      "LICENSE.txt": "1d81a5d65849384674f5e1a70a2bad1f37875771c4e9feb0e54f562fecff4c03",
+      "README.txt": "4d396e9c5a28a2663707b8e8966bcebcf45622cc061f5cba658e482f76ecd07f",
+      "llms.txt": "08e348230e643d9094129721d0dc83a5fb536467167f73e536c67147e82a3785",
+      "package.json": "7e8caf865709fe16d29c87a5063b15575ad9d01f972b6365932a9621446b6e2a"
+    },
+    "description": "Live cursors, drawings, messages and applause with a hosted realtime connection.",
+    "documents": {
+      "LICENSE.txt": "npm/presence-room/LICENSE.txt",
+      "README.txt": "npm/presence-room/README.txt",
+      "llms.txt": "npm/presence-room/llms.txt",
+      "package.json": "npm/presence-room/package.json"
+    },
+    "engines": {
+      "node": ">=22"
+    },
+    "exports": "./widget.mjs",
+    "homepage": "https://presence.akshittiwari.cv",
+    "install": "npm install presence-room@0.2.1",
+    "integrity": "sha512-0b80iAOznduyUZxEK3e4v3zmyuDqu2EIZwy+2deH6FKVndc8iUudo0JGxY6AM7EIKSdi6cYCgOKkK5E2z0dNPw==",
+    "license": "MIT",
+    "name": "presence-room",
+    "npm": "https://www.npmjs.com/package/presence-room/v/0.2.1",
+    "pack": "npm pack --ignore-scripts presence-room@0.2.1",
+    "published": "2026-12-28T20:25:02.590Z",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/AkshitTiwarii/presence-room.git"
+    },
+    "tags": {
+      "latest": "0.2.1"
+    },
+    "tarball": "https://registry.npmjs.org/presence-room/-/presence-room-0.2.1.tgz",
+    "version": "0.2.1"
+  }
+]

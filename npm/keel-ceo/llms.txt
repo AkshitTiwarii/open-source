@@ -1,0 +1,44 @@
+# keel-ceo
+
+> Plan missions, track evidence and review agent work from your repository.
+
+Runtime dependencies: @modelcontextprotocol/sdk, commander, yaml, zod.
+
+Node.js 20+ CLI and library. No UI framework required.
+
+## Install
+
+```sh
+npm install keel-ceo
+```
+
+## Quick start
+
+```js
+import { paths, loadMissions } from 'keel-ceo';
+console.log(loadMissions(paths(process.cwd())));
+```
+
+## API
+
+paths(root = findRoot()): Paths
+loadMissions(p: Paths): Mission[]
+createServer(p: Paths, opts: ServerOptions = {}): McpServer
+Run npx keel-ceo init in the project to initialize .company/.
+
+```ts
+export interface ServerOptions {
+    server?: McpServer;
+    verify?: Verifier;
+    observe?: () => Promise<Observations>;
+    afterChange?: (tool: string) => Promise<string | undefined>;
+    noBrainHint?: string;
+    approveHint?: string;
+}
+```
+
+## Links
+
+- [Playground and docs](https://keel.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/keel)
+- [Akshit Tiwari](https://akshittiwari.cv)

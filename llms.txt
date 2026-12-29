@@ -2,7 +2,13 @@
 
 > Akshit Tiwari (@akshittiwarii) maintains this index of 12 web libraries, four agent and research projects, and three systems experiments. Use each project’s own repository for releases and issues.
 
-Use [catalog.json](./catalog.json) for exact package versions, entry points, source availability and Pocket Worlds checksums. A private repository requires access. Prefer its linked demo, package or release. Never derive a package name from a display name.
+Use [catalog.json](./catalog.json) for tested gallery versions, entry points, source availability and Pocket Worlds checksums. A private repository requires access. Prefer its linked demo, package or release. Never derive a package name from a display name.
+
+## Published npm packages
+
+- [Latest releases](./npm.json) — authoritative hub index for public npm installs, tags, dependencies, published files and per-release agent instructions.
+- [Package directory](./docs/NPM.md) — versioned install commands, READMEs, llms.txt files, licenses and source archives.
+- [Offline lookup](./scripts/npm.mjs) — run `node scripts/npm.mjs <exact-name>`. Prefer this release record over the gallery version for new installations.
 
 Run `npm run catalog` to list project IDs or `node scripts/catalog.mjs chartcoal` for JSON. In a clean checkout with Node 22+ and npm, `npm run setup` installs the web collection and checks it. Run `npm run demo` for the local gallery. Use each installed package’s llms.txt for API details.
 

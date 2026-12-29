@@ -1,0 +1,84 @@
+{
+  "name": "keel-ceo",
+  "version": "0.2.1",
+  "description": "An open-source AI CEO that lives in your repo: a company brain, a CEO that proposes missions, and agents that must show proof.",
+  "license": "MIT",
+  "homepage": "https://keel.akshittiwari.cv",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/keel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/keel/issues"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "keel": "dist/cli/index.js",
+    "keel-ceo": "dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "templates",
+    "plugin",
+    "README.md",
+    "LICENSE",
+    "llms.txt"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-assets.mjs",
+    "dev": "tsx src/cli/index.ts",
+    "test": "node --test --import tsx test/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "commander": "^15.1.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "keywords": [
+    "ai-ceo",
+    "mcp",
+    "claude-code",
+    "codex",
+    "agents",
+    "automation",
+    "cli",
+    "typescript",
+    "missions",
+    "akshittiwari"
+  ],
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# doodlekit-peel
+
+> Make a sticker curl on hover or keyboard focus.
+
+Zero direct runtime dependencies. Peers: matter-js ^0.20.0.
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte.
+
+## Install
+
+```sh
+npm install doodlekit-peel matter-js
+```
+
+## Quick start
+
+```js
+import { peelable } from 'doodlekit-peel';
+const badge = document.body.appendChild(document.createElement('button'));
+badge.textContent = 'Peel me';
+const dispose = peelable(badge, { corner: 'br' });
+```
+
+## API
+
+peelable(el, { corner = 'br', lift = 6, curl = 0.26, follow = true, shadow = true, paper = '#ffffff', focusable = false } = {}) returns a cleanup function. drop(container, opts = {}) uses Matter.js.
+
+## Links
+
+- [Playground and docs](https://doodlekit.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/doodlekit)
+- [Akshit Tiwari](https://akshittiwari.cv)

@@ -1,0 +1,59 @@
+# doodlekit-react
+
+> Render an animated Doodlekit sticker in React.
+
+Runtime dependencies: @akshittiwari/doodlekit. Peers: react >=18.
+
+React 18+
+
+## Install
+
+```sh
+npm install doodlekit-react @akshittiwari/doodlekit
+```
+
+## Quick start
+
+```jsx
+import { Sticker } from 'doodlekit-react';
+import { rocket } from '@akshittiwari/doodlekit/stickers/rocket';
+
+export default function Launch() {
+  return <Sticker sticker={rocket} pen="ink" draw />;
+}
+```
+
+## API
+
+```ts
+export declare const Sticker: ForwardRefExoticComponent<StickerProps & RefAttributes<StickerHandle>>;
+export interface StickerProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'id' | 'children'> {
+  sticker?: StickerData;
+  name?: string;
+  pen?: Pen;
+  draw?: boolean;
+  duration?: number;
+  boil?: boolean;
+  idle?: Idle | null;
+  colors?: Partial<Record<ColorSlot, string>>;
+  vars?: boolean;
+  cut?: boolean;
+  shadow?: boolean;
+  seed?: number;
+  size?: number | string;
+  title?: string;
+  css?: boolean;
+  id?: string;
+  replayOnHover?: boolean;
+  className?: string;
+  style?: CSSProperties;
+}
+```
+
+See ./src/index.d.ts for referenced types and overloads.
+
+## Links
+
+- [Playground and docs](https://doodlekit.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/doodlekit)
+- [Akshit Tiwari](https://akshittiwari.cv)

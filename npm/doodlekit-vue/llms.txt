@@ -1,0 +1,57 @@
+# doodlekit-vue
+
+> Render an animated Doodlekit sticker in Vue 3.
+
+Runtime dependencies: @akshittiwari/doodlekit. Peers: vue ^3.0.0.
+
+Vue 3
+
+## Install
+
+```sh
+npm install doodlekit-vue @akshittiwari/doodlekit
+```
+
+## Quick start
+
+```vue
+<script setup>
+import { Sticker } from 'doodlekit-vue';
+import { rocket } from '@akshittiwari/doodlekit/stickers/rocket';
+</script>
+
+<template><Sticker :sticker="rocket" pen="ink" draw /></template>
+```
+
+## API
+
+```ts
+export declare const Sticker: DefineComponent<StickerProps>;
+export interface StickerProps {
+  sticker?: StickerData | null;
+  name?: string | null;
+  pen?: Pen;
+  draw?: boolean;
+  duration?: number;
+  boil?: boolean;
+  idle?: Idle | null;
+  colors?: Record<string, string>;
+  vars?: boolean;
+  cut?: boolean;
+  shadow?: boolean;
+  seed?: number;
+  size?: number | string;
+  title?: string;
+  css?: boolean;
+  id?: string;
+  replayOnHover?: boolean;
+}
+```
+
+See ./src/index.d.ts for referenced types and overloads.
+
+## Links
+
+- [Playground and docs](https://doodlekit.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/doodlekit)
+- [Akshit Tiwari](https://akshittiwari.cv)

@@ -9,6 +9,7 @@
 </p>
 <p align="center">
 <a href="docs/ANIMATIONS.md"><strong>Find an animation</strong></a> &nbsp; · &nbsp;
+<a href="docs/NPM.md"><strong>Browse npm packages</strong></a> &nbsp; · &nbsp;
 <a href="#run-all-12-libraries">Run the gallery</a> &nbsp; · &nbsp;
 <a href="#walkthrough">Watch the tour</a> &nbsp; · &nbsp;
 <a href="docs/EXPANDED.md">Expanded directory</a> &nbsp; · &nbsp;
@@ -22,7 +23,7 @@ Use this repository to bring an effect from [my animation gallery](https://akshi
 | Goal | Start here |
 |---|---|
 | Add one interaction to an existing app | Find it in the [animation directory](docs/ANIMATIONS.md). Preview it, inspect its source, then run its install command in your app. |
-| Reuse a library across several pages | Browse [web libraries](#web) for charts, avatars, typography and effects. Each has its own package or module. |
+| Install a library or update an existing one | Find the latest release in the [npm directory](docs/NPM.md). Each row includes a versioned install command, original documentation and a link to the published archive. |
 | Experiment before changing your app | [Run the local gallery](#run-all-12-libraries) in a separate checkout. It demonstrates twelve libraries and leaves your application untouched. |
 | Work with a coding agent | Copy a prompt below or explore the [agent tools](#agents) for approvals, planning and discovery. |
 
@@ -92,6 +93,27 @@ node scripts/animation.mjs show contribution-skyline
 For full source as JSON, run `node scripts/animation.mjs source contribution-skyline`. The [animation catalog](animations.json) lists the exact registry URL and install command for each effect.
 
 Use `node scripts/animation.mjs offline contribution-skyline` to read the saved files without a network connection. The [sync workflow](https://github.com/AkshitTiwarii/open-source/actions/workflows/animations.yml) checks the website registry hourly for new entries.
+
+## Find a published package
+
+The [npm directory](docs/NPM.md) updates automatically when new releases appear on npm. It includes packages that do not yet have a gallery example. The local gallery keeps its tested versions, so it can differ from the latest release.
+
+Use Node.js in this checkout to list packages or inspect one release. These commands only read local files.
+
+```sh
+node scripts/npm.mjs
+node scripts/npm.mjs chartcoal
+```
+
+**Copy this prompt to install or upgrade a package**
+
+```text
+Read npm.json in AkshitTiwarii/open-source and find chartcoal.
+Compare its latest release with my app's installed version. Read its published
+README and llms.txt, check peer dependencies and flag any breaking changes.
+Install or upgrade it with my project's package manager, update affected
+imports and run the project checks. Report the version and files changed.
+```
 
 ## Try a library without the gallery
 

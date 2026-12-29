@@ -1,0 +1,112 @@
+# chartcoal
+
+> Draw a hand-sketched SVG chart from data.
+
+Zero direct runtime dependencies. Peers: react >=17 (optional), vue >=3 (optional).
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte. Entry points: chartcoal/react, chartcoal/vue, chartcoal/svelte, chartcoal/element.
+
+## Install
+
+```sh
+npm install chartcoal
+```
+
+## Quick start
+
+```js
+import { chart } from 'chartcoal';
+const svg = chart({ type: 'bar', data: { Mon: 3, Tue: 5 } });
+console.log(svg);
+```
+
+## API
+
+```ts
+export function chart(options?: ChartOptions): string;
+export interface ChartOptions {
+  type?: ChartType | (string & {});
+  data?: ChartData;
+  labels?: string[];
+  series?: Array<Series | Array<number | null>>;
+  names?: string[];
+  theme?: Theme;
+  pen?: Pen;
+  fill?: Fill;
+  palette?: Palette;
+  colors?: string[];
+  paper?: Paper | boolean;
+  ink?: string;
+  background?: string;
+  seed?: number;
+  roughness?: number;
+  texture?: boolean;
+  animate?: boolean;
+  speed?: number;
+
+  width?: number;
+  height?: number;
+  title?: string;
+  subtitle?: string;
+  legend?: boolean;
+  xLabel?: string;
+  yLabel?: string;
+  axes?: boolean | 'arrows';
+  grid?: boolean;
+  values?: boolean;
+  min?: number;
+  max?: number;
+  zero?: boolean;
+  prefix?: string;
+  suffix?: string;
+  xPrefix?: string;
+  xSuffix?: string;
+  format?: (value: number) => string;
+  font?: string;
+  fontSize?: number;
+  notes?: Note[];
+  goal?: number | { value: number; label?: string } | Array<number | { value: number; label?: string }>;
+  highlight?: string | number | Array<string | number>;
+  vary?: boolean;
+  stacked?: boolean | 'percent';
+  smooth?: boolean;
+  step?: boolean;
+  area?: boolean;
+  points?: boolean;
+  trend?: boolean;
+  donut?: boolean;
+  center?: string | false;
+  centerLabel?: string;
+  percent?: boolean;
+  bins?: number;
+  total?: boolean | string;
+  icon?: Icon;
+  icons?: Icon[];
+  per?: number;
+  rows?: number;
+  cols?: number;
+  value?: number | string;
+  label?: string;
+  delta?: number | string;
+  deltaLabel?: string;
+  lowerIsBetter?: boolean;
+  note?: string;
+  quadrants?: [string, string, string, string] | string[];
+  xMin?: number;
+  xMax?: number;
+  today?: string | number;
+  todayLabel?: string;
+  lowest?: boolean;
+  start?: string;
+  target?: number;
+  strict?: boolean;
+}
+```
+
+See ./types/index.d.ts for referenced types and overloads.
+
+## Links
+
+- [Playground and docs](https://chartcoal.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/chartcoal)
+- [Akshit Tiwari](https://akshittiwari.cv)

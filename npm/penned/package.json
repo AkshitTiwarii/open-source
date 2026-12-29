@@ -1,0 +1,110 @@
+{
+  "name": "penned",
+  "version": "0.1.1",
+  "description": "Hand-drawn annotations for the web. Underlines, circles, highlights, arrows and notes that draw themselves on your text. 285 marks, 8 pens, zero dependencies.",
+  "keywords": [
+    "annotations",
+    "hand-drawn",
+    "underline",
+    "highlighter",
+    "animation",
+    "svg",
+    "react",
+    "vue",
+    "svelte",
+    "zero-dependency",
+    "akshittiwari"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/penned.git"
+  },
+  "homepage": "https://penned.akshittiwari.cv",
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/penned/issues"
+  },
+  "type": "module",
+  "main": "./dist/penned.cjs",
+  "module": "./dist/penned.js",
+  "types": "./types/index.d.ts",
+  "unpkg": "./dist/penned.global.js",
+  "jsdelivr": "./dist/penned.global.js",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./dist/penned.js",
+      "require": "./dist/penned.cjs"
+    },
+    "./lite": {
+      "types": "./types/index.d.ts",
+      "import": "./dist/lite.js"
+    },
+    "./auto": {
+      "types": "./types/auto.d.ts",
+      "import": "./dist/auto.js"
+    },
+    "./react": {
+      "types": "./types/react.d.ts",
+      "import": "./dist/react.js"
+    },
+    "./vue": {
+      "types": "./types/vue.d.ts",
+      "import": "./dist/vue.js"
+    },
+    "./svelte": {
+      "types": "./types/svelte.d.ts",
+      "import": "./dist/svelte.js"
+    },
+    "./global": "./dist/penned.global.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "types",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "llms.txt"
+  ],
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "svelte": ">=3",
+    "vue": ">=3"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    },
+    "svelte": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "esbuild": "^0.25.12"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
+}

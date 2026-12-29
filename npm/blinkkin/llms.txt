@@ -1,0 +1,46 @@
+# blinkkin
+
+> Create an animated SVG avatar from a seed and a state.
+
+Zero direct runtime dependencies. Peers: react ^18.2.0 || ^19.0.0 (optional).
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte. Entry points: blinkkin/react, blinkkin/server.
+
+## Install
+
+```sh
+npm install blinkkin
+```
+
+## Quick start
+
+```js
+import { blinkkin } from 'blinkkin';
+console.log(blinkkin('Akshit', 'Idle', { size: 96 }));
+```
+
+## API
+
+```ts
+export declare function blinkkin(seed: Mark | string, state?: State | number, options?: Options): string
+export interface Options {
+  shape?: Shape
+  palette?: Palette
+  size?: number
+  speed?: number
+  accent?: string
+  eyes?: string
+  marks?: 'Auto' | 'Always' | 'Never'
+  mirror?: 'On' | 'Off'
+  season?: 'Auto' | 'None' | 'Spring' | 'Summer' | 'Autumn' | 'Winter'
+  motion?: 'Animated' | 'Still'
+}
+```
+
+See ./blinkkin.d.mts for referenced types and overloads.
+
+## Links
+
+- [Playground and docs](https://blinkkin.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/blinkkin)
+- [Akshit Tiwari](https://akshittiwari.cv)

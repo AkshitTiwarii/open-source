@@ -1,0 +1,73 @@
+{
+  "name": "@akshittiwari/doodlekit",
+  "version": "0.2.1",
+  "description": "Hand-drawn SVG stickers with crayon, ink, marker and pencil pens, draw-on animation and Lottie export. Art is CC0, code is MIT.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./stickers": "./src/stickers/index.js",
+    "./stickers/*": "./src/stickers/*.js",
+    "./lottie": "./src/lottie.js",
+    "./render": "./src/render.js",
+    "./manifest.json": "./manifest.json",
+    "./svg/*": "./dist/svg/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "dist/svg",
+    "manifest.json",
+    "README.md",
+    "LICENSE",
+    "llms.txt"
+  ],
+  "scripts": {
+    "build": "node ../../tools/build-stickers.mjs",
+    "prepack": "node ../../tools/build-stickers.mjs",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "keywords": [
+    "svg",
+    "stickers",
+    "hand-drawn",
+    "lottie",
+    "animation",
+    "crayon",
+    "icons",
+    "illustration",
+    "doodlekit",
+    "zero-dependency",
+    "akshittiwari"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/doodlekit.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://doodlekit.akshittiwari.cv",
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/doodlekit/issues"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# presence-room
+
+> Add shared cursors, chat and drawing to a page.
+
+Zero direct runtime dependencies.
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte.
+
+## Install
+
+```sh
+npm install presence-room
+```
+
+## Quick start
+
+```js
+import { presence } from 'presence-room';
+const disconnect = presence({ room: 'launch', chat: true });
+// Call disconnect() when the page unmounts.
+```
+
+## API
+
+presence({server='https://presence-room-live.vercel.app',room=pageRoom(),onCount=()=>{},avatar,local=false,accent='#24231d',position='center',trails=true,chat=true,pen=true,reactions=true}={})
+Returns a cleanup function. The default server is hosted. Use local: true for local mode.
+
+## Links
+
+- [Playground and docs](https://presence.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/presence-room)
+- [Akshit Tiwari](https://akshittiwari.cv)

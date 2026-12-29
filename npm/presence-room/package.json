@@ -1,0 +1,56 @@
+{
+  "name": "presence-room",
+  "version": "0.2.1",
+  "description": "Live cursors, drawings, messages and applause with a hosted realtime connection.",
+  "type": "module",
+  "exports": "./widget.mjs",
+  "bin": {
+    "presence-room": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/presence-room.git"
+  },
+  "files": [
+    "widget.mjs",
+    "cli.mjs",
+    "README.md",
+    "LICENSE",
+    "llms.txt"
+  ],
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
+  "homepage": "https://presence.akshittiwari.cv",
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/presence-room/issues"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "live-cursors",
+    "realtime",
+    "collaboration",
+    "drawing",
+    "chat",
+    "multiplayer",
+    "widget",
+    "javascript",
+    "zero-dependency",
+    "akshittiwari"
+  ]
+}

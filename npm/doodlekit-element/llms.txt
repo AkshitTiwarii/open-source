@@ -1,0 +1,33 @@
+# doodlekit-element
+
+> Register a custom element for animated SVG stickers.
+
+Runtime dependencies: @akshittiwari/doodlekit.
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte.
+
+## Install
+
+```sh
+npm install doodlekit-element @akshittiwari/doodlekit
+```
+
+## Quick start
+
+```js
+import { defineDoodlekit } from 'doodlekit-element';
+import { rocket } from '@akshittiwari/doodlekit/stickers/rocket';
+defineDoodlekit({ rocket });
+document.body.insertAdjacentHTML('beforeend', '<doodlekit-sticker sticker="rocket" draw></doodlekit-sticker>');
+```
+
+## API
+
+defineDoodlekit(stickers, { tag = 'doodlekit-sticker', registry = globalThis.customElements } = {})
+Attributes include sticker, pen, draw, boil, idle and primary. Register each sticker by name before use.
+
+## Links
+
+- [Playground and docs](https://doodlekit.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/doodlekit)
+- [Akshit Tiwari](https://akshittiwari.cv)

@@ -1,0 +1,68 @@
+{
+  "name": "doodlekit-peel",
+  "version": "0.2.2",
+  "description": "Peel-and-stick interactions for Doodlekit stickers: a hover peel and a physics sticker drop.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./peel": "./src/peel.js",
+    "./drop": "./src/drop.js",
+    "./world": "./src/world.js"
+  },
+  "main": "./src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "llms.txt"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node test/physics.test.mjs && node test/dom.test.mjs"
+  },
+  "peerDependencies": {
+    "matter-js": "^0.20.0"
+  },
+  "devDependencies": {
+    "matter-js": "^0.20.0"
+  },
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/doodlekit.git",
+    "directory": "packages/peel"
+  },
+  "homepage": "https://doodlekit.akshittiwari.cv",
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/doodlekit/issues"
+  },
+  "keywords": [
+    "stickers",
+    "peel",
+    "animation",
+    "micro-interactions",
+    "physics",
+    "matter-js",
+    "drag-and-drop",
+    "doodlekit",
+    "akshittiwari"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://akshittiwari.cv"
+    }
+  ]
+}

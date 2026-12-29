@@ -1,0 +1,47 @@
+# @akshittiwari/doodlekit
+
+> Render hand-drawn stickers as animated SVG strings.
+
+Zero direct runtime dependencies.
+
+Vanilla JavaScript, HTML and Node.js. React, Vue and Svelte components live in doodlekit-react, doodlekit-vue and doodlekit-svelte.
+
+## Install
+
+```sh
+npm install @akshittiwari/doodlekit
+```
+
+## Quick start
+
+```js
+import { render } from '@akshittiwari/doodlekit';
+import { rocket } from '@akshittiwari/doodlekit/stickers/rocket';
+console.log(render(rocket, { pen: 'ink', draw: true }));
+```
+
+## API
+
+render(sticker, options = {}) returns an SVG string. Pass data from the stickers subpath, not a name.
+| Option | Default | |
+| --- | --- | --- |
+| `pen` | `'crayon'` | `'crayon'`, `'ink'`, `'marker'` or `'pencil'` |
+| `draw` | `false` | draw the sticker on when it appears |
+| `duration` | `1.8` | seconds the draw-on takes |
+| `boil` | `false` | hand-drawn line boil (three redrawn frames) |
+| `idle` | `null` | `'sway'`, `'float'`, `'bounce'`, `'pulse'` or `'tilt'` (each sticker has a suggested `idle`) |
+| `colors` | `{}` | override colour slots, e.g. `{ primary: '#4F7CFF' }` |
+| `vars` | `false` | use CSS variables (`--k-primary`, ...) so page CSS can recolour it |
+| `cut` | `true` | white die-cut sticker edge |
+| `shadow` | `true` | soft shadow under the die-cut edge |
+| `seed` | `3` | change for a differently wobbled drawing |
+| `size` | | width and height attribute (the SVG scales to its box without it) |
+| `id` | auto | unique prefix for ids inside the SVG; pass one for stable server rendering |
+| `css` | `true` | include the animation CSS in the SVG |
+| `title` | sticker name | accessible name |
+
+## Links
+
+- [Playground and docs](https://doodlekit.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/doodlekit)
+- [Akshit Tiwari](https://akshittiwari.cv)
