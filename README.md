@@ -1,16 +1,61 @@
-# Akshit Tiwari · Open source
+<h1 align="center">Akshit Tiwari · Open source</h1>
+<p align="center">100 website animations · 12 zero-dependency web libraries · AI agent tools · Systems experiments</p>
+<p align="center">
+<a href="https://github.com/AkshitTiwarii/open-source"><img alt="GitHub Stars" src="https://img.shields.io/badge/GitHub-%E2%98%85_Star_this_repo-20262e?style=flat-square&amp;logo=github"></a>
+<a href="https://akshittiwari.cv"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-akshittiwari.cv-12584b?style=flat-square"></a>
+<a href="https://x.com/akshittiwarii"><img alt="X" src="https://img.shields.io/badge/X-%40akshittiwarii-171717?style=flat-square&amp;logo=x"></a>
+<a href="#licenses"><img alt="License" src="https://img.shields.io/badge/Hub-MIT-535866?style=flat-square"></a>
+<a href="https://akshittiwari.cv/open-source#libraries"><img alt="Live previews" src="https://img.shields.io/badge/Live-12_playgrounds-c44b25?style=flat-square"></a>
+</p>
+<p align="center">
+<a href="docs/ANIMATIONS.md"><strong>Find an animation</strong></a> &nbsp; · &nbsp;
+<a href="#run-all-12-libraries">Run the gallery</a> &nbsp; · &nbsp;
+<a href="#walkthrough">Watch the tour</a> &nbsp; · &nbsp;
+<a href="docs/PROJECTS.md">Project guide</a> &nbsp; · &nbsp;
+<a href="llms.txt">Agent map</a>
+</p>
 
-[![Watch the 32-second tour of the local gallery, agent setup and systems projects](assets/cover.jpg)](assets/tour.mp4)
+<h2 align="center">Start with your coding agent</h2>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/openai-dark.svg"><img src="assets/agents/openai.svg" width="28" height="28" alt=""></picture> &nbsp; <strong>ChatGPT</strong> &nbsp; &nbsp; <img src="assets/agents/claude-color.svg" width="28" height="28" alt=""> &nbsp; <strong>Claude</strong> &nbsp; &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/grok-dark.svg"><img src="assets/agents/grok.svg" width="28" height="28" alt=""></picture> &nbsp; <strong>Grok</strong> &nbsp; &nbsp; <img src="assets/agents/antigravity-color.svg" width="28" height="28" alt=""> &nbsp; <strong>Antigravity</strong>
+</p>
 
-[Download the tour · MP4](https://github.com/AkshitTiwarii/open-source/raw/refs/heads/main/assets/tour.mp4) · [Text version](docs/TOUR.md) · [Project guide and limitations](docs/PROJECTS.md)
+Connect this repository or attach its ZIP. Copy a prompt using the button at the top right of its code block. Other agents can follow [AGENTS.md](AGENTS.md) too.
 
-Explore my zero-dependency web libraries, AI agent safety and orchestration tools, and systems experiments in one place.
+**Add one animation** · Replace the [example page](https://akshittiwari.cv/animations/contribution-skyline) with any [animation URL](https://akshittiwari.cv/animations) and choose where it belongs.
 
-[![GitHub Stars](https://img.shields.io/badge/GitHub-%E2%98%85_Star_this_repo-20262e?style=flat-square&logo=github)](https://github.com/AkshitTiwarii/open-source)
-[![Portfolio](https://img.shields.io/badge/Portfolio-akshittiwari.cv-12584b?style=flat-square)](https://akshittiwari.cv)
-[![X](https://img.shields.io/badge/X-%40akshittiwarii-171717?style=flat-square&logo=x)](https://x.com/akshittiwarii)
-[![License](https://img.shields.io/badge/Hub-MIT-535866?style=flat-square)](#licenses)
-[![Live previews](https://img.shields.io/badge/Live-12_playgrounds-c44b25?style=flat-square)](https://akshittiwari.cv/open-source#libraries)
+```text
+Read AGENTS.md and animations.json in AkshitTiwarii/open-source.
+Add this animation to my dashboard:
+https://akshittiwari.cv/animations/contribution-skyline
+Inspect the exact registry source and dependencies. Use my app’s conventions,
+preserve existing changes, test the interaction and report the files changed.
+```
+
+**Set up all 12 libraries** · Start a local gallery in an isolated checkout.
+
+```text
+Set up Akshit Tiwari’s 12 web libraries in a fresh, isolated copy of the
+open-source repository I’ve provided. Read AGENTS.md and catalog.json.
+Check for Node 22+ and npm, inspect the setup script, then run npm run setup
+and npm run check. Start npm run demo on loopback. If you have a browser,
+verify all 12 cards, the foil hover and the confetti button. Keep Presence
+disconnected. Report the local URL, installed versions, checks you actually
+ran and any errors. Leave my app, global settings, credentials and agent
+configuration untouched. If you lack files or a shell, give me the exact
+local steps and stop there.
+```
+
+## Walkthrough
+
+<p align="center">
+<a href="assets/tour.mp4"><img src="assets/walkthrough.gif" width="760" alt="32-second walkthrough of the gallery, setup commands, Chartcoal example and agent tools"></a>
+</p>
+<p align="center">
+<a href="assets/tour.mp4"><strong>Full video with sound · MP4</strong></a> &nbsp; · &nbsp;
+<a href="docs/TOUR.md">Text version</a> &nbsp; · &nbsp;
+<a href="assets/cover.jpg">Cover</a>
+</p>
 
 > [!TIP]
 > ⭐ Star this umbrella repository to bookmark the entire collection, or click any project's Source Repo link below to dive into its standalone codebase.
@@ -18,6 +63,17 @@ Explore my zero-dependency web libraries, AI agent safety and orchestration tool
 [Run all 12 libraries](#run-all-12-libraries) · [Copy the agent prompt](SETUP-PROMPT.md) · [Web & motion](#web) · [AI agents](#agents) · [Systems](#systems) · [Agent map](llms.txt)
 
 **Where to start** · [Draw a chart](https://chartcoal.akshittiwari.cv) · [Review an agent action](https://countersign.cv) · [Send a file through sound](https://thinair.akshittiwari.cv/app)
+
+## Use a website animation
+
+Browse [100 animations with install commands](docs/ANIMATIONS.md) or [preview them live](https://akshittiwari.cv/animations). Search from this checkout with Node 22+.
+
+```sh
+node scripts/animation.mjs search "liquid glass"
+node scripts/animation.mjs show contribution-skyline
+```
+
+For full source as JSON, run `node scripts/animation.mjs source contribution-skyline`. The [animation catalog](animations.json) lists the exact registry URL and install command for each effect.
 
 ## How to explore
 
@@ -44,25 +100,7 @@ npm run demo
 
 Open [the local gallery](http://127.0.0.1:4173/). Hover over Holofoil, throw confetti with Toran, or see a Keyart cover inside a Lunetta laptop. Presence connects to a hosted room only if you choose **Join hosted demo**. Stop the server with Ctrl+C.
 
-<details>
-<summary><strong>One prompt for Claude, ChatGPT, Codex, Antigravity, OpenClaw, Grok or another coding agent</strong></summary>
-
-Give your agent this repository or its ZIP, then paste the prompt.
-
-```text
-Set up Akshit Tiwari’s 12 web libraries in a fresh, isolated copy of the
-open-source repository I’ve provided. Read AGENTS.md and catalog.json.
-Check for Node 22+ and npm, inspect the setup script, then run npm run setup
-and npm run check. Start npm run demo on loopback. If you have a browser,
-verify all 12 cards, the foil hover and the confetti button. Keep Presence
-disconnected. Report the local URL, installed versions, checks you actually
-ran and any errors. Leave my app, global settings, credentials and agent
-configuration untouched. If you lack files or a shell, give me the exact
-local steps and stop there.
-```
-
 [Agent instructions](AGENTS.md) · [Machine-readable catalog](catalog.json) · [Working examples](demo/examples.mjs)
-</details>
 
 <a id="web"></a>
 
@@ -143,7 +181,7 @@ Found a stale link or an example that fails on your platform? [Contribute a corr
 
 ## Licenses
 
-The original hub code and documentation use the [MIT license](LICENSE). The [project guide](docs/PROJECTS.md) lists source access, licenses and media credits. Each project sets its own terms. Check its license before reuse, including separate artwork and model terms. This index grants no additional rights to those projects.
+The original hub code and documentation use the [MIT license](LICENSE). The [project guide](docs/PROJECTS.md) lists source access, licenses and media credits. Agent logos come from [Lobe Icons](https://github.com/lobehub/lobe-icons) ([license](assets/agents/LICENSE)). Trademarks belong to their owners. Each project sets its own terms. Check its license before reuse, including separate artwork and model terms. This index grants no additional rights to those projects.
 
 ---
 

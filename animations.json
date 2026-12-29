@@ -1,0 +1,3089 @@
+[
+  {
+    "slug": "ai-branch",
+    "title": "AI Branch",
+    "category": "AI",
+    "description": "Branching conversation switcher allowing readers to cycle alternate prompt paths with tabular-nums readouts, copy feedback, inline branch forking, and smooth slide-fade transitions.",
+    "page": "https://akshittiwari.cv/animations/ai-branch",
+    "registry": "https://akshittiwari.cv/r/ai-branch.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ai-branch.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AIBranch.tsx",
+      "components/ui/ai-branch.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows branch switching cleanly inside gallery cards; unlocks inline Edit-to-branch in studio."
+      }
+    ],
+    "notes": [
+      "Editing any prompt forks a brand-new branch and updates the tabular-nums page counter immediately.",
+      "Includes copy confirmation and wrap-around Prev/Next controls."
+    ],
+    "sha256": "7842d1d583371f132f8e36de2961412c3fb223c13b0d0cf07a8c7f7cbe849496"
+  },
+  {
+    "slug": "ai-calendar",
+    "title": "AI Calendar",
+    "category": "AI",
+    "description": "Week strip and live timeline schedule card with a sliding spring active-day highlight, overlapping avatar status badges, live time divider, and natural-text composer.",
+    "page": "https://akshittiwari.cv/animations/ai-calendar",
+    "registry": "https://akshittiwari.cv/r/ai-calendar.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ai-calendar.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AiCalendar.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/ai-calendar.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Interactive week agenda card; adds Jump to Today and Next day shortcuts in studio."
+      }
+    ],
+    "notes": [
+      "Uses local portfolio imagery for attendee avatars with zero external URLs.",
+      "Submitting the bottom input appends a new live agenda card directly to the active day."
+    ],
+    "sha256": "5e10e3278653fe9349da210d937536d8845d5f55c16b88c4e4d721e19b1148ec"
+  },
+  {
+    "slug": "ai-citation",
+    "title": "AI Citation",
+    "category": "AI",
+    "description": "Inline superscript citation pill with a bottom-origin spring peek card on hover and keyboard focus, 120ms close grace period, Escape dismissal, and clean host header.",
+    "page": "https://akshittiwari.cv/animations/ai-citation",
+    "registry": "https://akshittiwari.cv/r/ai-citation.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ai-citation.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AICitation.tsx",
+      "components/ui/ai-citation.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Displays interactive superscript pills inline; opens first preview card automatically in studio."
+      }
+    ],
+    "notes": [
+      "Originates scaling from bottom center so the preview card grows directly out of its pill marker.",
+      "Supports hover, keyboard focus, 120ms pointer-bridge grace period, and Escape to close."
+    ],
+    "sha256": "50d3fa3fab744fe7589a135d368e3ad5835a259aea2f04f9d1bb581b4f0af34d"
+  },
+  {
+    "slug": "ai-conversation",
+    "title": "AI Conversation",
+    "category": "AI",
+    "description": "Auto-pinning scroll container for streaming threads that tracks bottom proximity within 48px, pauses following when the reader scrolls up, and reveals a frosted Jump to latest pill.",
+    "page": "https://akshittiwari.cv/animations/ai-conversation",
+    "registry": "https://akshittiwari.cv/r/ai-conversation.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ai-conversation.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AIConversation.tsx",
+      "components/ui/ai-conversation.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Compact scrollable viewport in tiles; adds extra height and live Stream reply replay in studio."
+      }
+    ],
+    "notes": [
+      "Uses ResizeObserver plus useLayoutEffect so content growth never flashes an unpinned scroll position.",
+      "Scrolling more than 48px above the bottom unpins cleanly and fades in a frosted pill."
+    ],
+    "sha256": "9115f71d95f26411a2b25fd57e2df936d7f8bd8218b7d593520f52679bf13fbb"
+  },
+  {
+    "slug": "ai-loader",
+    "title": "AI Loader",
+    "category": "AI",
+    "description": "Synchronized 1.2-second AI waiting indicator family featuring pulsing dots, indeterminate sweep bar, and a 3x3 diagonal-wave grid with a live tenths-of-a-second elapsed readout.",
+    "page": "https://akshittiwari.cv/animations/ai-loader",
+    "registry": "https://akshittiwari.cv/r/ai-loader.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ai-loader.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AILoader.tsx",
+      "components/ui/ai-loader.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Displays dots, bar, and grid together in sync inside tiles; adds variant and Elapsed toggles in studio."
+      }
+    ],
+    "notes": [
+      "All three variants share a unified 1.2s tempo so mixed UIs never feel out of sync.",
+      "Uses indeterminate motion rather than faking determinate progress percentages."
+    ],
+    "sha256": "fe0aadbc6853381ba4f7d7a0c665ba27f6fb8afda1177b4fafdb1e819d395d1c"
+  },
+  {
+    "slug": "ai-message",
+    "title": "AI Message",
+    "category": "AI",
+    "description": "Chat message row with user and assistant bubble variants, optional unboxed assistant mode, always-mounted CSS hover/focus-within slide-out action buttons, copy pop, retry, and assistant-only voting.",
+    "page": "https://akshittiwari.cv/animations/ai-message",
+    "registry": "https://akshittiwari.cv/r/ai-message.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ai-message.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AIMessage.tsx",
+      "components/ui/ai-message.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows hover-revealed actions inside tiles; studio unlocks assistant bubble toggle and persistent action preview."
+      }
+    ],
+    "notes": [
+      "Always keeps action slots mounted so hovering rows never shifts thread height.",
+      "Voting buttons render exclusively on assistant messages while timestamps stay pinned to the anchor edge."
+    ],
+    "sha256": "8ff367c5a4a8b2f83d84998826d8963ffc2ddb88e6358a5e4d0ae00ec6e78f17"
+  },
+  {
+    "slug": "ai-orb-face",
+    "title": "AI Orb Face",
+    "category": "AI",
+    "description": "Self-contained articulated SVG orb mascot covering idle, listening, thinking, speaking, done, and blocked poses with pointer gaze tracking, natural blinking, and soft spherical shading.",
+    "page": "https://akshittiwari.cv/animations/ai-orb-face",
+    "registry": "https://akshittiwari.cv/r/ai-orb-face.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ai-orb-face.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AIOrbFace.tsx",
+      "components/ui/ai-orb-face.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Click orb face to cycle all 6 poses in tiles; studio exposes explicit pose pills."
+      }
+    ],
+    "notes": [
+      "Rebuilt standalone covering the full STATE_POSE map (idle, listening, thinking, speaking, done, blocked) because helper subfiles were omitted from the pasted wrapper.",
+      "Tracks cursor position for subtle eye gaze and blinks every 3.4s."
+    ],
+    "sha256": "53578bd07d22479fd123818a41b63457b62ec219bc9823c62e7c909467801216"
+  },
+  {
+    "slug": "agent-ask-stack",
+    "title": "Agent Ask Stack",
+    "category": "AI",
+    "description": "Stacked integration-request cards that fan on top-edge hover, flip to the front, morph smoothly between full card and compact pill, show connect shimmer, and include an evidence well.",
+    "page": "https://akshittiwari.cv/animations/agent-ask-stack",
+    "registry": "https://akshittiwari.cv/r/agent-ask-stack.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/agent-ask-stack.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AgentAskStack.tsx",
+      "components/ui/agent-ask-stack.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows fanned stack cleanly inside gallery cards."
+      }
+    ],
+    "notes": [
+      "Embeds Figma, Stripe, and Linear marks as crisp inline SVGs - zero external icon or logo libraries.",
+      "Measures width and height in useLayoutEffect for silky card-to-pill surface morphing."
+    ],
+    "sha256": "dab9b91dc4f28ab11e70a51a716769eb97d7d64f94cb01caa89ef168e98fd21a"
+  },
+  {
+    "slug": "agent-avatar",
+    "title": "Agent Avatar",
+    "category": "AI",
+    "description": "Deterministic 6x6 seeded canvas pixel avatar using mulberry32 PRNG, 3-color HSL palettes, independent cell pulse, diagonal wave sweep, sparkle flashes, scale breathing, and a screen-blended outer glow ring.",
+    "page": "https://akshittiwari.cv/animations/agent-avatar",
+    "registry": "https://akshittiwari.cv/r/agent-avatar.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/agent-avatar.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AgentAvatar.tsx",
+      "components/ui/agent-avatar.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows three live seeded avatars in gallery cards; adds custom seed input, size presets, and Live/Static toggle in studio."
+      }
+    ],
+    "notes": [
+      "Hashes any string deterministically into a 3-color HSL family with per-cell phase and sparkle offset.",
+      "Pauses animation automatically off-screen via IntersectionObserver and respects prefers-reduced-motion."
+    ],
+    "sha256": "606be640cf626c5884274171561a3faf4d2362ce89d894771c5b31da3f25bc37"
+  },
+  {
+    "slug": "agent-status",
+    "title": "Agent Status",
+    "category": "AI",
+    "description": "AI agent queue monitor featuring choreographed 3x3 micro-LED dot matrices for Idle, Working, Needs you, Blocked, and Done states with instant state filtering.",
+    "page": "https://akshittiwari.cv/animations/agent-status",
+    "registry": "https://akshittiwari.cv/r/agent-status.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/agent-status.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AgentStatus.tsx",
+      "components/ui/agent-status.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows top 3 active agents in tiles; displays full 5-agent list and filter pills in studio."
+      }
+    ],
+    "notes": [
+      "Animates each 3x3 matrix with distinct motion: diagonal wave for Working, blink for Needs you, X for Blocked.",
+      "Respects prefers-reduced-motion automatically."
+    ],
+    "sha256": "716d1399406d6d8a6db94e80835a3ef1118d619597b96fbe09ef085fa46947c4"
+  },
+  {
+    "slug": "approval-flow",
+    "title": "Approval Flow",
+    "category": "AI",
+    "description": "Multi-step human-in-the-loop question card with vertical stack transitions, animated container height, odometer rolling step digits, gliding hover highlight, and radio/check/custom inputs.",
+    "page": "https://akshittiwari.cv/animations/approval-flow",
+    "registry": "https://akshittiwari.cv/r/approval-flow.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/approval-flow.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ApprovalFlow.tsx",
+      "components/ui/approval-flow.css"
+    ],
+    "props": [
+      {
+        "name": "questions",
+        "type": "ApprovalQuestion[]",
+        "def": "3 dev questions",
+        "desc": "Array of radio or checkbox questions."
+      },
+      {
+        "name": "onSubmitted",
+        "type": "(answers: Record<number, number[]>) => void",
+        "def": "undefined",
+        "desc": "Fires after the final step is submitted."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Fits cleanly inside gallery tiles."
+      }
+    ],
+    "notes": [
+      "RollingDigits splits odometer transitions per character so only changing digits slide vertically.",
+      "Radio selections auto-advance smoothly while checkboxes wait for explicit Continue."
+    ],
+    "sha256": "75fde9a433d8ff0c76d1fa1bd2dfe0a779a47542e45319649ee1e17b5e770875"
+  },
+  {
+    "slug": "approval-lapsed",
+    "title": "Approval Lapsed",
+    "category": "AI",
+    "description": "Stateful approval card whose tucked-behind status strip transitions cleanly across Waiting, Expired, Timed out, Failed, and folded Approved states with a live urgent countdown timer.",
+    "page": "https://akshittiwari.cv/animations/approval-lapsed",
+    "registry": "https://akshittiwari.cv/r/approval-lapsed.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/approval-lapsed.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ApprovalLapsed.tsx",
+      "components/ui/approval-lapsed.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows static expired card preview in gallery tiles."
+      }
+    ],
+    "notes": [
+      "Self-runs through every approval state until the user clicks or switches tabs manually.",
+      "Folds into a single muted confirmation line with Undo once approved or declined."
+    ],
+    "sha256": "be1f7dc2663e606fbce50a1c9532d77c13518dd6da1a42f17f720665c5f0600c"
+  },
+  {
+    "slug": "context-matrix",
+    "title": "Context Matrix",
+    "category": "AI",
+    "description": "Interactive 20x10 token budget matrix inspired by tenonUI. Hover or pin legend segments to isolate system prompts, tools, memory, files, conversation, and diagonal-hatched reserved reply tokens.",
+    "page": "https://akshittiwari.cv/animations/context-matrix",
+    "registry": "https://akshittiwari.cv/r/context-matrix.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/context-matrix.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ContextMatrix.tsx",
+      "components/ui/context-matrix.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Compact tile shows the matrix and Compact action; studio adds + Msg, + File, and Reset."
+      }
+    ],
+    "notes": [
+      "Each rounded cell represents 1k tokens inside a 200k window; crossing 80% shifts conversation cells to muted oxblood.",
+      "Clicking any legend row pins that segment highlight across the matrix."
+    ],
+    "sha256": "930eca3c3cd6b7aafcfedb5ad2746e3e553f98e68f19b636110ba9b07bc3a3a0"
+  },
+  {
+    "slug": "pixel-loader",
+    "title": "Pixel Loader",
+    "category": "AI",
+    "description": "3×3 pixel-grid AI loading indicator with Drive, Dots, Orbit, and live CSS Pulse telemetry variants, shimmering label sweep, and tabular tenths-of-a-second elapsed timer.",
+    "page": "https://akshittiwari.cv/animations/pixel-loader",
+    "registry": "https://akshittiwari.cv/r/pixel-loader.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/pixel-loader.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PixelLoader.tsx",
+      "components/ui/pixel-loader.css"
+    ],
+    "props": [
+      {
+        "name": "variant",
+        "type": "\"Drive\" | \"Dots\" | \"Orbit\" | \"Pulse\"",
+        "def": "\"Drive\"",
+        "desc": "Wavefront pattern or mini live pulse bars."
+      },
+      {
+        "name": "label",
+        "type": "string",
+        "def": "per variant",
+        "desc": "Shimmering status label beside the grid."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Hides variant tabs for tight gallery cards."
+      }
+    ],
+    "notes": [
+      "Replaces external video embeds with a zero-dependency pure CSS live telemetry pulse card.",
+      "Freezes animations cleanly under prefers-reduced-motion while keeping the elapsed timer readable."
+    ],
+    "sha256": "ab519dff3b4778da67e4b196b04942ce731e4bd6f9e2dee16cb5ffe0f1547103"
+  },
+  {
+    "slug": "plan-runner",
+    "title": "Plan Runner",
+    "category": "AI",
+    "description": "Interactive execution plan card where you can edit, add, remove, and drag-to-reorder (or arrow-key reorder) steps before running live with human approval gates and collapsible summary.",
+    "page": "https://akshittiwari.cv/animations/plan-runner",
+    "registry": "https://akshittiwari.cv/r/plan-runner.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/plan-runner.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PlanRunner.tsx",
+      "components/ui/plan-runner.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Clean 4-step preview inside gallery tiles; full edit/run/reorder workflow in studio."
+      }
+    ],
+    "notes": [
+      "Implements native pointer drag-to-reorder directly via CSS translate without any DnD library.",
+      "Folds automatically into a single finished summary line with elapsed clock once all steps succeed."
+    ],
+    "sha256": "f8c3b079c0dfb042d6847cafeeeda70d6863a385a9810a90e3c59f6a5c1c776a"
+  },
+  {
+    "slug": "prompt-composer",
+    "title": "Prompt Composer",
+    "category": "AI",
+    "description": "Rounded and Pill AI prompt composer with @ sources and / commands gliding menus, model switcher, file attachment chips, dictation EQ bounce, and a zero-dependency Canvas 2D rainbow sweep.",
+    "page": "https://akshittiwari.cv/animations/prompt-composer",
+    "registry": "https://akshittiwari.cv/r/prompt-composer.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/prompt-composer.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PromptComposer.tsx",
+      "components/ui/prompt-composer.css"
+    ],
+    "props": [
+      {
+        "name": "variant",
+        "type": "\"Rounded\" | \"Pill\"",
+        "def": "\"Rounded\"",
+        "desc": "Switches composer corner geometry."
+      },
+      {
+        "name": "onSend",
+        "type": "(text: string) => void",
+        "def": "undefined",
+        "desc": "Called when user sends a prompt."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Minimal composer bar inside gallery tiles."
+      }
+    ],
+    "notes": [
+      "Replaces the external glimm shader library completely with a self-contained Canvas 2D prismatic sweep.",
+      "Type @ to filter sources or / to filter commands with ArrowUp/ArrowDown/Enter keyboard selection."
+    ],
+    "sha256": "3093a3a19d4772e8c339be48492b23bae98bd835a7f43a410776ec54ffa4f280"
+  },
+  {
+    "slug": "streaming-response",
+    "title": "Streaming Response",
+    "category": "AI",
+    "description": "Word-by-word streaming assistant output with inline citation chips, action icon bar (copy, replay, vote), expandable sources drawer, and clickable follow-up prompts.",
+    "page": "https://akshittiwari.cv/animations/streaming-response",
+    "registry": "https://akshittiwari.cv/r/streaming-response.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/streaming-response.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/StreamingResponse.tsx",
+      "components/ui/streaming-response.css"
+    ],
+    "props": [
+      {
+        "name": "loop",
+        "type": "boolean",
+        "def": "true",
+        "desc": "Restarts the stream after a brief hold."
+      },
+      {
+        "name": "onFollowUp",
+        "type": "(text: string, index: number) => void",
+        "def": "undefined",
+        "desc": "Callback when a follow-up suggestion is clicked."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Compact card preview for gallery tiles."
+      }
+    ],
+    "notes": [
+      "Replaces external images with crisp inline SVG monogram badges so zero external requests are made.",
+      "Reveals copy, replay, thumbs voting, sources drawer, and follow-up rows smoothly once streaming settles."
+    ],
+    "sha256": "e990ac5f775131b37cfa1f8ad0cd0b4565c0c3618fbb35cfe0e92a3cb89aa4c1"
+  },
+  {
+    "slug": "task-rows",
+    "title": "Task Rows",
+    "category": "AI",
+    "description": "Capsules and List animated agent task rows featuring SVG spinner rings, pop-in check/error badges, live failed→retry→completed sequence, and expandable detail rails.",
+    "page": "https://akshittiwari.cv/animations/task-rows",
+    "registry": "https://akshittiwari.cv/r/task-rows.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/task-rows.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/TaskRows.tsx",
+      "components/ui/task-rows.css"
+    ],
+    "props": [
+      {
+        "name": "variant",
+        "type": "\"Capsules\" | \"List\"",
+        "def": "\"Capsules\"",
+        "desc": "Switches between pill capsules and flush bordered list."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows settled rows cleanly inside gallery cards."
+      }
+    ],
+    "notes": [
+      "Zero external UI wrappers; self-contained SVG spinner rings and status pills.",
+      "Includes instant Replay button and interactive accordion details per row."
+    ],
+    "sha256": "c91ccb7a5d0b97db2eaad2c7726215be289eec6e6973bbecdf538a2782d9689a"
+  },
+  {
+    "slug": "thinking-trace",
+    "title": "Thinking Trace",
+    "category": "AI",
+    "description": "Expandable agent reasoning trace covering Steps, Reasoning, Search, and Coding modes with an auto-measured vertical spine, live spinners transitioning to checks, and diff badges.",
+    "page": "https://akshittiwari.cv/animations/thinking-trace",
+    "registry": "https://akshittiwari.cv/r/thinking-trace.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/thinking-trace.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ThinkingTrace.tsx",
+      "components/ui/thinking-trace.css"
+    ],
+    "props": [
+      {
+        "name": "variant",
+        "type": "\"Steps\" | \"Reasoning\" | \"Search\" | \"Coding\"",
+        "def": "\"Steps\"",
+        "desc": "Trace layout and interactive row grammar."
+      },
+      {
+        "name": "onSettled",
+        "type": "() => void",
+        "def": "undefined",
+        "desc": "Fires once the trace completes."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows expanded rows without control bar."
+      }
+    ],
+    "notes": [
+      "Measures inner trace height via useLayoutEffect so the vertical connector line tracks expansion smoothly.",
+      "Includes selectable tool rows and Replay trigger with zero external UI primitives."
+    ],
+    "sha256": "251a566c0bebd1f6f960c66c7ac99697b2cf8f214dd3814c452244160b4cb624"
+  },
+  {
+    "slug": "tool-chips",
+    "title": "Tool Chips",
+    "category": "AI",
+    "description": "Compact agent execution summary with expandable tool-call rows, hover chevron reveals, file-diff chips (+add/−del), and viewport-aware body-portaled hover diff previews.",
+    "page": "https://akshittiwari.cv/animations/tool-chips",
+    "registry": "https://akshittiwari.cv/r/tool-chips.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/tool-chips.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ToolChips.tsx",
+      "components/ui/tool-chips.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows settled tool rows and diff chips inside gallery tiles."
+      }
+    ],
+    "notes": [
+      "Portals diff popups into document.body so clipped or transformed parents never trap fixed overlays.",
+      "Automatically flips popups above the chip when near the bottom viewport edge."
+    ],
+    "sha256": "15d2200d24e82dbe58708aa0055623a1acb13926810b661a241296722ffbeabd"
+  },
+  {
+    "slug": "black-hole-box",
+    "title": "Accretion Disk Box",
+    "category": "Cosmic Cubes",
+    "description": "Gravitationally lensed supermassive black hole and glowing golden photon ring suspended inside an orbitable 3D calibration cube with relativistic disk shimmer.",
+    "page": "https://akshittiwari.cv/animations/black-hole-box",
+    "registry": "https://akshittiwari.cv/r/black-hole-box.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/black-hole-box.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CosmicCubeBox.tsx",
+      "components/ui/black-hole-box.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Clean floating cube in gallery; adds Lens flare, Drift, and Reset controls."
+      }
+    ],
+    "notes": [
+      "Pairs a Gargantua-style accretion disk render (/art/cosmic-blackhole.jpg) with photon-ring shimmer and subtle lensing flare pulses."
+    ],
+    "sha256": "f9146d43fdb8896c13c50459f14d8cb5b6b11b6a8d09ebd363d1ba5196a8525b"
+  },
+  {
+    "slug": "neuron-map-box",
+    "title": "Cortical Neuron Map",
+    "category": "Cosmic Cubes",
+    "description": "Volumetric biological cortical neuron with branching dendrites and cyan bioluminescent halo inside a calibrated 250 μm 3D microscopy cube, with propagating action-potential pulses.",
+    "page": "https://akshittiwari.cv/animations/neuron-map-box",
+    "registry": "https://akshittiwari.cv/r/neuron-map-box.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/neuron-map-box.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CosmicCubeBox.tsx",
+      "components/ui/neuron-map-box.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Clean 3D microscopy cube preview; adds Fire signal, Drift toggle, and Reset controls."
+      }
+    ],
+    "notes": [
+      "Features a scientific X/Y/Z 250 μm calibration frame matching confocal volumetric renders (/art/cosmic-neuron.jpg).",
+      "Auto-propagating and click-triggered action-potential waves illuminate dendritic branches weighted by real pixel luminance."
+    ],
+    "sha256": "79ed635aad5332cca6d0685f3d8f4461d81d59c18acbc6ce02ac02d72d137e09"
+  },
+  {
+    "slug": "pillars-nebula-box",
+    "title": "Pillars Nebula Box",
+    "category": "Cosmic Cubes",
+    "description": "JWST-grade Pillars of Creation dust nebula suspended inside an orbitable 3D wireframe calibration cube (X/Y/Z 1/2), with ionized gas drift, parallax starfield, diffraction spikes, and interactive star-birth ignition.",
+    "page": "https://akshittiwari.cv/animations/pillars-nebula-box",
+    "registry": "https://akshittiwari.cv/r/pillars-nebula-box.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/pillars-nebula-box.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CosmicCubeBox.tsx",
+      "components/ui/pillars-nebula-box.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Floating cosmic cube in gallery tiles; adds Ignite star, Drift toggle, and Reset view controls."
+      }
+    ],
+    "notes": [
+      "Reuses the StormCloudBox calibration-cube architecture with a museum-grade Pillars of Creation plate (/art/cosmic-pillars.jpg).",
+      "Parallax 3D starfield with crisp diffraction spikes floats independently inside the wireframe cube volume as you orbit."
+    ],
+    "sha256": "bcfe634112ce726c1601d25d2c4a53c339e66840971a304829d2f67b9eb64984"
+  },
+  {
+    "slug": "spiral-galaxy-box",
+    "title": "Spiral Galaxy Box",
+    "category": "Cosmic Cubes",
+    "description": "Grand-design spiral galaxy tilted obliquely inside a calibrated 3D cube, featuring gentle differential orbital rotation, glowing sapphire star-forming arms, and core flare pulses.",
+    "page": "https://akshittiwari.cv/animations/spiral-galaxy-box",
+    "registry": "https://akshittiwari.cv/r/spiral-galaxy-box.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/spiral-galaxy-box.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CosmicCubeBox.tsx",
+      "components/ui/spiral-galaxy-box.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Floating galaxy cube in gallery tiles; adds Flare core, Drift, and Reset controls."
+      }
+    ],
+    "notes": [
+      "Applies subtle radius-dependent differential rotation inside the WebGL shader so the galactic core swirls smoothly ahead of outer arms.",
+      "High-detail JWST/Hubble plate (/art/cosmic-galaxy.jpg) framed by parallax foreground stars."
+    ],
+    "sha256": "f8c0077c0cd8ed0b51af0769d611b5cf3177a6d26e55d4d3efd4225fbe8ccd8f"
+  },
+  {
+    "slug": "storm-cloud-box",
+    "title": "Storm Cloud Box",
+    "category": "Cosmic Cubes",
+    "description": "Photorealistic cumulonimbus thunderstorm cloud suspended inside an orbitable wireframe calibration cube (X/Y/Z 1/2), with subtle atmospheric breathing, orbit parallax, falling rain streaks, and internal lightning pocket illumination.",
+    "page": "https://akshittiwari.cv/animations/storm-cloud-box",
+    "registry": "https://akshittiwari.cv/r/storm-cloud-box.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/storm-cloud-box.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/StormCloudBox.tsx",
+      "components/ui/storm-cloud-box.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Clean floating cube inside gallery tiles; adds Strike, Rain, and Reset controls in docs."
+      }
+    ],
+    "notes": [
+      "Pairs a high-detail local cumulonimbus render (/art/storm-cloud.webp) with a live WebGL GLSL shader for subtle upper-anvil drift, orbit parallax, and density-weighted lightning flash scatter.",
+      "Drag anywhere on the cube to orbit yaw and pitch; click Strike lightning to illuminate the cloud folds and fire a branching bolt.",
+      "Pauses off-screen and respects prefers-reduced-motion."
+    ],
+    "sha256": "851f254a30907f1af758dcef841b2e18248e488b1582ecae2c2eadb27ad23c77"
+  },
+  {
+    "slug": "supernova-shell-box",
+    "title": "Supernova Remnant",
+    "category": "Cosmic Cubes",
+    "description": "Expanding Veil/Crab-inspired supernova shockwave shell around a luminous central pulsar inside an orbitable 3D cube, with breathing filament energy and pulsar bursts.",
+    "page": "https://akshittiwari.cv/animations/supernova-shell-box",
+    "registry": "https://akshittiwari.cv/r/supernova-shell-box.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/supernova-shell-box.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CosmicCubeBox.tsx",
+      "components/ui/supernova-shell-box.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Clean preview in gallery; adds Pulsar burst, Drift, and Reset controls."
+      }
+    ],
+    "notes": [
+      "Pulses electric-cyan and copper shockwave ripples radially through real filament luminance folds (/art/cosmic-supernova.jpg)."
+    ],
+    "sha256": "844d2a75d4dd9099e9cda2471cf5e888d736ce04c5fcf60cc719ba200565f864"
+  },
+  {
+    "slug": "contribution-skyline",
+    "title": "Contribution Skyline",
+    "category": "Data",
+    "description": "GitHub-style year activity graph that folds between a flat 2D heat map and an isometric 3D skyline. Enter any GitHub username to fetch live commits, view a custom commit-tier message, switch palettes, and download a shareable PNG poster.",
+    "page": "https://akshittiwari.cv/animations/contribution-skyline",
+    "registry": "https://akshittiwari.cv/r/contribution-skyline.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/contribution-skyline.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ContributionSkyline.tsx",
+      "components/ui/contribution-skyline.css"
+    ],
+    "props": [
+      {
+        "name": "data",
+        "type": "ContributionDay[]",
+        "def": "seeded year",
+        "desc": "Daily `{ date, count }` entries. Omit for a believable seeded year."
+      },
+      {
+        "name": "palette",
+        "type": "\"github\" | \"ocean\" | \"ember\" | \"grape\" | \"halloween\" | \"mono\"",
+        "def": "\"github\"",
+        "desc": "Color ramp preset with smooth blending."
+      },
+      {
+        "name": "defaultView",
+        "type": "\"wrapped\" | \"2d\" | \"3d\"",
+        "def": "\"wrapped\"",
+        "desc": "Initial view mode: GitHub Wrapped card, flat 2D heat map, or orbitable 3D skyline."
+      },
+      {
+        "name": "showGithubInput",
+        "type": "boolean",
+        "def": "true",
+        "desc": "Shows live GitHub username lookup and PNG poster download."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Clean 3D skyline preview for gallery tiles."
+      }
+    ],
+    "notes": [
+      "Fetches public commits plus anonymized private counts when enabled in GitHub profile settings via /api/github-contributions.",
+      "Exports a crisp 1600×1040 PNG card with KPIs and commit-tier message directly from Canvas 2D.",
+      "Drag to orbit in 3D, double-click to reset, hover legend swatches to isolate levels, and use arrow keys to walk days."
+    ],
+    "sha256": "b597559cc3e0446b6d665d6a422ee682596869305358fd4522ecb4f1e6dc26c2"
+  },
+  {
+    "slug": "merge-queue",
+    "title": "Merge Queue",
+    "category": "Data",
+    "description": "CI/CD git merge-train visualizer with collision-free cubic-bezier lanes, opaque pill commit hashes, color-matched merging badges, expandable PR check drawers, and dark/light card themes.",
+    "page": "https://akshittiwari.cv/animations/merge-queue",
+    "registry": "https://akshittiwari.cv/r/merge-queue.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/merge-queue.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MergeQueue.tsx",
+      "components/ui/merge-queue.css"
+    ],
+    "props": [
+      {
+        "name": "branches",
+        "type": "MergeBranch[]",
+        "def": "3 sample PRs",
+        "desc": "Queued branches with commit metadata, diff stats, and CI check labels."
+      },
+      {
+        "name": "autoPlay",
+        "type": "boolean",
+        "def": "true",
+        "desc": "Auto-advances through the merge queue."
+      },
+      {
+        "name": "defaultTheme",
+        "type": "\"dark\" | \"light\"",
+        "def": "\"dark\"",
+        "desc": "Initial card surface theme."
+      },
+      {
+        "name": "onMergeComplete",
+        "type": "(branch) => void",
+        "def": "undefined",
+        "desc": "Callback triggered as each branch lands on main."
+      }
+    ],
+    "notes": [
+      "Renders commit hash badges in opaque rounded plates above SVG branch lanes so strokes never cut through text in dark or light mode.",
+      "Click any PR row to isolate its lane, inspect CI checks, and jump straight to that merge step."
+    ],
+    "sha256": "e1ce4d9d3b9f844a7e34c0780492e44e0a4cfafc1fcb17a6791344dfda3fdf14"
+  },
+  {
+    "slug": "paper-plane-globe",
+    "title": "Paper Plane Globe",
+    "category": "Data",
+    "description": "Photoreal WebGL NASA Blue Marble globe (zero pins, real topography bump, animated clouds, Fresnel atmosphere) with a postcard tucked in the composer slot that rises, folds into a 3D origami dart, and flies along a glowing contrail.",
+    "page": "https://akshittiwari.cv/animations/paper-plane-globe",
+    "registry": "https://akshittiwari.cv/r/paper-plane-globe.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/paper-plane-globe.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PaperPlaneGlobe.tsx",
+      "components/ui/glCanvas.ts",
+      "components/ui/motionMath.ts",
+      "components/ui/paper-plane-globe.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Displays the photoreal WebGL Earth with active orbiting plane in gallery cards; unlocks postcard composer in studio."
+      }
+    ],
+    "notes": [
+      "Uses optimized local NASA Blue Marble WebP color (159 KB) and topography bump (16 KB) textures bundled straight in /art/ with zero Three.js or external requests.",
+      "4-stage master choreography: slot peek -> rise -> 6-panel CSS 3D origami corner & wing fold -> spherical slerp great-circle flight with tapered #3f80ff contrail and landing beacon.",
+      "Clean pin-free Earth surface with drag-to-orbit camera tracking."
+    ],
+    "sha256": "0edd870206c92a3b4598ea3af693ff3b6beb3bbf0f8682423b27f89355441322"
+  },
+  {
+    "slug": "route-matrix",
+    "title": "Route Matrix",
+    "category": "Data",
+    "description": "Multi-model SVG cubic-bezier routing graph with animated travelling dots proportional to traffic share, strategy pill switcher, rolling cost readout, and live percentage breakdown.",
+    "page": "https://akshittiwari.cv/animations/route-matrix",
+    "registry": "https://akshittiwari.cv/r/route-matrix.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/route-matrix.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/RouteMatrix.tsx",
+      "components/ui/route-matrix.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows live animated bezier routes and % shares in tiles; adds 2-column model legend in studio."
+      }
+    ],
+    "notes": [
+      "Uses native SVG animateMotion along cubic-bezier paths so traffic packets glide cleanly at zero JS frame cost.",
+      "Spawns a second staggered dot whenever a model receives 28% or more of total traffic."
+    ],
+    "sha256": "cc5294ae0d37036ab1d1e9126cd7129124cb08d178433448bf2fd73497129d7f"
+  },
+  {
+    "slug": "speed-counter",
+    "title": "Speed Counter",
+    "category": "Data",
+    "description": "Tabular oversized numeral display where every digit runs on its own staggered vertical 0-9 reel drum with directional motion blur during rapid value jumps.",
+    "page": "https://akshittiwari.cv/animations/speed-counter",
+    "registry": "https://akshittiwari.cv/r/speed-counter.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/speed-counter.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SpeedCounter.tsx",
+      "components/ui/speed-counter.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Cycles smoothly between presets in gallery cards; unlocks preset buttons and Randomize in studio."
+      }
+    ],
+    "notes": [
+      "Zero-dependency tabular odometer drums with staggered cubic-bezier easing."
+    ],
+    "sha256": "128f0ce96c5c097e7823916931470e9f584b98fa89d0a57286b78d14ff3be4a1"
+  },
+  {
+    "slug": "spending-ring",
+    "title": "Spending Ring",
+    "category": "Data",
+    "description": "Interactive SVG donut expense breakdown with smooth arc expansion, live center total readout, clickable legend pills, and Oct/Nov/Dec month morphing.",
+    "page": "https://akshittiwari.cv/animations/spending-ring",
+    "registry": "https://akshittiwari.cv/r/spending-ring.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/spending-ring.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SpendingRing.tsx",
+      "components/ui/spending-ring.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Hides month selector dock inside compact gallery cards."
+      }
+    ],
+    "notes": [
+      "Hover or click either ring segments or legend rows to inspect any category."
+    ],
+    "sha256": "9ac2d2f5eada1455e31997e701a02657017feeea70247f8279e8564b4d8be380"
+  },
+  {
+    "slug": "sun-arc",
+    "title": "Sun Arc",
+    "category": "Data",
+    "description": "Interactive solar trajectory and golden-hour widget where dragging the sun along its parabolic dotted arc smoothly shifts sky gradients, mountain haze, and water shimmer.",
+    "page": "https://akshittiwari.cv/animations/sun-arc",
+    "registry": "https://akshittiwari.cv/r/sun-arc.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/sun-arc.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SunArc.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/sun-arc.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows clean atmospheric card; unlocks Dawn/Noon/Golden/Dusk presets in studio."
+      }
+    ],
+    "notes": [
+      "Interpolates three sky gradient stops continuously across dawn, noon, golden hour, and dusk.",
+      "Locks horizontal shimmering water reflection bars underneath the dragged solar disc."
+    ],
+    "sha256": "ff850311349d99a6da45e8c800517119c71ba6103802c8aedef49ab77e985fe9"
+  },
+  {
+    "slug": "area-chart",
+    "title": "Telemetry Area Chart",
+    "category": "Data",
+    "description": "Hand-written SVG area chart with Catmull-Rom 72-point resampling so curves morph smoothly 1:1 across time ranges (7D/30D/1Y) and across metrics (Requests/Latency/Revenue).",
+    "page": "https://akshittiwari.cv/animations/area-chart",
+    "registry": "https://akshittiwari.cv/r/area-chart.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/area-chart.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/InteractiveAreaChart.tsx",
+      "components/ui/area-chart.css"
+    ],
+    "props": [
+      {
+        "name": "defaultMetric",
+        "type": "\"requests\" | \"latency\" | \"revenue\"",
+        "def": "\"requests\"",
+        "desc": "Initial dataset series and accent hue."
+      },
+      {
+        "name": "defaultRange",
+        "type": "\"7D\" | \"30D\" | \"1Y\"",
+        "def": "\"30D\"",
+        "desc": "Initial time window; all ranges resample to N=72 for morphing."
+      },
+      {
+        "name": "height",
+        "type": "number",
+        "def": "240",
+        "desc": "Total SVG chart viewport height in pixels."
+      }
+    ],
+    "notes": [
+      "Zero charting libraries. Runs spring crosshair tracking and spline morphs directly on SVG refs outside React state.",
+      "Supports pointer scrubbing, ArrowLeft/ArrowRight/Home/End/Escape keyboard inspection, and peak indicator pins.",
+      "Automatically flips sentiment color logic for P95 latency where lower values are better."
+    ],
+    "sha256": "7bd5c719bdd0cc206027cb4b76e55f4b6fdd8814801f26814ac96b1f575ba635"
+  },
+  {
+    "slug": "timezone-planner",
+    "title": "Timezone Planner",
+    "category": "Data",
+    "description": "Multi-city 24-hour overlap scrubber spanning Delhi, London, New York, and Tokyo with a unified magnetic scrubber lens and spring-morphed 30m/60m/90m meeting windows.",
+    "page": "https://akshittiwari.cv/animations/timezone-planner",
+    "registry": "https://akshittiwari.cv/r/timezone-planner.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/timezone-planner.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/TimezonePlanner.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/timezone-planner.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Renders compact overlap strip; adds UTC range slider and duration buttons in studio."
+      }
+    ],
+    "notes": [
+      "Highlights daytime, shoulder, and night hours per city with live awake count indicators.",
+      "Snaps dragged windows magnetically to 30-minute detents."
+    ],
+    "sha256": "498bf5ea54b1827ee4a9d74f45f8aa9812456998734956c0fc7ec49371c5a3d3"
+  },
+  {
+    "slug": "attachment-fill",
+    "title": "Attachment Fill",
+    "category": "Inputs",
+    "description": "56px upload preview tiles that fill bottom-to-top with clip-path color reveal over grayscale wash, top scan-line border on photos, progress badge, error state, and keyboard-safe removal.",
+    "page": "https://akshittiwari.cv/animations/attachment-fill",
+    "registry": "https://akshittiwari.cv/r/attachment-fill.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/attachment-fill.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AttachmentFill.tsx",
+      "components/ui/attachment-fill.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Auto-cycles upload progress cleanly inside tiles; adds Simulate upload, Reset, and remove buttons in studio."
+      }
+    ],
+    "notes": [
+      "Uses real local artwork thumbnails (/art/doodlekit-1.webp and /art/countersign-1.webp) with zero external URLs.",
+      "Moves keyboard focus cleanly to the neighboring tile or strip container after keyboard removal."
+    ],
+    "sha256": "4b309681816b0d141549e9fa67df20de4354c09ae92678180505e1468e5ffb4a"
+  },
+  {
+    "slug": "backplate-composer",
+    "title": "Backplate Composer",
+    "category": "Inputs",
+    "description": "Sliding-tray prompt composer where clicking Connect apps drops the body 32px to unveil a frosted project selector bar above with blur-swap labels and an animated permission toggle.",
+    "page": "https://akshittiwari.cv/animations/backplate-composer",
+    "registry": "https://akshittiwari.cv/r/backplate-composer.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/backplate-composer.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/BackplateComposer.tsx",
+      "components/ui/backplate-composer.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Interactive sliding tray inside tiles; adds Disconnect and Toggle access helper controls in studio."
+      }
+    ],
+    "notes": [
+      "Blurs and slides labels cleanly between Connect apps and Select a project during the 32px body drop.",
+      "Switches smoothly between Request approval and Unrestricted access with an expanding danger tint pill."
+    ],
+    "sha256": "f645fd00d2e43666cfafc022ebb4bae784dc3cf3e2d319ffced30f6102ab1bca"
+  },
+  {
+    "slug": "beat-machine",
+    "title": "Beat Machine",
+    "category": "Inputs",
+    "description": "Teenage Engineering-inspired 4x16 hardware step sequencer with A/B/C banks, vertical-drag Tempo and Swing rotary knobs, and a zero-dependency Web Audio drum synthesizer.",
+    "page": "https://akshittiwari.cv/animations/beat-machine",
+    "registry": "https://akshittiwari.cv/r/beat-machine.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/beat-machine.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/BeatMachine.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/beat-machine.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Fits full hardware pad matrix in gallery tiles; adds Play/Random/Clear/Mute bar in studio."
+      }
+    ],
+    "notes": [
+      "Synthesizes Kick, Snare, Hat, and Bell purely via Web Audio oscillators and filtered noise buffers.",
+      "Offsets odd sixteenth notes using the live Swing rotary encoder."
+    ],
+    "sha256": "dffd2fa7c0307f904042a352fffb4438e862ee778ac98d082e238080ad54f8c2"
+  },
+  {
+    "slug": "climate-dial",
+    "title": "Climate Dial",
+    "category": "Inputs",
+    "description": "Warm ceramic rotary thermostat with a 60-tooth knurled bezel, 270-degree active tick arc, pointer angular drag, 0.5-degree detent inertia, and spring rebound across modes.",
+    "page": "https://akshittiwari.cv/animations/climate-dial",
+    "registry": "https://akshittiwari.cv/r/climate-dial.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/climate-dial.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ClimateDial.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/climate-dial.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Keeps ceramic dial crisp in gallery tiles; unlocks mode & +/- step controls in studio."
+      }
+    ],
+    "notes": [
+      "Uses damped harmonic springs from motionMath.ts for rotary rebound and flick momentum.",
+      "Supports °C/°F switching, Heat/Cool/Eco/Fan tinted glows, and arrow keys."
+    ],
+    "sha256": "7089d8af827270a1e2ec4173b9d8b5a03f5f21625a826c5c392419bca2a02fe7"
+  },
+  {
+    "slug": "compare-slider",
+    "title": "Compare Slider",
+    "category": "Inputs",
+    "description": "Interactive split-reveal card comparing a live running UI animation on the left against its syntax-highlighted TSX source code on the right with a razor 1px divider and accent swatches.",
+    "page": "https://akshittiwari.cv/animations/compare-slider",
+    "registry": "https://akshittiwari.cv/r/compare-slider.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/compare-slider.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CompareSlider.tsx",
+      "components/ui/compare-slider.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Fits cleanly inside gallery tiles; adds Split range slider, Code/50-50/Live jumps, and accent swatches in studio."
+      }
+    ],
+    "notes": [
+      "Supports pointer capture drag, range scrubbing, and ArrowLeft/ArrowRight keys."
+    ],
+    "sha256": "63fddc334e4495e404978620a31a94e903ad50064f64c2ce0445541d43cea99a"
+  },
+  {
+    "slug": "crystal-prompt",
+    "title": "Crystal Prompt",
+    "category": "Inputs",
+    "description": "Voice and text AI prompt composer with an edge-to-edge bottom pixel-crystal wave that ripples organically, leans toward pointer velocity, and surges while streaming replies.",
+    "page": "https://akshittiwari.cv/animations/crystal-prompt",
+    "registry": "https://akshittiwari.cv/r/crystal-prompt.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/crystal-prompt.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CrystalPrompt.tsx",
+      "components/ui/crystal-prompt.css"
+    ],
+    "props": [
+      {
+        "name": "defaultPalette",
+        "type": "\"prism\" | \"emerald\" | \"ocean\" | \"sunset\" | \"mono\"",
+        "def": "\"prism\"",
+        "desc": "Starting spectrum for the living crystal facet field."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Tightens max textarea height and palette labels for gallery tiles."
+      }
+    ],
+    "notes": [
+      "Supports drag-and-drop files, paste images with object URL previews, and auto-flipping keyboard listbox model selection.",
+      "Simulates real-time token streaming with a live Send-to-Stop morph and surging wave amplitude.",
+      "Pauses rendering off-screen with IntersectionObserver and holds a still frame under prefers-reduced-motion."
+    ],
+    "sha256": "d0484310feeac8b58b4563d2fbed31f35fdf1dcd196d0ebcba6e5d498a0c7593"
+  },
+  {
+    "slug": "date-wheel-picker",
+    "title": "Date Wheel Picker",
+    "category": "Inputs",
+    "description": "Matte obsidian 3-column cylindrical 3D drum picker using rotateX perspective curvature, wheel and pointer drag inertia, and magnetic spring detent snapping.",
+    "page": "https://akshittiwari.cv/animations/date-wheel-picker",
+    "registry": "https://akshittiwari.cv/r/date-wheel-picker.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/date-wheel-picker.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/DateWheelPicker.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/date-wheel-picker.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Compact 3D drum picker; adds Today jump and Obsidian/Paper theme toggle in studio."
+      }
+    ],
+    "notes": [
+      "Uses non-passive native wheel listeners so wheel scrolling stays crisp without page jitter.",
+      "Coasts after quick drags and snaps magnetically to whole row indices."
+    ],
+    "sha256": "e9f5a6bca3d62c2961960c21cc35accb6686f96161b020485ee9be108be75dea"
+  },
+  {
+    "slug": "effort-slider",
+    "title": "Effort Slider",
+    "category": "Inputs",
+    "description": "28-bar modulated waveform selector for AI reasoning depth across 5 discrete detents with harmonic Gaussian wave ripple under the thumb and spring settle.",
+    "page": "https://akshittiwari.cv/animations/effort-slider",
+    "registry": "https://akshittiwari.cv/r/effort-slider.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/effort-slider.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/EffortSlider.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/effort-slider.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Compact waveform card in tiles; adds level jump pills in studio."
+      }
+    ],
+    "notes": [
+      "Interpolates active tick color continuously from electric blue (#2563EB) to emerald (#16A34A).",
+      "Applies a Gaussian harmonic lift near the thumb position during scrubbing."
+    ],
+    "sha256": "060818ce88431b72e4906b23464a28ea283a048c3419c6bb1eeafab13c8f3b37"
+  },
+  {
+    "slug": "glyph-mound",
+    "title": "Glyph Mound Voice",
+    "category": "Inputs",
+    "description": "Obsidian voice dictation card featuring a shimmering monospaced ASCII character mound (or dot matrix) whose glowing particles fly into blurred dictated words.",
+    "page": "https://akshittiwari.cv/animations/glyph-mound",
+    "registry": "https://akshittiwari.cv/r/glyph-mound.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/glyph-mound.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/GlyphMoundVoiceInput.tsx",
+      "components/ui/glyph-mound.css"
+    ],
+    "props": [
+      {
+        "name": "variant",
+        "type": "\"glyph\" | \"dots\"",
+        "def": "\"glyph\"",
+        "desc": "Switches between monospaced ASCII density tiers and a reactive dot-matrix mound."
+      },
+      {
+        "name": "autoPlay",
+        "type": "boolean",
+        "def": "true",
+        "desc": "Loops the tap, dictate, think, and blur-out clear timeline automatically."
+      }
+    ],
+    "notes": [
+      "Particles peel along quadratic Bezier curves from the multi-sine mound crest straight into each landing word.",
+      "Guards the additive blur glow pass so idle frames consume near-zero GPU time and pauses off-screen via IntersectionObserver.",
+      "Supports clicking the mic button mid-take to burst remaining words and enter the thinking state immediately."
+    ],
+    "sha256": "e2be3ce4e9dd82934fd607b5fee1be9f1a6c0bae9efe4c4517da14dbbaac5aab"
+  },
+  {
+    "slug": "gooey-waitlist",
+    "title": "Gooey Waitlist",
+    "category": "Inputs",
+    "description": "A single solid pill that splits cleanly into an email field and a detached circular submit button bridged by a real SVG metaball goo filter, morphing back into a confirmation pill on submit.",
+    "page": "https://akshittiwari.cv/animations/gooey-waitlist",
+    "registry": "https://akshittiwari.cv/r/gooey-waitlist.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/gooey-waitlist.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/GooeyWaitlist.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/gooey-waitlist.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Cycles between closed and split states inside gallery tiles; adds Surface and Toggle controls in studio."
+      }
+    ],
+    "notes": [
+      "Uses feGaussianBlur + feColorMatrix + feComposite atop so input text and icons stay razor sharp inside the goo silhouette.",
+      "Includes Obsidian and Paper surfaces with keyboard submission support."
+    ],
+    "sha256": "28d0b7babfd10aeb21389c2ab268cad51a49365ff8b0cf4cb695fc7061bcc188"
+  },
+  {
+    "slug": "imagine-dock",
+    "title": "Imagine Dock",
+    "category": "Inputs",
+    "description": "Floating dark voice-to-image dock anchored by an iridescent cyan-blue-magenta morphing orb that streams dictated text behind a left mask fade and reveals a generated preview card.",
+    "page": "https://akshittiwari.cv/animations/imagine-dock",
+    "registry": "https://akshittiwari.cv/r/imagine-dock.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/imagine-dock.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ImagineDock.tsx",
+      "components/ui/imagine-dock.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows active listening pill in gallery cards; unlocks full prompt replay and image preview in studio."
+      }
+    ],
+    "notes": [
+      "Layered conic and radial gradients rotate inside an organic morphing blob to create the electric cyan-to-magenta orb with zero WebGL overhead.",
+      "Streams words sequentially behind a left-edge linear gradient mask fade."
+    ],
+    "sha256": "6d920bb57cbdcc093b3aff20232df13db5d2a206fb86b02f177a404868ac409c"
+  },
+  {
+    "slug": "liquid-slider",
+    "title": "Liquid Slider",
+    "category": "Inputs",
+    "description": "Glass cylinder fluid level slider with velocity-coupled sloshing meniscus waves, rising sparkling bubbles, etched volume ticks, and keyboard arrow support.",
+    "page": "https://akshittiwari.cv/animations/liquid-slider",
+    "registry": "https://akshittiwari.cv/r/liquid-slider.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/liquid-slider.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/LiquidSlider.tsx",
+      "components/ui/liquid-slider.css"
+    ],
+    "props": [
+      {
+        "name": "defaultValue",
+        "type": "number",
+        "def": "1250",
+        "desc": "Starting fluid level in milliliters (0 to 2000)."
+      }
+    ],
+    "notes": [
+      "Couples spring velocity directly into surface wave amplitude for tactile fluid feel."
+    ],
+    "sha256": "19646fd5bac7e92fd1ce696a4abe14e9b76d324075e611445efbe12cc222e5f9"
+  },
+  {
+    "slug": "pixel-forge",
+    "title": "Logo Studio 3D",
+    "category": "Inputs",
+    "description": "Raymarched WebGL SDF 3D logo engine with machined bevel highlights, soft cast shadows through cutouts, drafting paper grid, and a dedicated full-page editor at /logo for sculpting, shapes, multi-line text, upload, and vector SVG export.",
+    "page": "https://akshittiwari.cv/animations/pixel-forge",
+    "registry": "https://akshittiwari.cv/r/pixel-forge.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/pixel-forge.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PixelForge.tsx",
+      "components/ui/pixel-forge.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Clean rotating 3D extruded emblem preview inside gallery tiles; full interactive dock in studio."
+      }
+    ],
+    "notes": [
+      "Computes a 512×512 Euclidean Signed Distance Field (EDT) with smoothed float 2D normals packed into RGBA B/A for zero-stripe CAD-grade bevel shading.",
+      "Supports 5 physically distinct shader modes: Matte, Gloss, Metal, Gradient (6 presets), and real refractive Glass casting colored caustic shadows onto the drafting grid.",
+      "Dedicated full-page studio at /logo includes 4 separated dock islands, Orbit panel (Turn/Draw, Height, Perspective), radial 19-swatch Paint wheel, Dots mode, Glyphs + saved shapes, multi-line Text (Pill/Pixel/Script), shareable #g= links, Embed modal, and smooth evenodd SVG export."
+    ],
+    "sha256": "1d567042307425d448d28a2dc76a44385c8d4fb8fc7fb4e060700a138eabc152"
+  },
+  {
+    "slug": "machined-controls",
+    "title": "Machined Controls",
+    "category": "Inputs",
+    "description": "Six Dieter Rams-inspired anodized aluminum hardware controls on warm studio ceramic: Swiss chronometer clock, SVG-scaled gain knob, calibrated dB fader, sapphire OLED thermostat, recessed bat toggle, and porcelain slider.",
+    "page": "https://akshittiwari.cv/animations/machined-controls",
+    "registry": "https://akshittiwari.cv/r/machined-controls.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/machined-controls.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MachinedControls.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/machined-controls.css"
+    ],
+    "props": [
+      {
+        "name": "initialGain",
+        "type": "number",
+        "def": "66",
+        "desc": "Starting rotary knob percentage (0–100)."
+      },
+      {
+        "name": "initialTemp",
+        "type": "number",
+        "def": "22",
+        "desc": "Starting OLED thermostat target (16–32°C)."
+      },
+      {
+        "name": "initialLevel",
+        "type": "number",
+        "def": "0.74",
+        "desc": "Starting linear fader position (0–1)."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Fits all 6 hardware units unclipped inside gallery tiles."
+      }
+    ],
+    "notes": [
+      "Every tick scale (clock, rotary knob, OLED thermostat) uses resolution-independent inline SVG rotated mathematically around center with zero moiré or origin drift.",
+      "All sliders and toggles include accessible labels, keyboard arrow control, and live mono readouts."
+    ],
+    "sha256": "93c9c5def51262f3685b0c2d9d8da22a44d9ad36e893bfb7bc606157adcc7748"
+  },
+  {
+    "slug": "preview-slider",
+    "title": "Preview Slider",
+    "category": "Inputs",
+    "description": "Ticked scrubber where a circular image bubble pulls out of the rail like a drop of goo on hover or drag and swings smoothly on a damped pendulum spring proportional to drag velocity.",
+    "page": "https://akshittiwari.cv/animations/preview-slider",
+    "registry": "https://akshittiwari.cv/r/preview-slider.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/preview-slider.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PreviewSlider.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/preview-slider.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Gently sweeps in gallery previews; full pointer drag and keyboard scrubbing in studio."
+      }
+    ],
+    "notes": [
+      "Uses an SVG feGaussianBlur + feColorMatrix metaball tether coupled to damped spring angle math.",
+      "Supports pointer capture dragging, ArrowLeft/ArrowRight keys, and quick jump chips."
+    ],
+    "sha256": "cd18bc926ac5bcef891f126ddf22579ae4f0b7f5e8d07af38a7d56d0c5086c4c"
+  },
+  {
+    "slug": "signature-pad",
+    "title": "Signature Pad",
+    "category": "Inputs",
+    "description": "Warm paper lease signing sheet powered by a velocity-sensitive Canvas 2D quadratic Bezier ink engine, ink swatch dots, undo stack, and automatic CTA unlock.",
+    "page": "https://akshittiwari.cv/animations/signature-pad",
+    "registry": "https://akshittiwari.cv/r/signature-pad.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/signature-pad.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SignaturePad.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/signature-pad.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows compact paper signing well; adds stroke counter and Undo/Clear controls in studio."
+      }
+    ],
+    "notes": [
+      "Thins strokes gracefully as pointer velocity increases for natural fountain-pen feel.",
+      "Supports navy, obsidian, and violet ink swatches with per-stroke undo."
+    ],
+    "sha256": "4991545fd74c13bdb6c4400814d1439493cee326fed6224b611ce805dec06ad4"
+  },
+  {
+    "slug": "slash-menu",
+    "title": "Slash Menu",
+    "category": "Inputs",
+    "description": "Grouped /command palette with instant fuzzy filtering, ArrowUp/ArrowDown/Enter keyboard navigation, hover highlight tracking, and a live monospace syntax hint bar.",
+    "page": "https://akshittiwari.cv/animations/slash-menu",
+    "registry": "https://akshittiwari.cv/r/slash-menu.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/slash-menu.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SlashMenu.tsx",
+      "components/ui/slash-menu.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows top 4 commands cleanly; displays full grouped palette and filter buttons in studio."
+      }
+    ],
+    "notes": [
+      "Matches both command tokens and descriptions with or without a leading slash.",
+      "Updates the monospace parameter syntax footer dynamically as selection moves."
+    ],
+    "sha256": "4799c9667f6e55d2b5d18e5371de7949a51611aca7a540e5fbc9a24ece121d45"
+  },
+  {
+    "slug": "slide-to-confirm",
+    "title": "Slide to Confirm",
+    "category": "Inputs",
+    "description": "Tactile drag-to-authorize pill sliders in neutral, lock, and destructive palettes featuring rubber-band spring snap-back below 84% and checkmark completion morph.",
+    "page": "https://akshittiwari.cv/animations/slide-to-confirm",
+    "registry": "https://akshittiwari.cv/r/slide-to-confirm.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/slide-to-confirm.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SlideToConfirm.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/slide-to-confirm.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows primary payment track in tiles; stacks Pay, Unlock, and Delete tracks in studio."
+      }
+    ],
+    "notes": [
+      "Uses stiff underdamped spring (k:500, c:32) so aborted drags rebound cleanly with subtle snap.",
+      "Click a completed thumb or Reset all to replay."
+    ],
+    "sha256": "aa8528024ad783af1091734d637abfc50cfb9f47fcc76ea7d8e31b9b742f66a4"
+  },
+  {
+    "slug": "pin-keypad",
+    "title": "Transfer Keypad",
+    "category": "Inputs",
+    "description": "Minimal dark transfer keypad with quick amount chips ($20/$50/$100), spring-depressed digits, balance-limit shake guard, and crisp sent confirmation.",
+    "page": "https://akshittiwari.cv/animations/pin-keypad",
+    "registry": "https://akshittiwari.cv/r/pin-keypad.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/pin-keypad.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PinKeypad.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/pin-keypad.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows clean preview balance in gallery; fully interactive in studio."
+      }
+    ],
+    "notes": [
+      "Prevents double decimals, limits to 2 fractional places, and shakes on over-balance."
+    ],
+    "sha256": "b752e41de837e479cfc54da9b5c1c9ba6d0561eaa7a16c7bb93f6a9ff3f0def1"
+  },
+  {
+    "slug": "appstore-deck",
+    "title": "App Store Deck",
+    "category": "Micro-UI",
+    "description": "Inspired by before.click's flat iPhone Duo gallery: rounded-24px frameless App Store screenshot cards with Folded/Unfolded views, clean real project artwork, and hover elevation.",
+    "page": "https://akshittiwari.cv/animations/appstore-deck",
+    "registry": "https://akshittiwari.cv/r/appstore-deck.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/appstore-deck.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AppStoreDeck.tsx",
+      "components/ui/appstore-deck.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows crisp 3-up strip inside gallery cards; unlocks Folded/Unfolded and ASO/Duo/Compare tabs in studio."
+      }
+    ],
+    "notes": [
+      "Uses real portrait mobile artwork from the portfolio inside crisp flat rounded-24px frames.",
+      "Switch between Folded (4 portrait cards) and Unfolded (2 wider cards), plus ASO Images, iPhone Duo, and Compare views."
+    ],
+    "sha256": "a87e30a207d596ea2944c1ac92aac8a3af7248cd7b440c689e35088b1a284598"
+  },
+  {
+    "slug": "boarding-pass",
+    "title": "Boarding Pass",
+    "category": "Micro-UI",
+    "description": "Physical airline boarding pass with perforated tear notches, live boarding pulse, route switcher (DEL to SFO/HND/ZRH), and smooth 3D click-to-flip barcode view.",
+    "page": "https://akshittiwari.cv/animations/boarding-pass",
+    "registry": "https://akshittiwari.cv/r/boarding-pass.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/boarding-pass.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/BoardingPass.tsx",
+      "components/ui/boarding-pass.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Displays crisp front ticket in gallery; enables 3D flip and route presets in studio."
+      }
+    ],
+    "notes": [
+      "Deterministic SVG barcode regenerated per flight number."
+    ],
+    "sha256": "dca5d2f39704190e6bc9fd4c7c64eea57f879fb258e06dd18afa4a524eefaaa1"
+  },
+  {
+    "slug": "chromatic-index",
+    "title": "Chromatic Index",
+    "category": "Micro-UI",
+    "description": "Inspired by before.click's browse sidebar: a dark editorial directory list where hovering or arrow-keying lights up each word with a layered neon stroke glow, sweep fill, or crisp underline.",
+    "page": "https://akshittiwari.cv/animations/chromatic-index",
+    "registry": "https://akshittiwari.cv/r/chromatic-index.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/chromatic-index.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ChromaticIndex.tsx",
+      "components/ui/chromatic-index.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Cycles gently across rows inside gallery tiles; adds effect and surface switches in studio."
+      }
+    ],
+    "notes": [
+      "Supports Outline Glow, Sweep Fill, and Underline modes over Obsidian or Paper surfaces.",
+      "Keyboard native with ArrowUp and ArrowDown selection."
+    ],
+    "sha256": "742a6173ab1fa90d6ca7a3a1b35e9bdbf56b451d4af2ac87e17f62bdde86c3dd"
+  },
+  {
+    "slug": "direction-aware-selection",
+    "title": "Direction Aware Selection",
+    "category": "Micro-UI",
+    "description": "Editorial inline bio typography where hovering any highlighted word springs a Figma-style selection box with 4 hollow corner handles, traced SVG brand marks, and a live rolling odometer dimension pill.",
+    "page": "https://akshittiwari.cv/animations/direction-aware-selection",
+    "registry": "https://akshittiwari.cv/r/direction-aware-selection.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/direction-aware-selection.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/DirectionAwareSelection.tsx",
+      "components/ui/direction-aware-selection.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Steps smoothly across highlighted words in gallery cards; adds Accent and Size pill controls in studio."
+      }
+    ],
+    "notes": [
+      "Wraps each individual word with a 2px accent frame, 4 hollow corner handles, and a vertical 0-9 odometer pixel dimension badge.",
+      "Traces each inline brand SVG mark smoothly on hover via normalized pathLength stroke-dashoffset."
+    ],
+    "sha256": "c8d7f326592d3deaa58c55d50e807c28d52fa69e364005c43ada5da4eed37c2c"
+  },
+  {
+    "slug": "editorial-reel",
+    "title": "Editorial Index Reel",
+    "category": "Micro-UI",
+    "description": "Inspired by portfolios.here: a quiet hand-picked serif index where hovering smoothly glides a tilted print preview of your real portfolio work toward the pointer.",
+    "page": "https://akshittiwari.cv/animations/editorial-reel",
+    "registry": "https://akshittiwari.cv/r/editorial-reel.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/editorial-reel.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/EditorialReel.tsx",
+      "components/ui/editorial-reel.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Holds resting preview inside gallery cards; follows pointer smoothly in studio."
+      }
+    ],
+    "notes": [
+      "Zero neon glow, pure typography and real project imagery."
+    ],
+    "sha256": "fe2ef81f391c429c6f5fa56ff8474eb64ececfc0d8fe545bcc919de3b1f12a32"
+  },
+  {
+    "slug": "fey-cards",
+    "title": "Fey Cards",
+    "category": "Micro-UI",
+    "description": "Obsidian dark overlapping tilted cards that fan smoothly apart on hover or click to unveil a glowing shifting headline hidden directly behind the glass stack.",
+    "page": "https://akshittiwari.cv/animations/fey-cards",
+    "registry": "https://akshittiwari.cv/r/fey-cards.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/fey-cards.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/FeyCards.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/fey-cards.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Click to toggle fan in gallery tiles; hover or button control in studio."
+      }
+    ],
+    "notes": [
+      "Pure CSS 3D perspective transforms with zero layout shift."
+    ],
+    "sha256": "a9f066d1010764ec4e1eb194fad1c25be74929d64ad34b10b1d6a5c90533ab24"
+  },
+  {
+    "slug": "fluid-notch",
+    "title": "Fluid Notch",
+    "category": "Micro-UI",
+    "description": "Frosted dark Dynamic Island pill textured with subtle SVG film grain, a spinning progress ring, overlapping avatar stack, badge counter, and spring-animated assistant drawer.",
+    "page": "https://akshittiwari.cv/animations/fluid-notch",
+    "registry": "https://akshittiwari.cv/r/fluid-notch.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/fluid-notch.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/FluidNotch.tsx",
+      "components/ui/fluid-notch.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Renders compact resting notch in gallery tiles; click to expand interactive checklist in studio."
+      }
+    ],
+    "notes": [
+      "Clicking rows toggles completion and updates the live notification count badge immediately.",
+      "Supports Escape to collapse back into the resting pill."
+    ],
+    "sha256": "8ebde5d84fe1de1eace6d1b777ce7007c20efe249a3d090fe5529cb88d95b412"
+  },
+  {
+    "slug": "frosted-folder",
+    "title": "Frosted Folder",
+    "category": "Micro-UI",
+    "description": "Translucent ribbed acrylic lookbook folder with fanned inner archive sheets, brushed steel clip glint, and smooth spring open/close physics.",
+    "page": "https://akshittiwari.cv/animations/frosted-folder",
+    "registry": "https://akshittiwari.cv/r/frosted-folder.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/frosted-folder.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/FrostedFolder.tsx",
+      "components/ui/frosted-folder.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Opens gracefully in gallery cards; adds Ice/Obsidian/Emerald tint controls in studio."
+      }
+    ],
+    "notes": [
+      "Pure CSS 3D transforms with zero GPU shader overhead."
+    ],
+    "sha256": "2831f0f0252098cf691d5b23964ae7a0291eb040957e19ef27dfaa2fdac9fe77"
+  },
+  {
+    "slug": "glass-folder-cards",
+    "title": "Glass Folder Cards",
+    "category": "Micro-UI",
+    "description": "Frosted milk and smoked glass folders over procedurally painted domain-warped liquid marble artwork. Hover to lean, click to open and fan sheets, + to drop new files, or open the keyboard menu.",
+    "page": "https://akshittiwari.cv/animations/glass-folder-cards",
+    "registry": "https://akshittiwari.cv/r/glass-folder-cards.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/glass-folder-cards.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/GlassFolderCards.tsx",
+      "components/ui/glass-folder-cards.css"
+    ],
+    "props": [
+      {
+        "name": "tone",
+        "type": "\"light\" | \"dark\"",
+        "def": "\"light\"",
+        "desc": "Milk glass or smoked glass front panel."
+      },
+      {
+        "name": "art",
+        "type": "FolderArt",
+        "def": "\"aurora\"",
+        "desc": "Liquid shader preset (aurora, ember, dusk, glacier, verdant), custom recipe, or none."
+      },
+      {
+        "name": "action",
+        "type": "\"add\" | \"more\" | \"none\"",
+        "def": "\"add\"",
+        "desc": "Bottom-right tactile key to drop files in or open the options menu."
+      }
+    ],
+    "notes": [
+      "Spreads procedural domain-warped fBM noise painting across frames through a shared priority queue so rows never jank.",
+      "Includes full keyboard navigation across the frosted menu, Escape to dismiss, and reduced-motion safeguards."
+    ],
+    "sha256": "ccb65cc3cf3eaf4107ff0300349f82bc2a91f68ed7bafabf5121da9c22a66c67"
+  },
+  {
+    "slug": "glass-notifications",
+    "title": "Glass Notifications",
+    "category": "Micro-UI",
+    "description": "Refractive smoked-glass toast queue with caustic borders, elastic stack layering, live toast pushing, and horizontal swipe-to-dismiss gestures.",
+    "page": "https://akshittiwari.cv/animations/glass-notifications",
+    "registry": "https://akshittiwari.cv/r/glass-notifications.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/glass-notifications.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/GlassNotifications.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/glass-notifications.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows 2 stacked glass toasts; expands to 4 active toasts with Push/Clear bar in studio."
+      }
+    ],
+    "notes": [
+      "Swipe any toast horizontally past 96px to dismiss, or click the × button.",
+      "Layers subtle scale and vertical offset depth down the toast stack."
+    ],
+    "sha256": "b7e720247084b7c74d900935b9e1bf65e0715decbc2f07ab786f80f4a991a8bb"
+  },
+  {
+    "slug": "gulp-delete-button",
+    "title": "Gulp Delete Button",
+    "category": "Micro-UI",
+    "description": "Glossy 3D crimson destructive pill that squashes via coupled volume-conserving springs into an inline Undo countdown pill with bouncy rebound on cancel.",
+    "page": "https://akshittiwari.cv/animations/gulp-delete-button",
+    "registry": "https://akshittiwari.cv/r/gulp-delete-button.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/gulp-delete-button.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/GulpDeleteButton.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/gulp-delete-button.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows glossy pill over light stage; adds Reset/Trigger/Dark controls in studio."
+      }
+    ],
+    "notes": [
+      "Drives X and Y scale through opposing spring velocities so volume feels physically conserved.",
+      "Includes a live 4-second sweeping undo window and restore fallback."
+    ],
+    "sha256": "1aaa2b7bfd549fc04a45aeeba29dfa38d216bfc3c120916dfa2886c489a42bf6"
+  },
+  {
+    "slug": "kanban-board",
+    "title": "Kanban Board",
+    "category": "Micro-UI",
+    "description": "Multi-column task board with SVG completion rings, priority chips, avatar stacks, pointer drag-and-drop across columns with velocity tilt, and live task creation.",
+    "page": "https://akshittiwari.cv/animations/kanban-board",
+    "registry": "https://akshittiwari.cv/r/kanban-board.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/kanban-board.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/KanbanBoard.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/kanban-board.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Displays 2 clean columns in gallery tiles; unlocks 3 columns, drag-and-drop, and + Add task in studio."
+      }
+    ],
+    "notes": [
+      "Automatically updates task completion rings to 100% when dropped into the Shipped column.",
+      "Tilts dragged cards softly in proportion to horizontal pointer velocity."
+    ],
+    "sha256": "c1619c710faa9e623dd945913a19eb6e090560f74b16cb30c1b7b6dac7327b7e"
+  },
+  {
+    "slug": "liquid-glass-sidebar",
+    "title": "Liquid Glass Sidebar",
+    "category": "Micro-UI",
+    "description": "Collapsible optical frosted-glass workspace rail (232px ↔ 68px dock) with uniform SVG icons, live search filtering, ⌘B shortcut, and a paired frosted preview pane over luminous bokeh color.",
+    "page": "https://akshittiwari.cv/animations/liquid-glass-sidebar",
+    "registry": "https://akshittiwari.cv/r/liquid-glass-sidebar.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/liquid-glass-sidebar.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/LiquidGlassSidebar.tsx",
+      "components/ui/liquid-glass-sidebar.css"
+    ],
+    "props": [
+      {
+        "name": "items",
+        "type": "GlassNavItem[]",
+        "def": "default items",
+        "desc": "Custom workspace navigation items, metrics, and summaries."
+      },
+      {
+        "name": "defaultCollapsed",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Start in 68px icon dock mode."
+      },
+      {
+        "name": "onNavigate",
+        "type": "(id: string) => void",
+        "def": "undefined",
+        "desc": "Fires when a workspace page is selected."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Renders a tightly balanced shell inside gallery tiles."
+      }
+    ],
+    "notes": [
+      "Frames the glass rail and active workspace pane over soft-focus cerulean, apricot, violet, and sage bokeh so backdrop-filter blur(32px) saturate(195%) refracts real color.",
+      "Press Cmd/Ctrl+B or click the rail chevron to morph smoothly between expanded rail and stacked 68px dock."
+    ],
+    "sha256": "7aee89f9f6f31f12382b2d79ad4a68ca311715592aa7a2dc4fe88a48e017722c"
+  },
+  {
+    "slug": "marker-editorial",
+    "title": "Marker Editorial Card",
+    "category": "Micro-UI",
+    "description": "Inspired by before.click's editorial sponsor card and posts.design: a quiet warm-paper launch note where an organic hand-drawn SVG double-loop oval draws itself around the key phrase.",
+    "page": "https://akshittiwari.cv/animations/marker-editorial",
+    "registry": "https://akshittiwari.cv/r/marker-editorial.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/marker-editorial.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MarkerEditorial.tsx",
+      "components/ui/marker-editorial.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Replays the hand-drawn stroke softly in gallery tiles; unlocks card and ink presets in studio."
+      }
+    ],
+    "notes": [
+      "Uses real hand-plotted cubic Bezier double loops animated with stroke-dashoffset easing.",
+      "Switch between Vermilion, Cobalt, Emerald, and Obsidian inks plus three editorial presets."
+    ],
+    "sha256": "44e7ed547c196f198f59c6a8ab5cd05db7459d4b6da1ce36ecbfa9c1c9661f4b"
+  },
+  {
+    "slug": "meniscus-tab-bar",
+    "title": "Meniscus Tab Bar",
+    "category": "Micro-UI",
+    "description": "Draggable floating pill navigation rail where the active lime bead rides above the upper rim via a live SVG gooey meniscus bridge with velocity tilt and spring snapping.",
+    "page": "https://akshittiwari.cv/animations/meniscus-tab-bar",
+    "registry": "https://akshittiwari.cv/r/meniscus-tab-bar.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/meniscus-tab-bar.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MeniscusTabBar.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/meniscus-tab-bar.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Renders interactive pill rail cleanly; adds Lavender/Obsidian stage toggle in studio."
+      }
+    ],
+    "notes": [
+      "Pairs a stiff leader spring with a softer trailing spring to deform the meniscus neck on drag.",
+      "Keeps icons crisp above the SVG goo layer so glyphs never blur."
+    ],
+    "sha256": "9750720b0b570f1e3f9289d6aec2dbfaf52dbae677ab1c582140b6525dda1b85"
+  },
+  {
+    "slug": "package-box",
+    "title": "Package Box",
+    "category": "Micro-UI",
+    "description": "Pure CSS 3D cardboard parcel driven by a reversible master timeline: click to split the packing tape, fold open all four flaps, and watch a signed packing slip rise and turn to face you.",
+    "page": "https://akshittiwari.cv/animations/package-box",
+    "registry": "https://akshittiwari.cv/r/package-box.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/package-box.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PackageBox.tsx",
+      "components/ui/package-box.css"
+    ],
+    "props": [
+      {
+        "name": "colors",
+        "type": "PackageBoxColors",
+        "def": "Kraft palette",
+        "desc": "Cardboard base, tape, paper, ink, and stamp accent colors."
+      },
+      {
+        "name": "slip",
+        "type": "PackageSlip",
+        "def": "Default order",
+        "desc": "Custom packing slip text, recipient, items, total, and stamp."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Scales the parcel cleanly inside gallery cards; unlocks color presets in studio."
+      }
+    ],
+    "notes": [
+      "Ported to zero-dependency React 19 with direct rAF DOM transform updates so clicking mid-flight reverses smoothly.",
+      "Procedural SVG turbulence cardboard grain and 4-face CSS 3D shading derive automatically from one --box color token."
+    ],
+    "sha256": "a7992702a5c0ed662700c4b0c50f2483a7bc0150b9459bb53a16fb8b1aceb19e"
+  },
+  {
+    "slug": "pixel-prompt-button",
+    "title": "Pixel Prompt Button",
+    "category": "Micro-UI",
+    "description": "Electric blue bevelled action pill with a live twinkling Canvas 2D pixel-checkerboard shimmer swept across its face, soft outer glow halo, specular top highlight, and click burst.",
+    "page": "https://akshittiwari.cv/animations/pixel-prompt-button",
+    "registry": "https://akshittiwari.cv/r/pixel-prompt-button.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/pixel-prompt-button.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PixelPromptButton.tsx",
+      "components/ui/pixel-prompt-button.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Displays crisp animated button inside gallery cards; adds Electric/Emerald/Violet tints in studio."
+      }
+    ],
+    "notes": [
+      "Concentrates shimmering 4x4px squares toward the trailing edge and triggers a radial brightness burst on click.",
+      "Pauses canvas rendering automatically when scrolled off-screen."
+    ],
+    "sha256": "506ee0f47be8164d9e649540905b54b55c44238c3f5167928700f9c8c111344b"
+  },
+  {
+    "slug": "receipt-printer",
+    "title": "Receipt Printer",
+    "category": "Micro-UI",
+    "description": "Tactile forest-green thermal receipt printer with an inset OLED total readout, stepped 21-line motor feed, serrated conic-gradient tear stub, and spring drag-to-tear physics.",
+    "page": "https://akshittiwari.cv/animations/receipt-printer",
+    "registry": "https://akshittiwari.cv/r/receipt-printer.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/receipt-printer.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ReceiptPrinter.tsx",
+      "components/ui/receipt-printer.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Scales the printer cleanly inside gallery tiles while keeping full drag-to-tear interaction in the studio."
+      },
+      {
+        "name": "defaultTip",
+        "type": "number",
+        "def": "0.15",
+        "desc": "Initial tip fraction selected on the recessed radio keys."
+      }
+    ],
+    "notes": [
+      "Uses direct DOM transform updates inside rAF springs for zero React re-renders during drag and settle.",
+      "Switch between Corner & Fig, ZeroCarbon Lab, and Night Espresso receipts plus USD, INR, and EUR formats.",
+      "Honors prefers-reduced-motion by snapping feed and tear transitions cleanly."
+    ],
+    "sha256": "7b36ab0d68d2027c3b57a437ef27d1f091c30688cd144e54e2cef2d68a3c421c"
+  },
+  {
+    "slug": "reminders-card",
+    "title": "Reminders Card",
+    "category": "Micro-UI",
+    "description": "Golden amber header layered over a warm cream checklist sheet featuring bouncy circular checkboxes, animated strikethrough draw, and an expanding + FAB input.",
+    "page": "https://akshittiwari.cv/animations/reminders-card",
+    "registry": "https://akshittiwari.cv/r/reminders-card.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/reminders-card.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/RemindersCard.tsx",
+      "components/ui/reminders-card.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Compact mobile checklist card; adds Complete all and Reset controls in studio."
+      }
+    ],
+    "notes": [
+      "Checkboxes overshoot crisply via cubic-bezier pop easing while strikethrough draws left-to-right.",
+      "Clicking + transforms the FAB into an inline focused task composer."
+    ],
+    "sha256": "f67030a37c2afffb6a77395ff18439e4d64d74c431edbf8b6099220917e5ccb7"
+  },
+  {
+    "slug": "status-dropdown",
+    "title": "Status Dropdown",
+    "category": "Micro-UI",
+    "description": "Linear-inspired issue row picker where choosing a status launches a spring-driven shared-element colored dot physically from the menu row into the trigger pill.",
+    "page": "https://akshittiwari.cv/animations/status-dropdown",
+    "registry": "https://akshittiwari.cv/r/status-dropdown.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/status-dropdown.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/StatusDropdown.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/status-dropdown.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Starts closed in compact tiles; opens grouped popover in studio with 1-4 shortcuts."
+      }
+    ],
+    "notes": [
+      "Measures exact bounding rects of source and target dots at click time for seamless cross-element flight.",
+      "Supports keyboard shortcuts 1 through 4 and Escape."
+    ],
+    "sha256": "661dcc114d0f763e002d51a571fbf06a531d6560c16b65a348a5c00906aedbb5"
+  },
+  {
+    "slug": "unfold-accordion",
+    "title": "Unfold Accordion",
+    "category": "Micro-UI",
+    "description": "Single-motion spring accordion where 180-degree chevron spin, smooth CSS grid-row expansion, and leading inner content slide move together with zero layout thrash.",
+    "page": "https://akshittiwari.cv/animations/unfold-accordion",
+    "registry": "https://akshittiwari.cv/r/unfold-accordion.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/unfold-accordion.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/UnfoldAccordion.tsx",
+      "components/ui/unfold-accordion.css"
+    ],
+    "props": [
+      {
+        "name": "items",
+        "type": "UnfoldAccordionItem[]",
+        "def": "motion notes",
+        "desc": "Indexed sections with tag, title, optional subtitle, and content."
+      },
+      {
+        "name": "allowMultiple",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Allows multiple rows to remain open simultaneously."
+      },
+      {
+        "name": "defaultOpen",
+        "type": "string[]",
+        "def": "[\"timing\"]",
+        "desc": "Initial expanded item IDs."
+      }
+    ],
+    "notes": [
+      "Uses grid-template-rows: 0fr to 1fr so height animates smoothly without measuring DOM pixel heights.",
+      "Includes roving keyboard focus across triggers with ArrowUp, ArrowDown, Home, and End.",
+      "Sliding hairline rail and hover surface highlight unify every row into one cohesive instrument."
+    ],
+    "sha256": "7ec1b505b20cb503bf21328aead32cd6b207145942fe9e5ae29b902b3a86378d"
+  },
+  {
+    "slug": "dmg-installer",
+    "title": "macOS DMG Installer",
+    "category": "Micro-UI",
+    "description": "Inspired by prettydmg.com: drag ZeroCarbon.app across a hand-crafted code arrow (.drag_to(Applications);) right into the Applications folder with spring snap and completion state.",
+    "page": "https://akshittiwari.cv/animations/dmg-installer",
+    "registry": "https://akshittiwari.cv/r/dmg-installer.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/dmg-installer.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MacDmgInstaller.tsx",
+      "components/ui/dmg-installer.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Displays crisp installer window in gallery; unlocks drag and style switcher in studio."
+      }
+    ],
+    "notes": [
+      "Supports Code arrow, Minimal dashed arrow, and Blueprint window styles."
+    ],
+    "sha256": "0ee62eb0d1effa6bc08e80b0ac81954a9a42ad3dc5fb0374aaa3e5e6ab56c502"
+  },
+  {
+    "slug": "chaos-pendulum",
+    "title": "Chaos Pendulum",
+    "category": "Physics",
+    "description": "Coupled double pendulum integrated with 4th-order Runge-Kutta (RK4) tracing glowing decaying phase-space ribbons. Click anywhere to fling with fresh energy.",
+    "page": "https://akshittiwari.cv/animations/chaos-pendulum",
+    "registry": "https://akshittiwari.cv/r/chaos-pendulum.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/chaos-pendulum.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ChaosPendulum.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Scales trail buffer length between 160 points (tile) and 280 points (studio)."
+      }
+    ],
+    "notes": [
+      "Runs 4 RK4 sub-steps per frame for stable long-horizon Lagrangian dynamics without numerical blowup.",
+      "Choose Chaos, Flower, or Orbit initial conditions for distinct harmonic attractors.",
+      "Honors prefers-reduced-motion by pausing integration on the opening geometry."
+    ],
+    "sha256": "965fd903aa0a875328709569ac9cbee495f223cf809125214f0f2d06111f139a"
+  },
+  {
+    "slug": "dithered-particles",
+    "title": "Dithered Particles",
+    "category": "Physics",
+    "description": "Serpentine Floyd-Steinberg error-diffusion particle monogram that repels smoothly from your cursor and bursts into emerald shockwave ripples on click.",
+    "page": "https://akshittiwari.cv/animations/dithered-particles",
+    "registry": "https://akshittiwari.cv/r/dithered-particles.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/dithered-particles.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/DitheredParticles.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Automatically adjusts grid density (76 vs 96) and pointer repulsion radius."
+      }
+    ],
+    "notes": [
+      "Bakes AT, Prism, and Spark glyphs live on Canvas 2D with zero CORS external image dependencies.",
+      "Displaced dots flash emerald as shockwaves travel outward, then settle back via smooth exponential damping.",
+      "Adapts automatically between dark obsidian and warm-paper themes."
+    ],
+    "sha256": "7d3a137d27e802f9bb96f0dc6d5882938c9b27c3e5d032dc534a722ea8f75396"
+  },
+  {
+    "slug": "verlet-cloth",
+    "title": "Verlet Silk Cloth",
+    "category": "Physics",
+    "description": "Interactive 2D Verlet physics silk curtain with 5-pass distance constraint relaxation, organic wind gusts, pointer drag stretching, and thread-snipping cut mode.",
+    "page": "https://akshittiwari.cv/animations/verlet-cloth",
+    "registry": "https://akshittiwari.cv/r/verlet-cloth.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/verlet-cloth.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/VerletCloth.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Uses an 18x11 mesh inside bento cards and a finer 24x13 mesh in docs."
+      }
+    ],
+    "notes": [
+      "Drag gently to pull and ripple the silk, toggle Snip ON (or swipe rapidly) to slice individual threads, and tap Reset to re-weave.",
+      "Lit translucent quad cells shade dynamically from local surface slope without WebGL overhead.",
+      "Switch live between Emerald, Cobalt, and Silver woven finishes."
+    ],
+    "sha256": "9c51b263305868931f466e1e8a8c14a75bd56d9ccc243604598c0b50ed0410da"
+  },
+  {
+    "slug": "ascii-flow",
+    "title": "ASCII Flow",
+    "category": "Shaders",
+    "description": "Floyd-Steinberg error-diffused ASCII portrait engine with liquid Flow ripples under your cursor, scanline Glitch jitter, and crisp Static mode across 4 palettes.",
+    "page": "https://akshittiwari.cv/animations/ascii-flow",
+    "registry": "https://akshittiwari.cv/r/ascii-flow.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ascii-flow.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AsciiFlow.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Moves Palette, Glyph Size, and Image switchers into the docs studio panel."
+      }
+    ],
+    "notes": [
+      "Caches the Floyd-Steinberg diffused luminance matrix per resize/image so per-frame wave displacement runs smoothly at 30-60fps.",
+      "Interactive pointer ripples bend sampled character coordinates directly in Flow mode.",
+      "Switch between Glacier, Matrix, Amber, and Mono palettes over your own local art."
+    ],
+    "sha256": "5329a8e6c2707c8736d69a98c3126d308aaa6f6e57251289f3b802d334590334"
+  },
+  {
+    "slug": "image-dithering",
+    "title": "Bayer Dithering",
+    "category": "Shaders",
+    "description": "Ordered Bayer halftone dithering shader (2x2, 4x4, 8x8) with tritone phosphor palettes, quantized original colors, pointer luminance bloom, and live local image upload.",
+    "page": "https://akshittiwari.cv/animations/image-dithering",
+    "registry": "https://akshittiwari.cv/r/image-dithering.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/image-dithering.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ImageDithering.tsx"
+    ],
+    "props": [
+      {
+        "name": "defaultImage",
+        "type": "string",
+        "def": "\"/art/avatar-main.webp\"",
+        "desc": "Initial image URL rendered with cover cropping."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows clean swatch overlay for gallery cards; full studio controls in docs."
+      }
+    ],
+    "notes": [
+      "Defaults to the phosphor palette (#000c38 back, #94ffaf front, #eaff94 highlight) on an 8x8 Bayer matrix.",
+      "Hovering lifts local luminance under the cursor with a gentle wave shimmer; off-screen tabs pause automatically.",
+      "Drop or upload any local photo in the docs view without uploading a single byte to any server."
+    ],
+    "sha256": "9fb2334a5e138f24bcd037df5812344cb2649f8734542fcb919d99419e24a66e"
+  },
+  {
+    "slug": "black-hole",
+    "title": "Black Hole",
+    "category": "Shaders",
+    "description": "Schwarzschild gravitational lensing shader with curved light geodesics, volumetric Doppler-beamed accretion disk, photon ring arches, starfield, and Amber/Obsidian monochrome presets.",
+    "page": "https://akshittiwari.cv/animations/black-hole",
+    "registry": "https://akshittiwari.cv/r/black-hole.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/black-hole.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/BlackHole.tsx",
+      "components/ui/glCanvas.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Uses balanced DPR cap and compact mode toggle for bento gallery tiles."
+      }
+    ],
+    "notes": [
+      "Runs straight in WebGL1 GLSL with zero WebGPU-only browser restrictions and zero external textures.",
+      "Includes both the warm Interstellar amber accretion ramp and the desaturated Obsidian monochrome mode with Copy Fade.",
+      "Move pointer to orbit the horizon camera smoothly; pauses off-screen via IntersectionObserver."
+    ],
+    "sha256": "cedcaa660adbd86e2c5196dcd9c9964d9d00601cc254f6c3f1f99294b26c4248"
+  },
+  {
+    "slug": "burn-carousel",
+    "title": "Burn Carousel",
+    "category": "Shaders",
+    "description": "WebGL fBM fire-front image carousel where clicking anywhere ignites the active slide from your cursor, charring the paper edge, shimmering the air, and tossing glowing embers to reveal the next frame.",
+    "page": "https://akshittiwari.cv/animations/burn-carousel",
+    "registry": "https://akshittiwari.cv/r/burn-carousel.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/burn-carousel.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/BurnCarousel.tsx",
+      "components/ui/glCanvas.ts",
+      "components/ui/burn-carousel.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Auto-cycles slowly in gallery tiles; click-point ignition with Ragged and Glow sliders in studio."
+      }
+    ],
+    "notes": [
+      "Uses glCanvas.ts for clean WebGL context lifecycle under React 19 Strict Mode.",
+      "Renders a 5-layer burn edge (sepia scorch, charcoal soot, amber glow, cream-white lip, smoke veil) with orange sparks and drifting ash flakes."
+    ],
+    "sha256": "89603e48b8a9e3d2cc3a8831d2b40217c337d924df5dc10b47c4d03435acc857"
+  },
+  {
+    "slug": "disintegrating-gallery",
+    "title": "Disintegrating Gallery",
+    "category": "Shaders",
+    "description": "Horizontal strip of sharp-edged 3:4 portrait cards rendered on Canvas 2D whose outer viewport edges shatter into flying image-textured square pixel tiles as you drag or scroll past.",
+    "page": "https://akshittiwari.cv/animations/disintegrating-gallery",
+    "registry": "https://akshittiwari.cv/r/disintegrating-gallery.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/disintegrating-gallery.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/DisintegratingGallery.tsx",
+      "components/ui/disintegrating-gallery.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Auto-drifts smoothly inside gallery tiles; adds drag momentum and Tile size slider in studio."
+      }
+    ],
+    "notes": [
+      "Slices edge columns of each real portfolio portrait into deterministic square tiles that drift, shrink, and fade cleanly into obsidian black.",
+      "Supports pointer drag with exponential velocity decay and reduced-motion pause."
+    ],
+    "sha256": "26072517f8d059519f525f1a1b6d67ffc29d2c52bd8b6cc9cfd15f2bc5839dfd"
+  },
+  {
+    "slug": "ferrofluid-field",
+    "title": "Ferrofluid Field",
+    "category": "Shaders",
+    "description": "Normal-mapped WebGL magnetic ferrofluid surface with Rosensweig standing hex spikes, dipole cursor attraction, oil-slick thin-film iridescence, and click pulse waves.",
+    "page": "https://akshittiwari.cv/animations/ferrofluid-field",
+    "registry": "https://akshittiwari.cv/r/ferrofluid-field.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ferrofluid-field.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/FerrofluidField.tsx",
+      "components/ui/glCanvas.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Displays instant Oil, Emerald, and Chrome surface presets."
+      }
+    ],
+    "notes": [
+      "Computes analytical surface normals via finite differences over a live harmonic lattice pulled exponentially toward the pointer dipole.",
+      "Click anywhere to emit damped concentric shockwave ripples across the spikes.",
+      "Runs smoothly in WebGL1 with capped DPR and off-screen IntersectionObserver pause."
+    ],
+    "sha256": "80c5b71609360628bd46aa0bdb7e667a6e00f19b27de1846da8f6694dcc16da7"
+  },
+  {
+    "slug": "fluted-glass",
+    "title": "Fluted Glass",
+    "category": "Shaders",
+    "description": "Real GPU WebGL fragment shader simulating ribbed architectural prism glass with RGB chromatic edge dispersion, specular ridge highlights, trough shadows, and pointer parallax.",
+    "page": "https://akshittiwari.cv/animations/fluted-glass",
+    "registry": "https://akshittiwari.cv/r/fluted-glass.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/fluted-glass.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/FlutedGlass.tsx",
+      "components/ui/glCanvas.ts"
+    ],
+    "props": [
+      {
+        "name": "defaultImage",
+        "type": "string",
+        "def": "\"/art/holofoil-1.webp\"",
+        "desc": "Source artwork refracted through the fluted prism ribs."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Keeps only optics pill switcher on gallery tiles; full GLSL sliders in docs."
+      }
+    ],
+    "notes": [
+      "Compiles a lightweight GLSL fragment shader supporting Lines, Wave, and Grid flutes with Prism, Lens, and Step refraction curves.",
+      "Separates R/G/B sampling offsets along steep rib edges for authentic chromatic glass dispersion.",
+      "Gracefully falls back to Canvas 2D stripe refraction if WebGL is unavailable and respects prefers-reduced-motion."
+    ],
+    "sha256": "feea6ed7d39b0cf9526c10600d30f6150e955d9de876e421e7bd19a50b161f97"
+  },
+  {
+    "slug": "holographic-card",
+    "title": "Holographic Foil Card",
+    "category": "Shaders",
+    "description": "Matte graphite tilt card revealing a Jos Stam diffraction grating, 6-level Sierpinski fractal engraving, warped contour etching, and micro-sparkle pearl foil under pointer light.",
+    "page": "https://akshittiwari.cv/animations/holographic-card",
+    "registry": "https://akshittiwari.cv/r/holographic-card.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/holographic-card.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/HolographicCard.tsx",
+      "components/ui/glCanvas.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Fills vertical gallery slots cleanly with gentle autonomous glint when untouched."
+      }
+    ],
+    "notes": [
+      "Bakes crisp card typography live onto a single-channel Canvas 2D mask using your own identity labels.",
+      "Computes multi-order reflection diffraction from screen-space partial derivatives (dFdx/dFdy) for zoom-independent micro-grooves.",
+      "Includes a graceful fallback message on devices without WebGL2 support."
+    ],
+    "sha256": "b0c0705795cb9c02b0475c239c5e5db002788fda7d7048862e8f8b9d8cb27bbe"
+  },
+  {
+    "slug": "liquid-carousel",
+    "title": "Liquid Carousel",
+    "category": "Shaders",
+    "description": "WebGL viscous liquid carousel where slides ripple and peel off like glossy surface-tension liquid with trailing gooey droplets and subtle chromatic RGB edge refraction.",
+    "page": "https://akshittiwari.cv/animations/liquid-carousel",
+    "registry": "https://akshittiwari.cv/r/liquid-carousel.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/liquid-carousel.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/LiquidCarousel.tsx",
+      "components/ui/glCanvas.ts",
+      "components/ui/liquid-carousel.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Loops smoothly inside gallery cards; click left/right edges to steer wave direction in studio."
+      }
+    ],
+    "notes": [
+      "Separates R/G/B samples right along the meniscus ridge for wet optical refraction without extra post-processing passes.",
+      "Automatically pauses off-screen via IntersectionObserver."
+    ],
+    "sha256": "65aa9788f8ea8f49557ccc0a0902f8e1b28406b2c637aacffd3eef449398b2fc"
+  },
+  {
+    "slug": "liquid-metal-foundry",
+    "title": "Liquid Metal Foundry",
+    "category": "Shaders",
+    "description": "Raymarched (2,3) trefoil torus-knot casting morphing from eight spiraling liquid chrome droplets, glowing molten heat islands, cooler oxide scale, and workshop softbox reflections.",
+    "page": "https://akshittiwari.cv/animations/liquid-metal-foundry",
+    "registry": "https://akshittiwari.cv/r/liquid-metal-foundry.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/liquid-metal-foundry.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/LiquidMetalFoundry.tsx",
+      "components/ui/glCanvas.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Hides timeline scrubber inside grid tiles while keeping drag orbit and Play/Pause."
+      }
+    ],
+    "notes": [
+      "Implements exact smooth-unioned (2,3) trefoil knot SDF, feathered diffusion softboxes, and secondary bounce self-reflections.",
+      "Drag or use arrow keys to orbit around the molten casting; press Space to play or pause the 16-second loop.",
+      "Scrub directly through gathering, brazing, cooling steel, and remelting phases in the docs studio."
+    ],
+    "sha256": "a48f48f4b6d23e2ad7ad5e492a2fbd1c6a2cb01d7492d00beb6c43839135ce79"
+  },
+  {
+    "slug": "paper-tear",
+    "title": "Paper Tear",
+    "category": "Shaders",
+    "description": "WebGL2 fibrous paper-tearing shader where dragging your pointer rips open the top image to reveal a hidden portrait underneath, complete with loose flecks, shadows, and healing.",
+    "page": "https://akshittiwari.cv/animations/paper-tear",
+    "registry": "https://akshittiwari.cv/r/paper-tear.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/paper-tear.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PaperTear.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Keeps pair switcher pills clean inside gallery tiles; adds tear width, heal time, and aperture sliders in docs."
+      }
+    ],
+    "notes": [
+      "Uses your own local portfolio artwork (/art/avatar-main.webp, /art/avatar-real.webp, /art/holofoil-1.webp, /art/countersign-1.webp) with zero external URLs.",
+      "Paints tears into a coarse CPU float field uploaded as an R8 texture every frame, then roughens edges with 3-channel procedural fibre/rim/fleck noise.",
+      "Includes graceful fallback messaging if WebGL2 is unavailable."
+    ],
+    "sha256": "d0e56e03927ab77482a24205ec4a4f2ce46ec45ff1a3953c35da3cd88da33a50"
+  },
+  {
+    "slug": "pixel-creatures",
+    "title": "Pixel Creatures 3D",
+    "category": "Shaders",
+    "description": "Interactive 3D micro-voxel sculptures (Peacock, Dolphin, Butterfly) with connected anatomy, drag/keyboard orbit, scroll zoom, depth-sorted additive bloom, and non-overlapping cyan callout hairlines.",
+    "page": "https://akshittiwari.cv/animations/pixel-creatures",
+    "registry": "https://akshittiwari.cv/r/pixel-creatures.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/pixel-creatures.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PixelCreatures.tsx",
+      "components/ui/pixel-creatures.css"
+    ],
+    "props": [
+      {
+        "name": "initialCreature",
+        "type": "\"peacock\" | \"dolphin\" | \"butterfly\"",
+        "def": "\"peacock\"",
+        "desc": "Initial 3D voxel creature to sculpt."
+      },
+      {
+        "name": "showHud",
+        "type": "boolean",
+        "def": "true",
+        "desc": "Toggle anatomical leader callouts and camera telemetry."
+      },
+      {
+        "name": "autoOrbit",
+        "type": "boolean",
+        "def": "true",
+        "desc": "Gentle turntable auto-rotation."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Loosely framed unclipped sculpture for gallery tiles."
+      }
+    ],
+    "notes": [
+      "Projects connected crest plumes, torso-to-tail coverts, breaching dolphin arc, and V-dihedral butterfly wings through one depth-sorted camera.",
+      "Supports drag orbit, scroll zoom, arrow keys, double-click reset, and clips the turntable ring cleanly above the control pill."
+    ],
+    "sha256": "dab09a9f2c8c0d860373dfbd682c48342e96dd8329b08984a916b2c8b4d02caf"
+  },
+  {
+    "slug": "siri-orb",
+    "title": "Siri Orb",
+    "category": "Shaders",
+    "description": "Rotating multi-conic CSS @property gradient sphere with drifting specular sheen, overlaid dot-matrix mask, lit depth rim, live amplitude focus reactivity, and four oklch palettes.",
+    "page": "https://akshittiwari.cv/animations/siri-orb",
+    "registry": "https://akshittiwari.cv/r/siri-orb.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/siri-orb.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SiriOrb.tsx",
+      "components/ui/siri-orb.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Renders the luminous animated sphere inside gallery cards; studio adds state pills, amplitude slider, and palette swatches."
+      }
+    ],
+    "notes": [
+      "Drives seven counter-rotating conic gradients via typed @property --smoothui-siri-angle for liquid internal churn.",
+      "Higher amplitude tightens blur and scales the sphere smoothly according to each AI state preset."
+    ],
+    "sha256": "966f48f9574f1c4ce2620f0af61e88a93ca65eaa8cf419c1a7e75f610a27d859"
+  },
+  {
+    "slug": "v-prism",
+    "title": "Spectral Prism",
+    "category": "Shaders",
+    "description": "Interactive glass prism powered by Alan Zucconi's 6-band spectral rainbow, JuliaPoo thin-film iridescence, and Snell's law deflection. Drag anywhere to aim the light beam.",
+    "page": "https://akshittiwari.cv/animations/v-prism",
+    "registry": "https://akshittiwari.cv/r/v-prism.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/v-prism.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/VPrism.tsx",
+      "components/ui/glCanvas.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Keeps full interactive aiming on grid cards while moving IOR/Bloom/Paper sliders to docs."
+      }
+    ],
+    "notes": [
+      "100% self-contained GLSL with zero external GLB models, CDN lensflare textures, or Three.js bundle weight.",
+      "Automatically syncs dark and warm-paper backgrounds with your document theme.",
+      "Includes live IOR (1.10 to 2.33), Rainbow intensity, Bloom halo, and theme toggle in the docs studio."
+    ],
+    "sha256": "35d1d18077639fc2b10de0c36bcc03fc84c5b7c0242471f66ac33c5066df12f9"
+  },
+  {
+    "slug": "voice-bloom",
+    "title": "Voice Bloom",
+    "category": "Shaders",
+    "description": "Dark rounded voice prompt pill powered by a 6-color Canvas 2D particle field that ripples with amplitude, sprouts a pointer-tracking spark plume on hover, and shifts into processing waves.",
+    "page": "https://akshittiwari.cv/animations/voice-bloom",
+    "registry": "https://akshittiwari.cv/r/voice-bloom.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/voice-bloom.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/VoiceBloom.tsx",
+      "components/ui/voice-bloom.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Shows live undulating particle bloom in tiles; studio adds idle/listening/processing pills and Gain slider."
+      }
+    ],
+    "notes": [
+      "Caps rendering at 40fps with exponential smoothing on amplitude and pointer plume pressure.",
+      "Supports typing prompts in idle mode, submitting straight into processing, and canceling back to idle."
+    ],
+    "sha256": "657ae286319ca37312af200f39bc77232c3ff3c6aa57562312b093c152564e49"
+  },
+  {
+    "slug": "voice-orb",
+    "title": "Voice Orb",
+    "category": "Shaders",
+    "description": "Iridescent Canvas 2D fluid plasma voice sphere that shifts breathing speed, radial wobble, scale, and diffuse bloom smoothly across Idle, Listening, Thinking, and Speaking.",
+    "page": "https://akshittiwari.cv/animations/voice-orb",
+    "registry": "https://akshittiwari.cv/r/voice-orb.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/voice-orb.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/VoiceOrb.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/voice-orb.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Click orb to cycle voice states; studio adds explicit state buttons and Light/Dark surface."
+      }
+    ],
+    "notes": [
+      "Composites screen-blended moving radial plasma lobes inside a harmonic wobbly clip path.",
+      "Pauses rendering automatically via IntersectionObserver when scrolled off-screen."
+    ],
+    "sha256": "397f51d558985f2b26bd226386e188627386083f9e6f510abaac298470304db9"
+  },
+  {
+    "slug": "doodlekit-stickers",
+    "title": "Doodlekit Stickers",
+    "category": "Stickers",
+    "description": "Akshit's own hand-drawn Doodlekit sticker system (201 stickers at doodlekit.akshittiwari.cv). Self-drawing SVG stroke playback paired with free drag and spring corner-peel physics.",
+    "page": "https://akshittiwari.cv/animations/doodlekit-stickers",
+    "registry": "https://akshittiwari.cv/r/doodlekit-stickers.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/doodlekit-stickers.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/DoodleStrip.tsx"
+    ],
+    "props": [
+      {
+        "name": "src",
+        "type": "string",
+        "def": "/dk/*.svg",
+        "desc": "Doodlekit SVG sticker asset with built-in draw-on mask animation."
+      },
+      {
+        "name": "r",
+        "type": "number",
+        "def": "0",
+        "desc": "Resting tilt angle in degrees."
+      },
+      {
+        "name": "n",
+        "type": "number",
+        "def": "1",
+        "desc": "Stagger index controlling entrance delay and layout layering."
+      }
+    ],
+    "notes": [
+      "Powered exclusively by Akshit's Doodlekit artwork (201 stickers across 14 categories, 4 pens, Lottie export).",
+      "Drag the center of any sticker to reposition, pull its bottom-right corner to peel back, or hit Redraw to replay the stroke animation.",
+      "Explore the full sheet, kit builder, and MCP server at https://doodlekit.akshittiwari.cv."
+    ],
+    "sha256": "497942b4db900aa98a5baf3b1b843d34ef1dff485b06a37c8fda2a1300d33b35"
+  },
+  {
+    "slug": "dandelion-toggle",
+    "title": "Dandelion Breeze Toggle",
+    "category": "Theme Toggles",
+    "description": "Botanical light/dark toggle where a fluffy dandelion clock rolls across the sage track and releases 20 buoyant silk parachute seeds drifting up into twilight.",
+    "page": "https://akshittiwari.cv/animations/dandelion-toggle",
+    "registry": "https://akshittiwari.cv/r/dandelion-toggle.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/dandelion-toggle.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/OrganicThemeToggles.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Auto-cycles in gallery; interactive click/keyboard toggle in docs."
+      }
+    ],
+    "notes": [
+      "Airy upward buoyancy and lateral sine breeze carry detached dandelion seeds cleanly across the canvas."
+    ],
+    "sha256": "ad929c1d48243b0ee1e00c5fe7f72bb03cc841c4968e82886a27863ea7cfb472"
+  },
+  {
+    "slug": "blossom-toggle",
+    "title": "Sakura Eclipse Toggle",
+    "category": "Theme Toggles",
+    "description": "Spring-driven light/dark switch where an 8-petal sakura blossom rolls across a blush sky pill, shedding pink petals into an eclipsed starry night orb.",
+    "page": "https://akshittiwari.cv/animations/blossom-toggle",
+    "registry": "https://akshittiwari.cv/r/blossom-toggle.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/blossom-toggle.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/OrganicThemeToggles.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Auto-cycles in gallery; interactive click/keyboard toggle in docs."
+      }
+    ],
+    "notes": [
+      "Part of the OrganicThemeToggles family alongside SunflowerToggle and DandelionToggle."
+    ],
+    "sha256": "32db26a69aa5fe152d60dc2c1b8627bed7b0654f520e33feeb87cdc0d92a47b9"
+  },
+  {
+    "slug": "sunflower-toggle",
+    "title": "Sunflower Theme Toggle",
+    "category": "Theme Toggles",
+    "description": "Tactile light/dark toggle where a golden sunflower rolls across the pill track shedding all 14 petals under real gravity and flutter to reveal a glowing crescent moon at night.",
+    "page": "https://akshittiwari.cv/animations/sunflower-toggle",
+    "registry": "https://akshittiwari.cv/r/sunflower-toggle.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/sunflower-toggle.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/OrganicThemeToggles.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Auto-cycles inside gallery cards; click or press Space/Enter to toggle in docs."
+      }
+    ],
+    "notes": [
+      "Uses real wheel rotation (arc length / radius), critically damped spring travel, gravity + sinusoidal air-drag petal flutter, and phyllotaxis seed packing.",
+      "Toggling back to Light rolls the moon home while all 14 petals spring-bloom back outward."
+    ],
+    "sha256": "7673c1ed5a24ae86e7a7b7c54a1e910d85c1f2b57a9823c11512a43e1db0f16d"
+  },
+  {
+    "slug": "symbiote-wipe",
+    "title": "Symbiote Wipe",
+    "category": "Transitions",
+    "description": "Organic crawling tendril wipe between dark and warm-paper themes. Renders living forked ribbons with directional specular sheen directly over a 100% live viewport.",
+    "page": "https://akshittiwari.cv/animations/symbiote-wipe",
+    "registry": "https://akshittiwari.cv/r/symbiote-wipe.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/symbiote-wipe.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "lib/symbiote.ts",
+      "lib/keys.ts"
+    ],
+    "props": [
+      {
+        "name": "originX",
+        "type": "number",
+        "def": "viewport center",
+        "desc": "Horizontal origin coordinate (px) where tentacles erupt."
+      },
+      {
+        "name": "originY",
+        "type": "number",
+        "def": "viewport center",
+        "desc": "Vertical origin coordinate (px) where tentacles erupt."
+      },
+      {
+        "name": "targetDark",
+        "type": "boolean",
+        "def": "required",
+        "desc": "Target theme state after the wipe completes."
+      }
+    ],
+    "notes": [
+      "Clicking the toggle mid-flight smoothly reverses the exact same tendril field.",
+      "Falls back instantaneously to the new theme when prefers-reduced-motion is enabled.",
+      "Pauses idle animation automatically when scrolled off-screen or on hidden tabs."
+    ],
+    "sha256": "81245f60d62917317ed947899cfe70f4aadde0f405d1eecf3ba28664042741e4"
+  }
+]

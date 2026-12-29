@@ -5,6 +5,19 @@ import { projects, web, pocket, sha256 } from './data.mjs';
 const read = path => readFileSync(path, 'utf8');
 const readme = read('README.md');
 const agentMap = read('llms.txt');
+const animations = JSON.parse(read('animations.json'));
+const directory = read('docs/ANIMATIONS.md');
+assert.ok(animations.length && readme.includes(animations.length + ' website animations'));
+assert.equal(new Set(animations.map(x => x.slug)).size, animations.length);
+for (const x of animations) {
+  assert.ok(x.files.length && x.files.every(Boolean), x.slug);
+  assert.ok([x.page, x.registry, x.install].every(value => directory.includes(value)), x.slug);
+  assert.equal(x.page, 'https://akshittiwari.cv/animations/' + x.slug);
+  assert.equal(x.registry, 'https://akshittiwari.cv/r/' + x.slug + '.json');
+  assert.equal(x.install, 'npx shadcn@latest add ' + x.registry);
+  assert.match(x.sha256, /^[a-f0-9]{64}$/);
+}
+console.log(animations.length + ' animation records checked offline.');
 const prompt = read('SETUP-PROMPT.md').split('```text')[1].split('```')[0].trim();
 assert.ok(readme.includes(prompt), 'Keep the two copies of the setup prompt in sync');
 const manifest = JSON.parse(read('package.json'));

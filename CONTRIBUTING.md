@@ -16,6 +16,12 @@ Thanks for helping developers find the right library. This repository covers the
 4. Update the matching [README](README.md) row and [llms.txt](llms.txt) entry. Keep the one-prompt setup in sync with [SETUP-PROMPT.md](SETUP-PROMPT.md). Check whether the description or counts changed.
 5. For web dependency changes, update the pinned version in `package.json`, refresh the lock with `npm install --package-lock-only --ignore-scripts` and update the browser example. Review any additional dependencies. For Pocket Worlds, verify the upstream commit and the raw bytes of each module before changing its checksum.
 
+## Maintain the animation directory
+
+Check the [live gallery](https://akshittiwari.cv/animations) against [animations.json](animations.json). For a new or changed effect, open its page and inspect its registry JSON. Review every file, target, dependency and prop before recording the SHA-256 of the response bytes. Update [the directory](docs/ANIMATIONS.md), the catalog and any displayed totals together. Keep the actual registry target paths even if the portfolio imports its components from a different directory.
+
+Run `node scripts/animation.mjs show <slug>` to inspect the metadata and `node scripts/animation.mjs source <slug>` to verify the live source. Installation belongs in a separate test app.
+
 ## Verify the change
 
 For a documentation-only edit, preview the Markdown and run `node scripts/catalog.mjs <project-id>` with the actual ID. For a gallery, dependency or setup change, use Node.js 22+ in a fresh checkout.
