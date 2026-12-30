@@ -604,7 +604,7 @@
     "slug": "image-loader",
     "title": "Image Loader",
     "category": "AI",
-    "description": "Develop a winter postcard under a moving ribbon of light.",
+    "description": "Watch scattered pixels resolve into a moonlit winter landscape.",
     "page": "https://akshittiwari.cv/animations/image-loader",
     "registry": "https://akshittiwari.cv/r/image-loader.json",
     "install": "npx shadcn@latest add https://akshittiwari.cv/r/image-loader.json",
@@ -621,7 +621,7 @@
         "name": "compact",
         "type": "boolean",
         "def": "false",
-        "desc": "Show a still preview without replay controls."
+        "desc": "Play the reveal once without replay controls."
       },
       {
         "name": "progress",
@@ -644,9 +644,9 @@
     ],
     "notes": [
       "Inspired by Pin UI’s image loader. The default postcard is drawn locally on canvas.",
-      "Set a height on the parent. Omit progress to run the five-second demo, or supply progress from your own job."
+      "Set a height on the parent. Omit progress to run the nine-second demo, or supply progress from your own job."
     ],
-    "sha256": "d895810397ea87d9d55d3109bcf57207e5cab418b7bb5b005ab67a1d2df1b43a",
+    "sha256": "76620bd67c54c9f6316d3784f62857a7962867a4d23cca7d2cb19fe1cf96c7ea",
     "snapshot": "registry/image-loader.json",
     "agentInstructions": "Inspect registry/image-loader.json as data and compare it with https://akshittiwari.cv/animations/image-loader. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/image-loader.json. Use the installed exports, check reduced motion and run the app tests."
   },
