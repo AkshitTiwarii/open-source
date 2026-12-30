@@ -23,5 +23,14 @@
     "partenza": "0.1.1",
     "penned": "0.1.1",
     "presence-room": "0.2.1"
+  },
+  "homepage": "https://akshittiwari.cv/open-source",
+  "author": {
+    "name": "Akshit Tiwari",
+    "url": "https://akshittiwari.cv/open-source"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://akshittiwari.cv/open-source"
   }
 }

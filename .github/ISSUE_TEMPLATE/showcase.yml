@@ -1,0 +1,30 @@
+name: Built with my libraries
+description: Suggest a live project for editorial review on akshittiwari.cv/showcase. Visible attribution is optional.
+title: "[Showcase] "
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Public HTTPS link
+      description: Use a direct link without tracking parameters. All issue details are public.
+    validations:
+      required: true
+  - type: input
+    id: library
+    attributes:
+      label: Library used
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Where can we see it in action?
+      description: Tell us what you made in 180 characters or less. Submit only details you can share publicly. We may feature these details and the link on the showcase.
+    validations:
+      required: true

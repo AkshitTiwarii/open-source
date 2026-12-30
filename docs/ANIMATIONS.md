@@ -35,20 +35,21 @@ Animation | Install in your app
 [AI Orb Face](https://akshittiwari.cv/animations/ai-orb-face) · [Source](../registry/ai-orb-face.json) · [Live JSON](https://akshittiwari.cv/r/ai-orb-face.json) | `npx shadcn@latest add https://akshittiwari.cv/r/ai-orb-face.json`
 [Approval Flow](https://akshittiwari.cv/animations/approval-flow) · [Source](../registry/approval-flow.json) · [Live JSON](https://akshittiwari.cv/r/approval-flow.json) | `npx shadcn@latest add https://akshittiwari.cv/r/approval-flow.json`
 [Approval Lapsed](https://akshittiwari.cv/animations/approval-lapsed) · [Source](../registry/approval-lapsed.json) · [Live JSON](https://akshittiwari.cv/r/approval-lapsed.json) | `npx shadcn@latest add https://akshittiwari.cv/r/approval-lapsed.json`
+[Build Relay](https://akshittiwari.cv/animations/build-relay) · [Source](../registry/build-relay.json) · [Live JSON](https://akshittiwari.cv/r/build-relay.json) | `npx shadcn@latest add https://akshittiwari.cv/r/build-relay.json`
 [Context Matrix](https://akshittiwari.cv/animations/context-matrix) · [Source](../registry/context-matrix.json) · [Live JSON](https://akshittiwari.cv/r/context-matrix.json) | `npx shadcn@latest add https://akshittiwari.cv/r/context-matrix.json`
+[Crew Dock](https://akshittiwari.cv/animations/crew-dock) · [Source](../registry/crew-dock.json) · [Live JSON](https://akshittiwari.cv/r/crew-dock.json) | `npx shadcn@latest add https://akshittiwari.cv/r/crew-dock.json`
+[Frost Prompt](https://akshittiwari.cv/animations/frost-prompt) · [Source](../registry/frost-prompt.json) · [Live JSON](https://akshittiwari.cv/r/frost-prompt.json) | `npx shadcn@latest add https://akshittiwari.cv/r/frost-prompt.json`
+[Harvest Prompt](https://akshittiwari.cv/animations/harvest-prompt) · [Source](../registry/harvest-prompt.json) · [Live JSON](https://akshittiwari.cv/r/harvest-prompt.json) | `npx shadcn@latest add https://akshittiwari.cv/r/harvest-prompt.json`
+[Meadow Prompt](https://akshittiwari.cv/animations/meadow-prompt) · [Source](../registry/meadow-prompt.json) · [Live JSON](https://akshittiwari.cv/r/meadow-prompt.json) | `npx shadcn@latest add https://akshittiwari.cv/r/meadow-prompt.json`
+[Orbit Model](https://akshittiwari.cv/animations/orbit-model) · [Source](../registry/orbit-model.json) · [Live JSON](https://akshittiwari.cv/r/orbit-model.json) | `npx shadcn@latest add https://akshittiwari.cv/r/orbit-model.json`
 [Pixel Loader](https://akshittiwari.cv/animations/pixel-loader) · [Source](../registry/pixel-loader.json) · [Live JSON](https://akshittiwari.cv/r/pixel-loader.json) | `npx shadcn@latest add https://akshittiwari.cv/r/pixel-loader.json`
 [Plan Runner](https://akshittiwari.cv/animations/plan-runner) · [Source](../registry/plan-runner.json) · [Live JSON](https://akshittiwari.cv/r/plan-runner.json) | `npx shadcn@latest add https://akshittiwari.cv/r/plan-runner.json`
 [Prompt Composer](https://akshittiwari.cv/animations/prompt-composer) · [Source](../registry/prompt-composer.json) · [Live JSON](https://akshittiwari.cv/r/prompt-composer.json) | `npx shadcn@latest add https://akshittiwari.cv/r/prompt-composer.json`
 [Streaming Response](https://akshittiwari.cv/animations/streaming-response) · [Source](../registry/streaming-response.json) · [Live JSON](https://akshittiwari.cv/r/streaming-response.json) | `npx shadcn@latest add https://akshittiwari.cv/r/streaming-response.json`
 [Task Rows](https://akshittiwari.cv/animations/task-rows) · [Source](../registry/task-rows.json) · [Live JSON](https://akshittiwari.cv/r/task-rows.json) | `npx shadcn@latest add https://akshittiwari.cv/r/task-rows.json`
 [Thinking Trace](https://akshittiwari.cv/animations/thinking-trace) · [Source](../registry/thinking-trace.json) · [Live JSON](https://akshittiwari.cv/r/thinking-trace.json) | `npx shadcn@latest add https://akshittiwari.cv/r/thinking-trace.json`
+[Tide Prompt](https://akshittiwari.cv/animations/tide-prompt) · [Source](../registry/tide-prompt.json) · [Live JSON](https://akshittiwari.cv/r/tide-prompt.json) | `npx shadcn@latest add https://akshittiwari.cv/r/tide-prompt.json`
 [Tool Chips](https://akshittiwari.cv/animations/tool-chips) · [Source](../registry/tool-chips.json) · [Live JSON](https://akshittiwari.cv/r/tool-chips.json) | `npx shadcn@latest add https://akshittiwari.cv/r/tool-chips.json`
-
-## cosmic cubes
-
-Animation | Install in your app
----|---
-[Cosmic Archive Deck](https://akshittiwari.cv/animations/cosmic-deck) · [Source](../registry/cosmic-deck.json) · [Live JSON](https://akshittiwari.cv/r/cosmic-deck.json) | `npx shadcn@latest add https://akshittiwari.cv/r/cosmic-deck.json`
 
 ## Cosmic Cubes
 
@@ -56,6 +57,7 @@ Animation | Install in your app
 ---|---
 [Accretion Disk Box](https://akshittiwari.cv/animations/black-hole-box) · [Source](../registry/black-hole-box.json) · [Live JSON](https://akshittiwari.cv/r/black-hole-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/black-hole-box.json`
 [Cortical Neuron Map](https://akshittiwari.cv/animations/neuron-map-box) · [Source](../registry/neuron-map-box.json) · [Live JSON](https://akshittiwari.cv/r/neuron-map-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/neuron-map-box.json`
+[Cosmic Archive Deck](https://akshittiwari.cv/animations/cosmic-deck) · [Source](../registry/cosmic-deck.json) · [Live JSON](https://akshittiwari.cv/r/cosmic-deck.json) | `npx shadcn@latest add https://akshittiwari.cv/r/cosmic-deck.json`
 [Pillars Nebula Box](https://akshittiwari.cv/animations/pillars-nebula-box) · [Source](../registry/pillars-nebula-box.json) · [Live JSON](https://akshittiwari.cv/r/pillars-nebula-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/pillars-nebula-box.json`
 [Spiral Galaxy Box](https://akshittiwari.cv/animations/spiral-galaxy-box) · [Source](../registry/spiral-galaxy-box.json) · [Live JSON](https://akshittiwari.cv/r/spiral-galaxy-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/spiral-galaxy-box.json`
 [Storm Cloud Box](https://akshittiwari.cv/animations/storm-cloud-box) · [Source](../registry/storm-cloud-box.json) · [Live JSON](https://akshittiwari.cv/r/storm-cloud-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/storm-cloud-box.json`
@@ -67,13 +69,17 @@ Animation | Install in your app
 ---|---
 [Contribution Skyline](https://akshittiwari.cv/animations/contribution-skyline) · [Source](../registry/contribution-skyline.json) · [Live JSON](https://akshittiwari.cv/r/contribution-skyline.json) | `npx shadcn@latest add https://akshittiwari.cv/r/contribution-skyline.json`
 [Merge Queue](https://akshittiwari.cv/animations/merge-queue) · [Source](../registry/merge-queue.json) · [Live JSON](https://akshittiwari.cv/r/merge-queue.json) | `npx shadcn@latest add https://akshittiwari.cv/r/merge-queue.json`
+[Moon Phase](https://akshittiwari.cv/animations/moon-phase) · [Source](../registry/moon-phase.json) · [Live JSON](https://akshittiwari.cv/r/moon-phase.json) | `npx shadcn@latest add https://akshittiwari.cv/r/moon-phase.json`
+[Offset Clock](https://akshittiwari.cv/animations/offset-clock) · [Source](../registry/offset-clock.json) · [Live JSON](https://akshittiwari.cv/r/offset-clock.json) | `npx shadcn@latest add https://akshittiwari.cv/r/offset-clock.json`
 [Paper Plane Globe](https://akshittiwari.cv/animations/paper-plane-globe) · [Source](../registry/paper-plane-globe.json) · [Live JSON](https://akshittiwari.cv/r/paper-plane-globe.json) | `npx shadcn@latest add https://akshittiwari.cv/r/paper-plane-globe.json`
 [Route Matrix](https://akshittiwari.cv/animations/route-matrix) · [Source](../registry/route-matrix.json) · [Live JSON](https://akshittiwari.cv/r/route-matrix.json) | `npx shadcn@latest add https://akshittiwari.cv/r/route-matrix.json`
+[Solar Dial](https://akshittiwari.cv/animations/solar-dial) · [Source](../registry/solar-dial.json) · [Live JSON](https://akshittiwari.cv/r/solar-dial.json) | `npx shadcn@latest add https://akshittiwari.cv/r/solar-dial.json`
 [Speed Counter](https://akshittiwari.cv/animations/speed-counter) · [Source](../registry/speed-counter.json) · [Live JSON](https://akshittiwari.cv/r/speed-counter.json) | `npx shadcn@latest add https://akshittiwari.cv/r/speed-counter.json`
 [Spending Ring](https://akshittiwari.cv/animations/spending-ring) · [Source](../registry/spending-ring.json) · [Live JSON](https://akshittiwari.cv/r/spending-ring.json) | `npx shadcn@latest add https://akshittiwari.cv/r/spending-ring.json`
 [Sun Arc](https://akshittiwari.cv/animations/sun-arc) · [Source](../registry/sun-arc.json) · [Live JSON](https://akshittiwari.cv/r/sun-arc.json) | `npx shadcn@latest add https://akshittiwari.cv/r/sun-arc.json`
 [Telemetry Area Chart](https://akshittiwari.cv/animations/area-chart) · [Source](../registry/area-chart.json) · [Live JSON](https://akshittiwari.cv/r/area-chart.json) | `npx shadcn@latest add https://akshittiwari.cv/r/area-chart.json`
 [Timezone Planner](https://akshittiwari.cv/animations/timezone-planner) · [Source](../registry/timezone-planner.json) · [Live JSON](https://akshittiwari.cv/r/timezone-planner.json) | `npx shadcn@latest add https://akshittiwari.cv/r/timezone-planner.json`
+[Travel Relay](https://akshittiwari.cv/animations/travel-relay) · [Source](../registry/travel-relay.json) · [Live JSON](https://akshittiwari.cv/r/travel-relay.json) | `npx shadcn@latest add https://akshittiwari.cv/r/travel-relay.json`
 
 ## Inputs
 
@@ -89,11 +95,18 @@ Animation | Install in your app
 [Effort Slider](https://akshittiwari.cv/animations/effort-slider) · [Source](../registry/effort-slider.json) · [Live JSON](https://akshittiwari.cv/r/effort-slider.json) | `npx shadcn@latest add https://akshittiwari.cv/r/effort-slider.json`
 [Glyph Mound Voice](https://akshittiwari.cv/animations/glyph-mound) · [Source](../registry/glyph-mound.json) · [Live JSON](https://akshittiwari.cv/r/glyph-mound.json) | `npx shadcn@latest add https://akshittiwari.cv/r/glyph-mound.json`
 [Gooey Waitlist](https://akshittiwari.cv/animations/gooey-waitlist) · [Source](../registry/gooey-waitlist.json) · [Live JSON](https://akshittiwari.cv/r/gooey-waitlist.json) | `npx shadcn@latest add https://akshittiwari.cv/r/gooey-waitlist.json`
+[Gravity Drop](https://akshittiwari.cv/animations/gravity-drop) · [Source](../registry/gravity-drop.json) · [Live JSON](https://akshittiwari.cv/r/gravity-drop.json) | `npx shadcn@latest add https://akshittiwari.cv/r/gravity-drop.json`
 [Imagine Dock](https://akshittiwari.cv/animations/imagine-dock) · [Source](../registry/imagine-dock.json) · [Live JSON](https://akshittiwari.cv/r/imagine-dock.json) | `npx shadcn@latest add https://akshittiwari.cv/r/imagine-dock.json`
+[Keep Tabs](https://akshittiwari.cv/animations/keep-tabs) · [Source](../registry/keep-tabs.json) · [Live JSON](https://akshittiwari.cv/r/keep-tabs.json) | `npx shadcn@latest add https://akshittiwari.cv/r/keep-tabs.json`
+[Letter Slide](https://akshittiwari.cv/animations/letter-slide) · [Source](../registry/letter-slide.json) · [Live JSON](https://akshittiwari.cv/r/letter-slide.json) | `npx shadcn@latest add https://akshittiwari.cv/r/letter-slide.json`
 [Liquid Slider](https://akshittiwari.cv/animations/liquid-slider) · [Source](../registry/liquid-slider.json) · [Live JSON](https://akshittiwari.cv/r/liquid-slider.json) | `npx shadcn@latest add https://akshittiwari.cv/r/liquid-slider.json`
 [Logo Studio 3D](https://akshittiwari.cv/animations/pixel-forge) · [Source](../registry/pixel-forge.json) · [Live JSON](https://akshittiwari.cv/r/pixel-forge.json) | `npx shadcn@latest add https://akshittiwari.cv/r/pixel-forge.json`
 [Machined Controls](https://akshittiwari.cv/animations/machined-controls) · [Source](../registry/machined-controls.json) · [Live JSON](https://akshittiwari.cv/r/machined-controls.json) | `npx shadcn@latest add https://akshittiwari.cv/r/machined-controls.json`
+[Orbit Actions](https://akshittiwari.cv/animations/orbit-actions) · [Source](../registry/orbit-actions.json) · [Live JSON](https://akshittiwari.cv/r/orbit-actions.json) | `npx shadcn@latest add https://akshittiwari.cv/r/orbit-actions.json`
+[Patch Tabs](https://akshittiwari.cv/animations/patch-tabs) · [Source](../registry/patch-tabs.json) · [Live JSON](https://akshittiwari.cv/r/patch-tabs.json) | `npx shadcn@latest add https://akshittiwari.cv/r/patch-tabs.json`
+[Peel Pass](https://akshittiwari.cv/animations/peel-pass) · [Source](../registry/peel-pass.json) · [Live JSON](https://akshittiwari.cv/r/peel-pass.json) | `npx shadcn@latest add https://akshittiwari.cv/r/peel-pass.json`
 [Preview Slider](https://akshittiwari.cv/animations/preview-slider) · [Source](../registry/preview-slider.json) · [Live JSON](https://akshittiwari.cv/r/preview-slider.json) | `npx shadcn@latest add https://akshittiwari.cv/r/preview-slider.json`
+[Scan Lock](https://akshittiwari.cv/animations/scan-lock) · [Source](../registry/scan-lock.json) · [Live JSON](https://akshittiwari.cv/r/scan-lock.json) | `npx shadcn@latest add https://akshittiwari.cv/r/scan-lock.json`
 [Signature Pad](https://akshittiwari.cv/animations/signature-pad) · [Source](../registry/signature-pad.json) · [Live JSON](https://akshittiwari.cv/r/signature-pad.json) | `npx shadcn@latest add https://akshittiwari.cv/r/signature-pad.json`
 [Slash Menu](https://akshittiwari.cv/animations/slash-menu) · [Source](../registry/slash-menu.json) · [Live JSON](https://akshittiwari.cv/r/slash-menu.json) | `npx shadcn@latest add https://akshittiwari.cv/r/slash-menu.json`
 [Slide to Confirm](https://akshittiwari.cv/animations/slide-to-confirm) · [Source](../registry/slide-to-confirm.json) · [Live JSON](https://akshittiwari.cv/r/slide-to-confirm.json) | `npx shadcn@latest add https://akshittiwari.cv/r/slide-to-confirm.json`
@@ -105,26 +118,35 @@ Animation | Install in your app
 ---|---
 [App Store Deck](https://akshittiwari.cv/animations/appstore-deck) · [Source](../registry/appstore-deck.json) · [Live JSON](https://akshittiwari.cv/r/appstore-deck.json) | `npx shadcn@latest add https://akshittiwari.cv/r/appstore-deck.json`
 [Boarding Pass](https://akshittiwari.cv/animations/boarding-pass) · [Source](../registry/boarding-pass.json) · [Live JSON](https://akshittiwari.cv/r/boarding-pass.json) | `npx shadcn@latest add https://akshittiwari.cv/r/boarding-pass.json`
+[Breath Bloom](https://akshittiwari.cv/animations/breath-bloom) · [Source](../registry/breath-bloom.json) · [Live JSON](https://akshittiwari.cv/r/breath-bloom.json) | `npx shadcn@latest add https://akshittiwari.cv/r/breath-bloom.json`
 [Chromatic Index](https://akshittiwari.cv/animations/chromatic-index) · [Source](../registry/chromatic-index.json) · [Live JSON](https://akshittiwari.cv/r/chromatic-index.json) | `npx shadcn@latest add https://akshittiwari.cv/r/chromatic-index.json`
 [Direction Aware Selection](https://akshittiwari.cv/animations/direction-aware-selection) · [Source](../registry/direction-aware-selection.json) · [Live JSON](https://akshittiwari.cv/r/direction-aware-selection.json) | `npx shadcn@latest add https://akshittiwari.cv/r/direction-aware-selection.json`
 [Editorial Index Reel](https://akshittiwari.cv/animations/editorial-reel) · [Source](../registry/editorial-reel.json) · [Live JSON](https://akshittiwari.cv/r/editorial-reel.json) | `npx shadcn@latest add https://akshittiwari.cv/r/editorial-reel.json`
+[Ember Note](https://akshittiwari.cv/animations/ember-note) · [Source](../registry/ember-note.json) · [Live JSON](https://akshittiwari.cv/r/ember-note.json) | `npx shadcn@latest add https://akshittiwari.cv/r/ember-note.json`
 [Fey Cards](https://akshittiwari.cv/animations/fey-cards) · [Source](../registry/fey-cards.json) · [Live JSON](https://akshittiwari.cv/r/fey-cards.json) | `npx shadcn@latest add https://akshittiwari.cv/r/fey-cards.json`
+[Field Notes](https://akshittiwari.cv/animations/field-notes) · [Source](../registry/field-notes.json) · [Live JSON](https://akshittiwari.cv/r/field-notes.json) | `npx shadcn@latest add https://akshittiwari.cv/r/field-notes.json`
 [Fluid Notch](https://akshittiwari.cv/animations/fluid-notch) · [Source](../registry/fluid-notch.json) · [Live JSON](https://akshittiwari.cv/r/fluid-notch.json) | `npx shadcn@latest add https://akshittiwari.cv/r/fluid-notch.json`
+[Flux Wallet](https://akshittiwari.cv/animations/flux-wallet) · [Source](../registry/flux-wallet.json) · [Live JSON](https://akshittiwari.cv/r/flux-wallet.json) | `npx shadcn@latest add https://akshittiwari.cv/r/flux-wallet.json`
 [Frosted Folder](https://akshittiwari.cv/animations/frosted-folder) · [Source](../registry/frosted-folder.json) · [Live JSON](https://akshittiwari.cv/r/frosted-folder.json) | `npx shadcn@latest add https://akshittiwari.cv/r/frosted-folder.json`
 [Glass Folder Cards](https://akshittiwari.cv/animations/glass-folder-cards) · [Source](../registry/glass-folder-cards.json) · [Live JSON](https://akshittiwari.cv/r/glass-folder-cards.json) | `npx shadcn@latest add https://akshittiwari.cv/r/glass-folder-cards.json`
 [Glass Notifications](https://akshittiwari.cv/animations/glass-notifications) · [Source](../registry/glass-notifications.json) · [Live JSON](https://akshittiwari.cv/r/glass-notifications.json) | `npx shadcn@latest add https://akshittiwari.cv/r/glass-notifications.json`
 [Gulp Delete Button](https://akshittiwari.cv/animations/gulp-delete-button) · [Source](../registry/gulp-delete-button.json) · [Live JSON](https://akshittiwari.cv/r/gulp-delete-button.json) | `npx shadcn@latest add https://akshittiwari.cv/r/gulp-delete-button.json`
+[Ink Transfer](https://akshittiwari.cv/animations/ink-transfer) · [Source](../registry/ink-transfer.json) · [Live JSON](https://akshittiwari.cv/r/ink-transfer.json) | `npx shadcn@latest add https://akshittiwari.cv/r/ink-transfer.json`
 [Kanban Board](https://akshittiwari.cv/animations/kanban-board) · [Source](../registry/kanban-board.json) · [Live JSON](https://akshittiwari.cv/r/kanban-board.json) | `npx shadcn@latest add https://akshittiwari.cv/r/kanban-board.json`
 [Liquid Glass Sidebar](https://akshittiwari.cv/animations/liquid-glass-sidebar) · [Source](../registry/liquid-glass-sidebar.json) · [Live JSON](https://akshittiwari.cv/r/liquid-glass-sidebar.json) | `npx shadcn@latest add https://akshittiwari.cv/r/liquid-glass-sidebar.json`
 [macOS DMG Installer](https://akshittiwari.cv/animations/dmg-installer) · [Source](../registry/dmg-installer.json) · [Live JSON](https://akshittiwari.cv/r/dmg-installer.json) | `npx shadcn@latest add https://akshittiwari.cv/r/dmg-installer.json`
 [Marker Editorial Card](https://akshittiwari.cv/animations/marker-editorial) · [Source](../registry/marker-editorial.json) · [Live JSON](https://akshittiwari.cv/r/marker-editorial.json) | `npx shadcn@latest add https://akshittiwari.cv/r/marker-editorial.json`
 [Meniscus Tab Bar](https://akshittiwari.cv/animations/meniscus-tab-bar) · [Source](../registry/meniscus-tab-bar.json) · [Live JSON](https://akshittiwari.cv/r/meniscus-tab-bar.json) | `npx shadcn@latest add https://akshittiwari.cv/r/meniscus-tab-bar.json`
+[Mercury Send](https://akshittiwari.cv/animations/mercury-send) · [Source](../registry/mercury-send.json) · [Live JSON](https://akshittiwari.cv/r/mercury-send.json) | `npx shadcn@latest add https://akshittiwari.cv/r/mercury-send.json`
 [Package Box](https://akshittiwari.cv/animations/package-box) · [Source](../registry/package-box.json) · [Live JSON](https://akshittiwari.cv/r/package-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/package-box.json`
 [Pixel Prompt Button](https://akshittiwari.cv/animations/pixel-prompt-button) · [Source](../registry/pixel-prompt-button.json) · [Live JSON](https://akshittiwari.cv/r/pixel-prompt-button.json) | `npx shadcn@latest add https://akshittiwari.cv/r/pixel-prompt-button.json`
 [Receipt Printer](https://akshittiwari.cv/animations/receipt-printer) · [Source](../registry/receipt-printer.json) · [Live JSON](https://akshittiwari.cv/r/receipt-printer.json) | `npx shadcn@latest add https://akshittiwari.cv/r/receipt-printer.json`
 [Reminders Card](https://akshittiwari.cv/animations/reminders-card) · [Source](../registry/reminders-card.json) · [Live JSON](https://akshittiwari.cv/r/reminders-card.json) | `npx shadcn@latest add https://akshittiwari.cv/r/reminders-card.json`
+[Spectral Publish](https://akshittiwari.cv/animations/spectral-publish) · [Source](../registry/spectral-publish.json) · [Live JSON](https://akshittiwari.cv/r/spectral-publish.json) | `npx shadcn@latest add https://akshittiwari.cv/r/spectral-publish.json`
+[Split Reward](https://akshittiwari.cv/animations/split-reward) · [Source](../registry/split-reward.json) · [Live JSON](https://akshittiwari.cv/r/split-reward.json) | `npx shadcn@latest add https://akshittiwari.cv/r/split-reward.json`
 [Status Dropdown](https://akshittiwari.cv/animations/status-dropdown) · [Source](../registry/status-dropdown.json) · [Live JSON](https://akshittiwari.cv/r/status-dropdown.json) | `npx shadcn@latest add https://akshittiwari.cv/r/status-dropdown.json`
 [Unfold Accordion](https://akshittiwari.cv/animations/unfold-accordion) · [Source](../registry/unfold-accordion.json) · [Live JSON](https://akshittiwari.cv/r/unfold-accordion.json) | `npx shadcn@latest add https://akshittiwari.cv/r/unfold-accordion.json`
+[Wind Sync](https://akshittiwari.cv/animations/wind-sync) · [Source](../registry/wind-sync.json) · [Live JSON](https://akshittiwari.cv/r/wind-sync.json) | `npx shadcn@latest add https://akshittiwari.cv/r/wind-sync.json`
 
 ## Physics
 
@@ -132,6 +154,9 @@ Animation | Install in your app
 ---|---
 [Chaos Pendulum](https://akshittiwari.cv/animations/chaos-pendulum) · [Source](../registry/chaos-pendulum.json) · [Live JSON](https://akshittiwari.cv/r/chaos-pendulum.json) | `npx shadcn@latest add https://akshittiwari.cv/r/chaos-pendulum.json`
 [Dithered Particles](https://akshittiwari.cv/animations/dithered-particles) · [Source](../registry/dithered-particles.json) · [Live JSON](https://akshittiwari.cv/r/dithered-particles.json) | `npx shadcn@latest add https://akshittiwari.cv/r/dithered-particles.json`
+[Material Garden](https://akshittiwari.cv/animations/material-garden) · [Source](../registry/material-garden.json) · [Live JSON](https://akshittiwari.cv/r/material-garden.json) | `npx shadcn@latest add https://akshittiwari.cv/r/material-garden.json`
+[Sheep Loader](https://akshittiwari.cv/animations/sheep-loader) · [Source](../registry/sheep-loader.json) · [Live JSON](https://akshittiwari.cv/r/sheep-loader.json) | `npx shadcn@latest add https://akshittiwari.cv/r/sheep-loader.json`
+[Spell Garden](https://akshittiwari.cv/animations/spell-garden) · [Source](../registry/spell-garden.json) · [Live JSON](https://akshittiwari.cv/r/spell-garden.json) | `npx shadcn@latest add https://akshittiwari.cv/r/spell-garden.json`
 [Verlet Silk Cloth](https://akshittiwari.cv/animations/verlet-cloth) · [Source](../registry/verlet-cloth.json) · [Live JSON](https://akshittiwari.cv/r/verlet-cloth.json) | `npx shadcn@latest add https://akshittiwari.cv/r/verlet-cloth.json`
 
 ## Shaders
@@ -161,19 +186,16 @@ Animation | Install in your app
 ---|---
 [Doodlekit Stickers](https://akshittiwari.cv/animations/doodlekit-stickers) · [Source](../registry/doodlekit-stickers.json) · [Live JSON](https://akshittiwari.cv/r/doodlekit-stickers.json) | `npx shadcn@latest add https://akshittiwari.cv/r/doodlekit-stickers.json`
 
-## theme toggles
-
-Animation | Install in your app
----|---
-[Moss Dewdrop Toggle](https://akshittiwari.cv/animations/moss-dewdrop-toggle) · [Source](../registry/moss-dewdrop-toggle.json) · [Live JSON](https://akshittiwari.cv/r/moss-dewdrop-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/moss-dewdrop-toggle.json`
-[Solar Pulsar Toggle](https://akshittiwari.cv/animations/solar-pulsar-toggle) · [Source](../registry/solar-pulsar-toggle.json) · [Live JSON](https://akshittiwari.cv/r/solar-pulsar-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/solar-pulsar-toggle.json`
-
 ## Theme Toggles
 
 Animation | Install in your app
 ---|---
+[Beacon Bay](https://akshittiwari.cv/animations/beacon-bay) · [Source](../registry/beacon-bay.json) · [Live JSON](https://akshittiwari.cv/r/beacon-bay.json) | `npx shadcn@latest add https://akshittiwari.cv/r/beacon-bay.json`
 [Dandelion Breeze Toggle](https://akshittiwari.cv/animations/dandelion-toggle) · [Source](../registry/dandelion-toggle.json) · [Live JSON](https://akshittiwari.cv/r/dandelion-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/dandelion-toggle.json`
+[Iris Glass](https://akshittiwari.cv/animations/iris-glass) · [Source](../registry/iris-glass.json) · [Live JSON](https://akshittiwari.cv/r/iris-glass.json) | `npx shadcn@latest add https://akshittiwari.cv/r/iris-glass.json`
+[Moss Dewdrop Toggle](https://akshittiwari.cv/animations/moss-dewdrop-toggle) · [Source](../registry/moss-dewdrop-toggle.json) · [Live JSON](https://akshittiwari.cv/r/moss-dewdrop-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/moss-dewdrop-toggle.json`
 [Sakura Eclipse Toggle](https://akshittiwari.cv/animations/blossom-toggle) · [Source](../registry/blossom-toggle.json) · [Live JSON](https://akshittiwari.cv/r/blossom-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/blossom-toggle.json`
+[Solar Pulsar Toggle](https://akshittiwari.cv/animations/solar-pulsar-toggle) · [Source](../registry/solar-pulsar-toggle.json) · [Live JSON](https://akshittiwari.cv/r/solar-pulsar-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/solar-pulsar-toggle.json`
 [Sunflower Theme Toggle](https://akshittiwari.cv/animations/sunflower-toggle) · [Source](../registry/sunflower-toggle.json) · [Live JSON](https://akshittiwari.cv/r/sunflower-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/sunflower-toggle.json`
 
 ## Transitions

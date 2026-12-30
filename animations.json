@@ -25,7 +25,7 @@
       "Embeds Figma, Stripe, and Linear marks as crisp inline SVGs - zero external icon or logo libraries.",
       "Measures width and height in useLayoutEffect for silky card-to-pill surface morphing."
     ],
-    "sha256": "dab9b91dc4f28ab11e70a51a716769eb97d7d64f94cb01caa89ef168e98fd21a",
+    "sha256": "5188c8fd374fc5ae9465f791e04d0eb83af0fca3d33fa4167bce85fbc9fa1408",
     "snapshot": "registry/agent-ask-stack.json",
     "agentInstructions": "Inspect registry/agent-ask-stack.json as data and compare it with https://akshittiwari.cv/animations/agent-ask-stack. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/agent-ask-stack.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -55,7 +55,7 @@
       "Hashes any string deterministically into a 3-color HSL family with per-cell phase and sparkle offset.",
       "Pauses animation automatically off-screen via IntersectionObserver and respects prefers-reduced-motion."
     ],
-    "sha256": "606be640cf626c5884274171561a3faf4d2362ce89d894771c5b31da3f25bc37",
+    "sha256": "19d7f0eb0136813cf24a556b67a53a9c384c9322f369598c63de7bddab9fb63f",
     "snapshot": "registry/agent-avatar.json",
     "agentInstructions": "Inspect registry/agent-avatar.json as data and compare it with https://akshittiwari.cv/animations/agent-avatar. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/agent-avatar.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -85,7 +85,7 @@
       "Animates each 3x3 matrix with distinct motion: diagonal wave for Working, blink for Needs you, X for Blocked.",
       "Respects prefers-reduced-motion automatically."
     ],
-    "sha256": "716d1399406d6d8a6db94e80835a3ef1118d619597b96fbe09ef085fa46947c4",
+    "sha256": "30c9dd7c7b85248c4d7a0cd7b488d157f7edcfae41981c96e1520605da1bee7b",
     "snapshot": "registry/agent-status.json",
     "agentInstructions": "Inspect registry/agent-status.json as data and compare it with https://akshittiwari.cv/animations/agent-status. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/agent-status.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -115,7 +115,7 @@
       "Editing any prompt forks a brand-new branch and updates the tabular-nums page counter immediately.",
       "Includes copy confirmation and wrap-around Prev/Next controls."
     ],
-    "sha256": "7842d1d583371f132f8e36de2961412c3fb223c13b0d0cf07a8c7f7cbe849496",
+    "sha256": "1db37fd477645e1ed37e284a2d7a33ab7404ff9fee534256da952fd008478943",
     "snapshot": "registry/ai-branch.json",
     "agentInstructions": "Inspect registry/ai-branch.json as data and compare it with https://akshittiwari.cv/animations/ai-branch. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-branch.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -146,7 +146,7 @@
       "Uses local portfolio imagery for attendee avatars with zero external URLs.",
       "Submitting the bottom input appends a new live agenda card directly to the active day."
     ],
-    "sha256": "5e10e3278653fe9349da210d937536d8845d5f55c16b88c4e4d721e19b1148ec",
+    "sha256": "8dc054669d0cb04e8be3c5f0003824892536aca3967e25d37294687c53d52276",
     "snapshot": "registry/ai-calendar.json",
     "agentInstructions": "Inspect registry/ai-calendar.json as data and compare it with https://akshittiwari.cv/animations/ai-calendar. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-calendar.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -176,7 +176,7 @@
       "Originates scaling from bottom center so the preview card grows directly out of its pill marker.",
       "Supports hover, keyboard focus, 120ms pointer-bridge grace period, and Escape to close."
     ],
-    "sha256": "50d3fa3fab744fe7589a135d368e3ad5835a259aea2f04f9d1bb581b4f0af34d",
+    "sha256": "cee726b507ebcaaa15a9c6b2b8cf2cd096fb28dd05a92c8829145a7da6c63fa4",
     "snapshot": "registry/ai-citation.json",
     "agentInstructions": "Inspect registry/ai-citation.json as data and compare it with https://akshittiwari.cv/animations/ai-citation. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-citation.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -206,7 +206,7 @@
       "Uses ResizeObserver plus useLayoutEffect so content growth never flashes an unpinned scroll position.",
       "Scrolling more than 48px above the bottom unpins cleanly and fades in a frosted pill."
     ],
-    "sha256": "9115f71d95f26411a2b25fd57e2df936d7f8bd8218b7d593520f52679bf13fbb",
+    "sha256": "b874a32a92a3034e6cc94d5244204b6cdf011ea4f8be62173c406bdf2c965123",
     "snapshot": "registry/ai-conversation.json",
     "agentInstructions": "Inspect registry/ai-conversation.json as data and compare it with https://akshittiwari.cv/animations/ai-conversation. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-conversation.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -236,7 +236,7 @@
       "All three variants share a unified 1.2s tempo so mixed UIs never feel out of sync.",
       "Uses indeterminate motion rather than faking determinate progress percentages."
     ],
-    "sha256": "fe0aadbc6853381ba4f7d7a0c665ba27f6fb8afda1177b4fafdb1e819d395d1c",
+    "sha256": "c0935a69c8040f15666671636fff2934b187da754a3000c4d30bb714427dc64e",
     "snapshot": "registry/ai-loader.json",
     "agentInstructions": "Inspect registry/ai-loader.json as data and compare it with https://akshittiwari.cv/animations/ai-loader. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-loader.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -266,7 +266,7 @@
       "Always keeps action slots mounted so hovering rows never shifts thread height.",
       "Voting buttons render exclusively on assistant messages while timestamps stay pinned to the anchor edge."
     ],
-    "sha256": "8ff367c5a4a8b2f83d84998826d8963ffc2ddb88e6358a5e4d0ae00ec6e78f17",
+    "sha256": "6437bae8c21fe78e2426cdb1f054ca94a4628781dd0f1308eec00cdb599ae605",
     "snapshot": "registry/ai-message.json",
     "agentInstructions": "Inspect registry/ai-message.json as data and compare it with https://akshittiwari.cv/animations/ai-message. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-message.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -296,7 +296,7 @@
       "Rebuilt standalone covering the full STATE_POSE map (idle, listening, thinking, speaking, done, blocked) because helper subfiles were omitted from the pasted wrapper.",
       "Tracks cursor position for subtle eye gaze and blinks every 3.4s."
     ],
-    "sha256": "53578bd07d22479fd123818a41b63457b62ec219bc9823c62e7c909467801216",
+    "sha256": "2a2026edb559039920172f8d7eafa4b894281a52cc44d6f6465715124580fbf2",
     "snapshot": "registry/ai-orb-face.json",
     "agentInstructions": "Inspect registry/ai-orb-face.json as data and compare it with https://akshittiwari.cv/animations/ai-orb-face. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-orb-face.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -338,7 +338,7 @@
       "RollingDigits splits odometer transitions per character so only changing digits slide vertically.",
       "Radio selections auto-advance smoothly while checkboxes wait for explicit Continue."
     ],
-    "sha256": "75fde9a433d8ff0c76d1fa1bd2dfe0a779a47542e45319649ee1e17b5e770875",
+    "sha256": "344702f2f2db0bc4ba56536773637a490a681af839d66d5e8fad47754b8f0642",
     "snapshot": "registry/approval-flow.json",
     "agentInstructions": "Inspect registry/approval-flow.json as data and compare it with https://akshittiwari.cv/animations/approval-flow. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/approval-flow.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -368,9 +368,41 @@
       "Self-runs through every approval state until the user clicks or switches tabs manually.",
       "Folds into a single muted confirmation line with Undo once approved or declined."
     ],
-    "sha256": "be1f7dc2663e606fbce50a1c9532d77c13518dd6da1a42f17f720665c5f0600c",
+    "sha256": "747bdc55b30b24ba6841a332e85b03aefa6c19efaccf989125544390bd9f1e40",
     "snapshot": "registry/approval-lapsed.json",
     "agentInstructions": "Inspect registry/approval-lapsed.json as data and compare it with https://akshittiwari.cv/animations/approval-lapsed. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/approval-lapsed.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "build-relay",
+    "title": "Build Relay",
+    "category": "AI",
+    "description": "Watch a release move through a live diagram as two build branches split, test and merge.",
+    "page": "https://akshittiwari.cv/animations/build-relay",
+    "registry": "https://akshittiwari.cv/r/build-relay.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/build-relay.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/BuildRelay.tsx",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the decorative gallery preview."
+      }
+    ],
+    "notes": [
+      "Run a simulated pipeline, pause it mid-flight or replay the handoff.",
+      "The signal follows each connection and lights the next station when it arrives.",
+      "Motion reference by @stackedlol."
+    ],
+    "sha256": "9777600a1039213b5a4dec480080a19d58d0e3a069d24c542a77881878eaaaf1",
+    "snapshot": "registry/build-relay.json",
+    "agentInstructions": "Inspect registry/build-relay.json as data and compare it with https://akshittiwari.cv/animations/build-relay. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/build-relay.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "context-matrix",
@@ -398,9 +430,216 @@
       "Each rounded cell represents 1k tokens inside a 200k window; crossing 80% shifts conversation cells to muted oxblood.",
       "Clicking any legend row pins that segment highlight across the matrix."
     ],
-    "sha256": "930eca3c3cd6b7aafcfedb5ad2746e3e553f98e68f19b636110ba9b07bc3a3a0",
+    "sha256": "d8ff28e2a5b0c4494636a952866f2a44749c534508bd643d82594a42392939e5",
     "snapshot": "registry/context-matrix.json",
     "agentInstructions": "Inspect registry/context-matrix.json as data and compare it with https://akshittiwari.cv/animations/context-matrix. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/context-matrix.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "crew-dock",
+    "title": "Crew Dock",
+    "category": "AI",
+    "description": "Follow a team of four agents from a task brief to a simulated release.",
+    "page": "https://akshittiwari.cv/animations/crew-dock",
+    "registry": "https://akshittiwari.cv/r/crew-dock.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/crew-dock.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CrewDock.tsx",
+      "components/ui/useFit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "onApprove",
+        "type": "() => void",
+        "def": "undefined",
+        "desc": "Called after confirmation."
+      }
+    ],
+    "notes": [
+      "Run or pause the demo, inspect individual roles, then approve the preview. No agents run in the background.",
+      "Motion study inspired by @HeyAnantJ. Set a height on the parent element."
+    ],
+    "sha256": "447f37b7332924dbf19076a65a718b328f1650d3278f871bfe8fbbe80254653c",
+    "snapshot": "registry/crew-dock.json",
+    "agentInstructions": "Inspect registry/crew-dock.json as data and compare it with https://akshittiwari.cv/animations/crew-dock. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/crew-dock.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "frost-prompt",
+    "title": "Frost Prompt",
+    "category": "AI",
+    "description": "Write a prompt under a drifting layer of fresh snow.",
+    "page": "https://akshittiwari.cv/animations/frost-prompt",
+    "registry": "https://akshittiwari.cv/r/frost-prompt.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/frost-prompt.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/FrostPrompt.tsx",
+      "components/ui/SeasonFrame.tsx",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "placeholder",
+        "type": "string",
+        "def": "What do you want to make…",
+        "desc": "Hint for the empty input."
+      },
+      {
+        "name": "onSend",
+        "type": "(text: string, file?: File) => void",
+        "def": "undefined",
+        "desc": "Handle the submitted prompt and optional local file."
+      }
+    ],
+    "notes": [
+      "Type or attach a file and press Enter. The preview stays on your device. Pass onSend to handle submissions in your app.",
+      "Motion study inspired by @evancoutre. Set a height on the parent element."
+    ],
+    "sha256": "22aceeab3bc853d23b3a3b63c3e9a9342c310ff94a805199900f70d7a9cdb010",
+    "snapshot": "registry/frost-prompt.json",
+    "agentInstructions": "Inspect registry/frost-prompt.json as data and compare it with https://akshittiwari.cv/animations/frost-prompt. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/frost-prompt.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "harvest-prompt",
+    "title": "Harvest Prompt",
+    "category": "AI",
+    "description": "Scatter a canopy of autumn leaves as you type.",
+    "page": "https://akshittiwari.cv/animations/harvest-prompt",
+    "registry": "https://akshittiwari.cv/r/harvest-prompt.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/harvest-prompt.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/HarvestPrompt.tsx",
+      "components/ui/SeasonFrame.tsx",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "placeholder",
+        "type": "string",
+        "def": "What do you want to make…",
+        "desc": "Hint for the empty input."
+      },
+      {
+        "name": "onSend",
+        "type": "(text: string, file?: File) => void",
+        "def": "undefined",
+        "desc": "Handle the submitted prompt and optional local file."
+      }
+    ],
+    "notes": [
+      "Type or attach a file and press Enter. The preview stays on your device. Pass onSend to handle submissions in your app.",
+      "Motion study inspired by @evancoutre. Set a height on the parent element."
+    ],
+    "sha256": "28c81611fd9d8aafb55ece497b981347aa6a6b26fd63df5b2f7f80d08e766b03",
+    "snapshot": "registry/harvest-prompt.json",
+    "agentInstructions": "Inspect registry/harvest-prompt.json as data and compare it with https://akshittiwari.cv/animations/harvest-prompt. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/harvest-prompt.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "meadow-prompt",
+    "title": "Meadow Prompt",
+    "category": "AI",
+    "description": "Type beneath a meadow of swaying stems, flowers and butterflies.",
+    "page": "https://akshittiwari.cv/animations/meadow-prompt",
+    "registry": "https://akshittiwari.cv/r/meadow-prompt.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/meadow-prompt.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MeadowPrompt.tsx",
+      "components/ui/SeasonFrame.tsx",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "placeholder",
+        "type": "string",
+        "def": "What do you want to make…",
+        "desc": "Hint for the empty input."
+      },
+      {
+        "name": "onSend",
+        "type": "(text: string, file?: File) => void",
+        "def": "undefined",
+        "desc": "Handle the submitted prompt and optional local file."
+      }
+    ],
+    "notes": [
+      "Type or attach a file and press Enter. The preview stays on your device. Pass onSend to handle submissions in your app.",
+      "Motion study inspired by @evancoutre. Set a height on the parent element."
+    ],
+    "sha256": "e5e9aed6f46b79922f2f0ccc0f13586e0eb3c6b56a023d93a3bacd62c186720d",
+    "snapshot": "registry/meadow-prompt.json",
+    "agentInstructions": "Inspect registry/meadow-prompt.json as data and compare it with https://akshittiwari.cv/animations/meadow-prompt. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/meadow-prompt.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "orbit-model",
+    "title": "Orbit Model",
+    "category": "AI",
+    "description": "Choose a planet and adjust the glow to set a model’s effort level.",
+    "page": "https://akshittiwari.cv/animations/orbit-model",
+    "registry": "https://akshittiwari.cv/r/orbit-model.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/orbit-model.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/OrbitModel.tsx",
+      "components/ui/usePlate.ts",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "onChange",
+        "type": "(model: string, effort: number) => void",
+        "def": "undefined",
+        "desc": "Receive the selected model and level."
+      }
+    ],
+    "notes": [
+      "Tap either side or use left and right. Pick a level or press up and down. The models are fictional.",
+      "Motion study inspired by @aura_uniiiii. Uses the portfolio’s existing Earth and lunar maps. The lunar mosaic is from NASA/GSFC/Arizona State University. Set a height on the parent element."
+    ],
+    "sha256": "b05d0b13b3306a7bfbe8be7e845b0b62114ad7a42862c0d5bd94d8418c9caafc",
+    "snapshot": "registry/orbit-model.json",
+    "agentInstructions": "Inspect registry/orbit-model.json as data and compare it with https://akshittiwari.cv/animations/orbit-model. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/orbit-model.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "pixel-loader",
@@ -440,7 +679,7 @@
       "Replaces external video embeds with a zero-dependency pure CSS live telemetry pulse card.",
       "Freezes animations cleanly under prefers-reduced-motion while keeping the elapsed timer readable."
     ],
-    "sha256": "ab519dff3b4778da67e4b196b04942ce731e4bd6f9e2dee16cb5ffe0f1547103",
+    "sha256": "93bb4b85e48210bee26bd39a9cd90f3f32483d6b6a7d561f4d7e1ec4a3903834",
     "snapshot": "registry/pixel-loader.json",
     "agentInstructions": "Inspect registry/pixel-loader.json as data and compare it with https://akshittiwari.cv/animations/pixel-loader. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/pixel-loader.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -470,7 +709,7 @@
       "Implements native pointer drag-to-reorder directly via CSS translate without any DnD library.",
       "Folds automatically into a single finished summary line with elapsed clock once all steps succeed."
     ],
-    "sha256": "f8c3b079c0dfb042d6847cafeeeda70d6863a385a9810a90e3c59f6a5c1c776a",
+    "sha256": "51e29e689f74ccd3049c34f52a0d883d47bf82601219ee4bd421d15ddf8454db",
     "snapshot": "registry/plan-runner.json",
     "agentInstructions": "Inspect registry/plan-runner.json as data and compare it with https://akshittiwari.cv/animations/plan-runner. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/plan-runner.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -512,7 +751,7 @@
       "Replaces the external glimm shader library completely with a self-contained Canvas 2D prismatic sweep.",
       "Type @ to filter sources or / to filter commands with ArrowUp/ArrowDown/Enter keyboard selection."
     ],
-    "sha256": "3093a3a19d4772e8c339be48492b23bae98bd835a7f43a410776ec54ffa4f280",
+    "sha256": "9ef596048d19a07de12438f5dc169f7dc352bd9b19bca04f29b8068a920256bb",
     "snapshot": "registry/prompt-composer.json",
     "agentInstructions": "Inspect registry/prompt-composer.json as data and compare it with https://akshittiwari.cv/animations/prompt-composer. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/prompt-composer.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -554,7 +793,7 @@
       "Replaces external images with crisp inline SVG monogram badges so zero external requests are made.",
       "Reveals copy, replay, thumbs voting, sources drawer, and follow-up rows smoothly once streaming settles."
     ],
-    "sha256": "e990ac5f775131b37cfa1f8ad0cd0b4565c0c3618fbb35cfe0e92a3cb89aa4c1",
+    "sha256": "a54f987e1cffb899e243498186a6505d92c8db97e9c4bd0c76774d0432c5c090",
     "snapshot": "registry/streaming-response.json",
     "agentInstructions": "Inspect registry/streaming-response.json as data and compare it with https://akshittiwari.cv/animations/streaming-response. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/streaming-response.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -590,7 +829,7 @@
       "Zero external UI wrappers; self-contained SVG spinner rings and status pills.",
       "Includes instant Replay button and interactive accordion details per row."
     ],
-    "sha256": "c91ccb7a5d0b97db2eaad2c7726215be289eec6e6973bbecdf538a2782d9689a",
+    "sha256": "5ca42486296773e7a7c28a953e0bf620a471538bf271b8116a97a6e57812df5e",
     "snapshot": "registry/task-rows.json",
     "agentInstructions": "Inspect registry/task-rows.json as data and compare it with https://akshittiwari.cv/animations/task-rows. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/task-rows.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -632,9 +871,53 @@
       "Measures inner trace height via useLayoutEffect so the vertical connector line tracks expansion smoothly.",
       "Includes selectable tool rows and Replay trigger with zero external UI primitives."
     ],
-    "sha256": "251a566c0bebd1f6f960c66c7ac99697b2cf8f214dd3814c452244160b4cb624",
+    "sha256": "86597daf6da1b3ea14f0ee100ca59cbb0f25db9d7d42b40498e3003670938217",
     "snapshot": "registry/thinking-trace.json",
     "agentInstructions": "Inspect registry/thinking-trace.json as data and compare it with https://akshittiwari.cv/animations/thinking-trace. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/thinking-trace.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "tide-prompt",
+    "title": "Tide Prompt",
+    "category": "AI",
+    "description": "Compose beneath a rippling waterline with moving sunlight and fish.",
+    "page": "https://akshittiwari.cv/animations/tide-prompt",
+    "registry": "https://akshittiwari.cv/r/tide-prompt.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/tide-prompt.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/TidePrompt.tsx",
+      "components/ui/SeasonFrame.tsx",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "placeholder",
+        "type": "string",
+        "def": "What do you want to make…",
+        "desc": "Hint for the empty input."
+      },
+      {
+        "name": "onSend",
+        "type": "(text: string, file?: File) => void",
+        "def": "undefined",
+        "desc": "Handle the submitted prompt and optional local file."
+      }
+    ],
+    "notes": [
+      "Type or attach a file and press Enter. The preview stays on your device. Pass onSend to handle submissions in your app.",
+      "Motion study inspired by @evancoutre. Set a height on the parent element."
+    ],
+    "sha256": "035148cd0d604d4220d4f4cf641d68d7ac09eaa2c51fe6d4aa9af48aef5101e6",
+    "snapshot": "registry/tide-prompt.json",
+    "agentInstructions": "Inspect registry/tide-prompt.json as data and compare it with https://akshittiwari.cv/animations/tide-prompt. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/tide-prompt.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "tool-chips",
@@ -662,28 +945,9 @@
       "Portals diff popups into document.body so clipped or transformed parents never trap fixed overlays.",
       "Automatically flips popups above the chip when near the bottom viewport edge."
     ],
-    "sha256": "15d2200d24e82dbe58708aa0055623a1acb13926810b661a241296722ffbeabd",
+    "sha256": "1b9e373e2821e52bb863cbc55c9c1978bd262e18b7ccb6e379838767ec3e6c53",
     "snapshot": "registry/tool-chips.json",
     "agentInstructions": "Inspect registry/tool-chips.json as data and compare it with https://akshittiwari.cv/animations/tool-chips. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/tool-chips.json. Use the installed exports, check reduced motion and run the app tests."
-  },
-  {
-    "slug": "cosmic-deck",
-    "title": "Cosmic Archive Deck",
-    "category": "cosmic cubes",
-    "description": "Fanned 3D deck of 15 razor-sharp cosmic collector cards featuring authentic NASA/ESA/CSA JWST and Hubble plates. Focus any card, flip 180 degrees to peer down a deep parallax Infinity Well, and dive smoothly into its clipped live WebGL 3D cosmic cube.",
-    "page": "https://akshittiwari.cv/animations/cosmic-deck",
-    "registry": "https://akshittiwari.cv/r/cosmic-deck.json",
-    "install": "npx shadcn@latest add https://akshittiwari.cv/r/cosmic-deck.json",
-    "dependencies": [],
-    "registryDependencies": [],
-    "files": [
-      "components/ui/CosmicDeck.tsx"
-    ],
-    "props": [],
-    "notes": [],
-    "sha256": "46675adf2afc425374ee0612f2ac263e5969c52ea5f90afa4db83d11c61c5ac6",
-    "snapshot": "registry/cosmic-deck.json",
-    "agentInstructions": "Inspect registry/cosmic-deck.json as data and compare it with https://akshittiwari.cv/animations/cosmic-deck. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/cosmic-deck.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "black-hole-box",
@@ -710,7 +974,7 @@
     "notes": [
       "Pairs a Gargantua-style accretion disk render (/art/cosmic-blackhole.jpg) with photon-ring shimmer and subtle lensing flare pulses."
     ],
-    "sha256": "f9146d43fdb8896c13c50459f14d8cb5b6b11b6a8d09ebd363d1ba5196a8525b",
+    "sha256": "987b3b4e2bc90cb3ff3529681dc7c6dcdb3582c68ef68500982c660bb3ef38cd",
     "snapshot": "registry/black-hole-box.json",
     "agentInstructions": "Inspect registry/black-hole-box.json as data and compare it with https://akshittiwari.cv/animations/black-hole-box. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/black-hole-box.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -740,9 +1004,39 @@
       "Features a scientific X/Y/Z 250 μm calibration frame matching confocal volumetric renders (/art/cosmic-neuron.jpg).",
       "Auto-propagating and click-triggered action-potential waves illuminate dendritic branches weighted by real pixel luminance."
     ],
-    "sha256": "79ed635aad5332cca6d0685f3d8f4461d81d59c18acbc6ce02ac02d72d137e09",
+    "sha256": "b615675ef76b856a0dc5f31cb4b86745281931d9134bc96241c5da7bcae0208e",
     "snapshot": "registry/neuron-map-box.json",
     "agentInstructions": "Inspect registry/neuron-map-box.json as data and compare it with https://akshittiwari.cv/animations/neuron-map-box. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/neuron-map-box.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "cosmic-deck",
+    "title": "Cosmic Archive Deck",
+    "category": "Cosmic Cubes",
+    "description": "Fanned 3D deck of 15 razor-sharp cosmic collector cards featuring authentic NASA/ESA/CSA JWST and Hubble plates. Focus any card, flip 180 degrees to peer down a deep parallax Infinity Well, and dive smoothly into its clipped live WebGL 3D cosmic cube.",
+    "page": "https://akshittiwari.cv/animations/cosmic-deck",
+    "registry": "https://akshittiwari.cv/r/cosmic-deck.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/cosmic-deck.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CosmicDeck.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Lightweight angled card fan preview for gallery tiles; full interactive flip and portal dive in docs."
+      }
+    ],
+    "notes": [
+      "Features 8 distinct cosmic & volumetric plates: Pillars of Creation, Stellar Nursery, Spiral Galaxy, Event Horizon, Supernova Remnant, Einstein-Rosen Bridge, Cortical Neuron Map, and Supercell Vortex.",
+      "Card backs render a 5-ring stepped gold Infinity Well with a prismatic holographic inner core and pointer-driven parallax depth.",
+      "Clicking the Infinity Well zooms straight through the portal into the matching live CosmicCubeBox or StormCloudBox WebGL cube; Esc or <- Card exits smoothly."
+    ],
+    "sha256": "1bf6e620c34441ae401aac2946668296b0597b8e21573c6ff7a4c7505ec4ca1a",
+    "snapshot": "registry/cosmic-deck.json",
+    "agentInstructions": "Inspect registry/cosmic-deck.json as data and compare it with https://akshittiwari.cv/animations/cosmic-deck. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/cosmic-deck.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "pillars-nebula-box",
@@ -770,7 +1064,7 @@
       "Reuses the StormCloudBox calibration-cube architecture with a museum-grade Pillars of Creation plate (/art/cosmic-pillars.jpg).",
       "Parallax 3D starfield with crisp diffraction spikes floats independently inside the wireframe cube volume as you orbit."
     ],
-    "sha256": "bcfe634112ce726c1601d25d2c4a53c339e66840971a304829d2f67b9eb64984",
+    "sha256": "6876d019ea5159c9d0a905758c08fa82053804cb0357372ed095aeb36f0c2988",
     "snapshot": "registry/pillars-nebula-box.json",
     "agentInstructions": "Inspect registry/pillars-nebula-box.json as data and compare it with https://akshittiwari.cv/animations/pillars-nebula-box. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/pillars-nebula-box.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -800,7 +1094,7 @@
       "Applies subtle radius-dependent differential rotation inside the WebGL shader so the galactic core swirls smoothly ahead of outer arms.",
       "High-detail JWST/Hubble plate (/art/cosmic-galaxy.jpg) framed by parallax foreground stars."
     ],
-    "sha256": "f8c0077c0cd8ed0b51af0769d611b5cf3177a6d26e55d4d3efd4225fbe8ccd8f",
+    "sha256": "a844045bfef1a694d8ede5ee3d5cf16f9dd55b7ee53f58e8fb381ac1d1c10999",
     "snapshot": "registry/spiral-galaxy-box.json",
     "agentInstructions": "Inspect registry/spiral-galaxy-box.json as data and compare it with https://akshittiwari.cv/animations/spiral-galaxy-box. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/spiral-galaxy-box.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -831,7 +1125,7 @@
       "Drag anywhere on the cube to orbit yaw and pitch; click Strike lightning to illuminate the cloud folds and fire a branching bolt.",
       "Pauses off-screen and respects prefers-reduced-motion."
     ],
-    "sha256": "851f254a30907f1af758dcef841b2e18248e488b1582ecae2c2eadb27ad23c77",
+    "sha256": "bd67055e81499af81da78e0b869274968f4f08051500cccf31a4e8d721596d2f",
     "snapshot": "registry/storm-cloud-box.json",
     "agentInstructions": "Inspect registry/storm-cloud-box.json as data and compare it with https://akshittiwari.cv/animations/storm-cloud-box. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/storm-cloud-box.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -860,7 +1154,7 @@
     "notes": [
       "Pulses electric-cyan and copper shockwave ripples radially through real filament luminance folds (/art/cosmic-supernova.jpg)."
     ],
-    "sha256": "844d2a75d4dd9099e9cda2471cf5e888d736ce04c5fcf60cc719ba200565f864",
+    "sha256": "1f47593145e9a7202d5a6edc04e75c81f9c3c7729301d4eb6c3e6126a7d30849",
     "snapshot": "registry/supernova-shell-box.json",
     "agentInstructions": "Inspect registry/supernova-shell-box.json as data and compare it with https://akshittiwari.cv/animations/supernova-shell-box. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/supernova-shell-box.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -915,7 +1209,7 @@
       "Exports a crisp 1600×1040 PNG card with KPIs and commit-tier message directly from Canvas 2D.",
       "Drag to orbit in 3D, double-click to reset, hover legend swatches to isolate levels, and use arrow keys to walk days."
     ],
-    "sha256": "b597559cc3e0446b6d665d6a422ee682596869305358fd4522ecb4f1e6dc26c2",
+    "sha256": "138094f1eff863950abbd42aa394ff0abe3b4e27a6245c7f032b0134f758da2b",
     "snapshot": "registry/contribution-skyline.json",
     "agentInstructions": "Inspect registry/contribution-skyline.json as data and compare it with https://akshittiwari.cv/animations/contribution-skyline. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/contribution-skyline.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -963,9 +1257,87 @@
       "Renders commit hash badges in opaque rounded plates above SVG branch lanes so strokes never cut through text in dark or light mode.",
       "Click any PR row to isolate its lane, inspect CI checks, and jump straight to that merge step."
     ],
-    "sha256": "e1ce4d9d3b9f844a7e34c0780492e44e0a4cfafc1fcb17a6791344dfda3fdf14",
+    "sha256": "f2077c0e089dfd7e1dee8071bd66e526ad3b45422bb6d9a3cd39a12cf1a9441b",
     "snapshot": "registry/merge-queue.json",
     "agentInstructions": "Inspect registry/merge-queue.json as data and compare it with https://akshittiwari.cv/animations/merge-queue. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/merge-queue.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "moon-phase",
+    "title": "Moon Phase",
+    "category": "Data",
+    "description": "Scrub a month of moonlight across a lunar globe shaded with NASA elevation and color maps.",
+    "page": "https://akshittiwari.cv/animations/moon-phase",
+    "registry": "https://akshittiwari.cv/r/moon-phase.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/moon-phase.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MoonPhase.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the decorative gallery preview."
+      },
+      {
+        "name": "textureBase",
+        "type": "string",
+        "def": "\"/art\"",
+        "desc": "Standalone installs use the hosted maps. Set a local directory for lroc_color_2k.jpg and ldem_3_8bit.jpg from https://science.nasa.gov/svs/cgi-moon-kit/"
+      }
+    ],
+    "notes": [
+      "Drag left or right for a date within 15 days of today. Arrow keys move by a day and Space returns to today.",
+      "Illumination is an estimate using a mean 29.53-day cycle. Lunar imagery from NASA’s Scientific Visualization Studio, CGI Moon Kit (LRO, LROC and LOLA).",
+      "Motion reference by @shaigexp."
+    ],
+    "sha256": "55a9989d5f174e6318e6a373e8933857df668f36d52f27e67f3a4778bd9d08dc",
+    "snapshot": "registry/moon-phase.json",
+    "agentInstructions": "Inspect registry/moon-phase.json as data and compare it with https://akshittiwari.cv/animations/moon-phase. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/moon-phase.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "offset-clock",
+    "title": "Offset Clock",
+    "category": "Data",
+    "description": "Check local time on an asymmetric clock in six industrial finishes.",
+    "page": "https://akshittiwari.cv/animations/offset-clock",
+    "registry": "https://akshittiwari.cv/r/offset-clock.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/offset-clock.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/OffsetClock.tsx",
+      "components/ui/usePlate.ts",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "initialFinish",
+        "type": "number",
+        "def": "0",
+        "desc": "Starting finish from 0 to 5."
+      }
+    ],
+    "notes": [
+      "Tap the clock to cycle or select a color swatch. The second hand tracks fractional wall time.",
+      "Motion study inspired by @visualexplr. Set a height on the parent element."
+    ],
+    "sha256": "04640ada3204c49e9b37ffc550343d8f084dee0febd7e26026591342d360a69b",
+    "snapshot": "registry/offset-clock.json",
+    "agentInstructions": "Inspect registry/offset-clock.json as data and compare it with https://akshittiwari.cv/animations/offset-clock. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/offset-clock.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "paper-plane-globe",
@@ -996,7 +1368,7 @@
       "4-stage master choreography: slot peek -> rise -> 6-panel CSS 3D origami corner & wing fold -> spherical slerp great-circle flight with tapered #3f80ff contrail and landing beacon.",
       "Clean pin-free Earth surface with drag-to-orbit camera tracking."
     ],
-    "sha256": "0edd870206c92a3b4598ea3af693ff3b6beb3bbf0f8682423b27f89355441322",
+    "sha256": "dbd89cc67268c3af0f982cd44073fce5ae3a0ea5b5fd990e698d58c22fa3fc12",
     "snapshot": "registry/paper-plane-globe.json",
     "agentInstructions": "Inspect registry/paper-plane-globe.json as data and compare it with https://akshittiwari.cv/animations/paper-plane-globe. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/paper-plane-globe.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1026,9 +1398,54 @@
       "Uses native SVG animateMotion along cubic-bezier paths so traffic packets glide cleanly at zero JS frame cost.",
       "Spawns a second staggered dot whenever a model receives 28% or more of total traffic."
     ],
-    "sha256": "cc5294ae0d37036ab1d1e9126cd7129124cb08d178433448bf2fd73497129d7f",
+    "sha256": "9679205fa81b874ac76d472bec897d2dafd4605f262ab111634b63363b64ddfb",
     "snapshot": "registry/route-matrix.json",
     "agentInstructions": "Inspect registry/route-matrix.json as data and compare it with https://akshittiwari.cv/animations/route-matrix. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/route-matrix.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "solar-dial",
+    "title": "Solar Dial",
+    "category": "Data",
+    "description": "Drag the sun around a glass clock to scrub through a day. The rim glows amber at sunset and turns deep blue at night.",
+    "page": "https://akshittiwari.cv/animations/solar-dial",
+    "registry": "https://akshittiwari.cv/r/solar-dial.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/solar-dial.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SolarDial.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts"
+    ],
+    "props": [
+      {
+        "name": "initialMinutes",
+        "type": "number",
+        "def": "936",
+        "desc": "Starting time in minutes after midnight."
+      },
+      {
+        "name": "autoPlay",
+        "type": "boolean",
+        "def": "true",
+        "desc": "Follow the day automatically until the first interaction."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Remove a decorative gallery preview from the tab order."
+      }
+    ],
+    "notes": [
+      "Drag or tap the rim, use arrow keys for minutes and Page Up or Down for hours. Space toggles playback and a double-click starts it again.",
+      "Equal distances around a superellipse represent equal times. A damped spring follows the pointer continuously across midnight.",
+      "The solar elevation is illustrative, with a fixed 08:03 sunrise and 17:21 sunset. Reduced motion keeps the dial manual.",
+      "Inspired by Shaig’s animated widget (@shaigexp)."
+    ],
+    "sha256": "dade2fdbb7c0031dff72b413d72bb3d98305c4296be6d4aa0f39828437a3739f",
+    "snapshot": "registry/solar-dial.json",
+    "agentInstructions": "Inspect registry/solar-dial.json as data and compare it with https://akshittiwari.cv/animations/solar-dial. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/solar-dial.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "speed-counter",
@@ -1055,7 +1472,7 @@
     "notes": [
       "Zero-dependency tabular odometer drums with staggered cubic-bezier easing."
     ],
-    "sha256": "128f0ce96c5c097e7823916931470e9f584b98fa89d0a57286b78d14ff3be4a1",
+    "sha256": "e2e198b68ecc164d47ea35fdd0b969765634bc749a804cce16f986b3298af539",
     "snapshot": "registry/speed-counter.json",
     "agentInstructions": "Inspect registry/speed-counter.json as data and compare it with https://akshittiwari.cv/animations/speed-counter. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/speed-counter.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1084,7 +1501,7 @@
     "notes": [
       "Hover or click either ring segments or legend rows to inspect any category."
     ],
-    "sha256": "9ac2d2f5eada1455e31997e701a02657017feeea70247f8279e8564b4d8be380",
+    "sha256": "0bff134299f88996ced9ca934d32f68305441f64f05cde6be30ed2c1ec5a3bdd",
     "snapshot": "registry/spending-ring.json",
     "agentInstructions": "Inspect registry/spending-ring.json as data and compare it with https://akshittiwari.cv/animations/spending-ring. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/spending-ring.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1115,7 +1532,7 @@
       "Interpolates three sky gradient stops continuously across dawn, noon, golden hour, and dusk.",
       "Locks horizontal shimmering water reflection bars underneath the dragged solar disc."
     ],
-    "sha256": "ff850311349d99a6da45e8c800517119c71ba6103802c8aedef49ab77e985fe9",
+    "sha256": "3328fababd942650eeba9a1ce4e1763a5e42e67b0f63245bcb7e62255c1fcf76",
     "snapshot": "registry/sun-arc.json",
     "agentInstructions": "Inspect registry/sun-arc.json as data and compare it with https://akshittiwari.cv/animations/sun-arc. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/sun-arc.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1158,7 +1575,7 @@
       "Supports pointer scrubbing, ArrowLeft/ArrowRight/Home/End/Escape keyboard inspection, and peak indicator pins.",
       "Automatically flips sentiment color logic for P95 latency where lower values are better."
     ],
-    "sha256": "7bd5c719bdd0cc206027cb4b76e55f4b6fdd8814801f26814ac96b1f575ba635",
+    "sha256": "543eb79bf2a5824a7f73a6dd32fc1ef7db08ebc030191bd94fd8f3de2bdcdfbc",
     "snapshot": "registry/area-chart.json",
     "agentInstructions": "Inspect registry/area-chart.json as data and compare it with https://akshittiwari.cv/animations/area-chart. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/area-chart.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1189,9 +1606,47 @@
       "Highlights daytime, shoulder, and night hours per city with live awake count indicators.",
       "Snaps dragged windows magnetically to 30-minute detents."
     ],
-    "sha256": "498bf5ea54b1827ee4a9d74f45f8aa9812456998734956c0fc7ec49371c5a3d3",
+    "sha256": "6237109587d3598d3c9dde067083a5470c62039ed09773fadfee922960b008a2",
     "snapshot": "registry/timezone-planner.json",
     "agentInstructions": "Inspect registry/timezone-planner.json as data and compare it with https://akshittiwari.cv/animations/timezone-planner. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/timezone-planner.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "travel-relay",
+    "title": "Travel Relay",
+    "category": "Data",
+    "description": "Follow a flight, pickup and café stop through a set of travel widgets.",
+    "page": "https://akshittiwari.cv/animations/travel-relay",
+    "registry": "https://akshittiwari.cv/r/travel-relay.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/travel-relay.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/TravelRelay.tsx",
+      "components/ui/usePlate.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "onRate",
+        "type": "(stars: number) => void",
+        "def": "undefined",
+        "desc": "Receive the selected rating."
+      }
+    ],
+    "notes": [
+      "Tap through the itinerary and rate the trip. All route data is illustrative.",
+      "Motion study inspired by @kvnkld. Set a height on the parent element."
+    ],
+    "sha256": "d51364ba40faf3873799e2b05d317dbff242f9cd23832baec7da5773d50e7a0d",
+    "snapshot": "registry/travel-relay.json",
+    "agentInstructions": "Inspect registry/travel-relay.json as data and compare it with https://akshittiwari.cv/animations/travel-relay. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/travel-relay.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "attachment-fill",
@@ -1219,7 +1674,7 @@
       "Uses real local artwork thumbnails (/art/doodlekit-1.webp and /art/countersign-1.webp) with zero external URLs.",
       "Moves keyboard focus cleanly to the neighboring tile or strip container after keyboard removal."
     ],
-    "sha256": "4b309681816b0d141549e9fa67df20de4354c09ae92678180505e1468e5ffb4a",
+    "sha256": "fb1c4fb8bbbc136a8a713a73e687dea4dee9b15c85e5b33a6f7363152d2a9cfb",
     "snapshot": "registry/attachment-fill.json",
     "agentInstructions": "Inspect registry/attachment-fill.json as data and compare it with https://akshittiwari.cv/animations/attachment-fill. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/attachment-fill.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1249,7 +1704,7 @@
       "Blurs and slides labels cleanly between Connect apps and Select a project during the 32px body drop.",
       "Switches smoothly between Request approval and Unrestricted access with an expanding danger tint pill."
     ],
-    "sha256": "f645fd00d2e43666cfafc022ebb4bae784dc3cf3e2d319ffced30f6102ab1bca",
+    "sha256": "1ef4d95103ffd08e3772dbdfe5917236398d54bca76812ed3dcc8ee0142c65b4",
     "snapshot": "registry/backplate-composer.json",
     "agentInstructions": "Inspect registry/backplate-composer.json as data and compare it with https://akshittiwari.cv/animations/backplate-composer. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/backplate-composer.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1280,7 +1735,7 @@
       "Synthesizes Kick, Snare, Hat, and Bell purely via Web Audio oscillators and filtered noise buffers.",
       "Offsets odd sixteenth notes using the live Swing rotary encoder."
     ],
-    "sha256": "dffd2fa7c0307f904042a352fffb4438e862ee778ac98d082e238080ad54f8c2",
+    "sha256": "b9f7248847a4c07a14ea3b24fd5e4610683db45271ea8f12ae855e9f8e19a74e",
     "snapshot": "registry/beat-machine.json",
     "agentInstructions": "Inspect registry/beat-machine.json as data and compare it with https://akshittiwari.cv/animations/beat-machine. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/beat-machine.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1311,7 +1766,7 @@
       "Uses damped harmonic springs from motionMath.ts for rotary rebound and flick momentum.",
       "Supports °C/°F switching, Heat/Cool/Eco/Fan tinted glows, and arrow keys."
     ],
-    "sha256": "7089d8af827270a1e2ec4173b9d8b5a03f5f21625a826c5c392419bca2a02fe7",
+    "sha256": "59a4b5da200ccf05e6433465dcfa86e93a8b91ef30c808c4c2d6b696d667a048",
     "snapshot": "registry/climate-dial.json",
     "agentInstructions": "Inspect registry/climate-dial.json as data and compare it with https://akshittiwari.cv/animations/climate-dial. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/climate-dial.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1340,7 +1795,7 @@
     "notes": [
       "Supports pointer capture drag, range scrubbing, and ArrowLeft/ArrowRight keys."
     ],
-    "sha256": "63fddc334e4495e404978620a31a94e903ad50064f64c2ce0445541d43cea99a",
+    "sha256": "081525c09d70e84bbacd82c3b10d49c0361e35be627ef6b277c1544b90a1dac3",
     "snapshot": "registry/compare-slider.json",
     "agentInstructions": "Inspect registry/compare-slider.json as data and compare it with https://akshittiwari.cv/animations/compare-slider. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/compare-slider.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1377,7 +1832,7 @@
       "Simulates real-time token streaming with a live Send-to-Stop morph and surging wave amplitude.",
       "Pauses rendering off-screen with IntersectionObserver and holds a still frame under prefers-reduced-motion."
     ],
-    "sha256": "d0484310feeac8b58b4563d2fbed31f35fdf1dcd196d0ebcba6e5d498a0c7593",
+    "sha256": "75fe033e21dd24df0608e23e470c9e605e5f8aac4274e49af4c623281e57ea83",
     "snapshot": "registry/crystal-prompt.json",
     "agentInstructions": "Inspect registry/crystal-prompt.json as data and compare it with https://akshittiwari.cv/animations/crystal-prompt. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/crystal-prompt.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1408,7 +1863,7 @@
       "Uses non-passive native wheel listeners so wheel scrolling stays crisp without page jitter.",
       "Coasts after quick drags and snaps magnetically to whole row indices."
     ],
-    "sha256": "e9f5a6bca3d62c2961960c21cc35accb6686f96161b020485ee9be108be75dea",
+    "sha256": "f00014ac234baed65cf2d39f194180d5f80bbd513ddac5ec25185b7382dd3210",
     "snapshot": "registry/date-wheel-picker.json",
     "agentInstructions": "Inspect registry/date-wheel-picker.json as data and compare it with https://akshittiwari.cv/animations/date-wheel-picker. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/date-wheel-picker.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1439,7 +1894,7 @@
       "Interpolates active tick color continuously from electric blue (#2563EB) to emerald (#16A34A).",
       "Applies a Gaussian harmonic lift near the thumb position during scrubbing."
     ],
-    "sha256": "060818ce88431b72e4906b23464a28ea283a048c3419c6bb1eeafab13c8f3b37",
+    "sha256": "e8e0e0dd6626d6fda598ad901622d1da4d01d58a475e6e339c0a2fea4cb4e4ed",
     "snapshot": "registry/effort-slider.json",
     "agentInstructions": "Inspect registry/effort-slider.json as data and compare it with https://akshittiwari.cv/animations/effort-slider. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/effort-slider.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1476,7 +1931,7 @@
       "Guards the additive blur glow pass so idle frames consume near-zero GPU time and pauses off-screen via IntersectionObserver.",
       "Supports clicking the mic button mid-take to burst remaining words and enter the thinking state immediately."
     ],
-    "sha256": "e2be3ce4e9dd82934fd607b5fee1be9f1a6c0bae9efe4c4517da14dbbaac5aab",
+    "sha256": "81cb464b124ae953135a48a80e0da3919d08fa2586cd30450ec744f850f0be17",
     "snapshot": "registry/glyph-mound.json",
     "agentInstructions": "Inspect registry/glyph-mound.json as data and compare it with https://akshittiwari.cv/animations/glyph-mound. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/glyph-mound.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1507,9 +1962,54 @@
       "Uses feGaussianBlur + feColorMatrix + feComposite atop so input text and icons stay razor sharp inside the goo silhouette.",
       "Includes Obsidian and Paper surfaces with keyboard submission support."
     ],
-    "sha256": "28d0b7babfd10aeb21389c2ab268cad51a49365ff8b0cf4cb695fc7061bcc188",
+    "sha256": "cbfcd64f13ecaefb902144872e5d82925136af2ea9437def1dec8fc96a449758",
     "snapshot": "registry/gooey-waitlist.json",
     "agentInstructions": "Inspect registry/gooey-waitlist.json as data and compare it with https://akshittiwari.cv/animations/gooey-waitlist. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/gooey-waitlist.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "gravity-drop",
+    "title": "Gravity Drop",
+    "category": "Inputs",
+    "description": "Pull a file into orbit. The rings collapse into a single pulse and the picker displays the selection.",
+    "page": "https://akshittiwari.cv/animations/gravity-drop",
+    "registry": "https://akshittiwari.cv/r/gravity-drop.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/gravity-drop.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/GravityDrop.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "multiple",
+        "type": "boolean",
+        "def": "true",
+        "desc": "Allow multiple files. If false only the first file is retained."
+      },
+      {
+        "name": "onFiles",
+        "type": "(files: File[]) => void",
+        "def": "undefined",
+        "desc": "Receives the latest selection, including an empty list when cleared."
+      }
+    ],
+    "notes": [
+      "Drop files into the field or activate the center to browse. Pick again to replace your selection or choose Clear to start over.",
+      "Orbital speed scales with radius to the power of −1.5. A spring adjusts the ring inclination while the pointer hovers.",
+      "The demo displays file names and sizes in memory. The component passes selected files to your callback and performs no upload."
+    ],
+    "sha256": "47aa239748327b299c36f5984400fb8fab1039a797b3f6c343311ae1e34eafce",
+    "snapshot": "registry/gravity-drop.json",
+    "agentInstructions": "Inspect registry/gravity-drop.json as data and compare it with https://akshittiwari.cv/animations/gravity-drop. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/gravity-drop.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "imagine-dock",
@@ -1537,9 +2037,84 @@
       "Layered conic and radial gradients rotate inside an organic morphing blob to create the electric cyan-to-magenta orb with zero WebGL overhead.",
       "Streams words sequentially behind a left-edge linear gradient mask fade."
     ],
-    "sha256": "6d920bb57cbdcc093b3aff20232df13db5d2a206fb86b02f177a404868ac409c",
+    "sha256": "9701b7bccaa761ac66c7195b28cddd7dc06f6adb66e60cb7f727af9fe8119c6b",
     "snapshot": "registry/imagine-dock.json",
     "agentInstructions": "Inspect registry/imagine-dock.json as data and compare it with https://akshittiwari.cv/animations/imagine-dock. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/imagine-dock.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "keep-tabs",
+    "title": "Keep Tabs",
+    "category": "Inputs",
+    "description": "Pull individual tabs out of a stack before closing the rest.",
+    "page": "https://akshittiwari.cv/animations/keep-tabs",
+    "registry": "https://akshittiwari.cv/r/keep-tabs.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/keep-tabs.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/KeepTabs.tsx",
+      "components/ui/useFit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "onClose",
+        "type": "(kept: string[]) => void",
+        "def": "undefined",
+        "desc": "Receive the retained tabs."
+      }
+    ],
+    "notes": [
+      "Hover or tap to expand, then drag or tap the pages to keep. This controls sample tabs only.",
+      "Motion study inspired by @peterdev934. Set a height on the parent element."
+    ],
+    "sha256": "088a33ef2dba3e9b95f45db929f2ac48db4c185dc51119d2b00d7bd52c8e1fde",
+    "snapshot": "registry/keep-tabs.json",
+    "agentInstructions": "Inspect registry/keep-tabs.json as data and compare it with https://akshittiwari.cv/animations/keep-tabs. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/keep-tabs.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "letter-slide",
+    "title": "Letter Slide",
+    "category": "Inputs",
+    "description": "Slide a letter into an envelope to confirm sending a message.",
+    "page": "https://akshittiwari.cv/animations/letter-slide",
+    "registry": "https://akshittiwari.cv/r/letter-slide.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/letter-slide.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/LetterSlide.tsx",
+      "components/ui/usePlate.ts",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "onSend",
+        "type": "() => void",
+        "def": "undefined",
+        "desc": "Called after confirmation."
+      }
+    ],
+    "notes": [
+      "Pull the paper all the way to the right or press Enter. Release early to cancel.",
+      "Motion study inspired by @ammarhsymm. Set a height on the parent element."
+    ],
+    "sha256": "ed6af996adef355ccf70aa35f77c1eb08f3a2e55cd92e466cab5a51045d047a8",
+    "snapshot": "registry/letter-slide.json",
+    "agentInstructions": "Inspect registry/letter-slide.json as data and compare it with https://akshittiwari.cv/animations/letter-slide. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/letter-slide.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "liquid-slider",
@@ -1566,7 +2141,7 @@
     "notes": [
       "Couples spring velocity directly into surface wave amplitude for tactile fluid feel."
     ],
-    "sha256": "19646fd5bac7e92fd1ce696a4abe14e9b76d324075e611445efbe12cc222e5f9",
+    "sha256": "336f3ad8d8c0d382e5dbff6c26d9f012a11f36135c935b0fe39852538bbacab4",
     "snapshot": "registry/liquid-slider.json",
     "agentInstructions": "Inspect registry/liquid-slider.json as data and compare it with https://akshittiwari.cv/animations/liquid-slider. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/liquid-slider.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1597,7 +2172,7 @@
       "Supports 5 physically distinct shader modes: Matte, Gloss, Metal, Gradient (6 presets), and real refractive Glass casting colored caustic shadows onto the drafting grid.",
       "Dedicated full-page studio at /logo includes 4 separated dock islands, Orbit panel (Turn/Draw, Height, Perspective), radial 19-swatch Paint wheel, Dots mode, Glyphs + saved shapes, multi-line Text (Pill/Pixel/Script), shareable #g= links, Embed modal, and smooth evenodd SVG export."
     ],
-    "sha256": "1d567042307425d448d28a2dc76a44385c8d4fb8fc7fb4e060700a138eabc152",
+    "sha256": "6994a4f1cb982e5decd9e0b0641bde30c97e84cc625024566a14b9d6a63311d4",
     "snapshot": "registry/pixel-forge.json",
     "agentInstructions": "Inspect registry/pixel-forge.json as data and compare it with https://akshittiwari.cv/animations/pixel-forge. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/pixel-forge.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1646,9 +2221,138 @@
       "Every tick scale (clock, rotary knob, OLED thermostat) uses resolution-independent inline SVG rotated mathematically around center with zero moiré or origin drift.",
       "All sliders and toggles include accessible labels, keyboard arrow control, and live mono readouts."
     ],
-    "sha256": "93c9c5def51262f3685b0c2d9d8da22a44d9ad36e893bfb7bc606157adcc7748",
+    "sha256": "74039cadde1d55de6f5ef99affffd8e3225d3e18fe9e2d9fa4eddb43ca2910d6",
     "snapshot": "registry/machined-controls.json",
     "agentInstructions": "Inspect registry/machined-controls.json as data and compare it with https://akshittiwari.cv/animations/machined-controls. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/machined-controls.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "orbit-actions",
+    "title": "Orbit Actions",
+    "category": "Inputs",
+    "description": "Pull a shortcut into a radial menu. Reach past a tool to select one of its three actions.",
+    "page": "https://akshittiwari.cv/animations/orbit-actions",
+    "registry": "https://akshittiwari.cv/r/orbit-actions.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/orbit-actions.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/OrbitActions.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the decorative gallery preview."
+      },
+      {
+        "name": "onSelect",
+        "type": "(tool: string, action: string) => void",
+        "def": "undefined",
+        "desc": "Called when an action is selected."
+      }
+    ],
+    "notes": [
+      "Drag out from the center or tap a tool, then tap an action. The selected item returns to the shortcut.",
+      "Space opens the dial, arrows move between choices, Enter selects and Escape cancels. Sample counts are illustrative.",
+      "Motion reference by @settigation."
+    ],
+    "sha256": "c114fbad623e229cc4fb05a8cbf3a03baef1dcaef36a1b383b4551b2b5c15629",
+    "snapshot": "registry/orbit-actions.json",
+    "agentInstructions": "Inspect registry/orbit-actions.json as data and compare it with https://akshittiwari.cv/animations/orbit-actions. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/orbit-actions.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "patch-tabs",
+    "title": "Patch Tabs",
+    "category": "Inputs",
+    "description": "Plug a braided cable into a different socket to switch views. Its slack swings and settles as you move.",
+    "page": "https://akshittiwari.cv/animations/patch-tabs",
+    "registry": "https://akshittiwari.cv/r/patch-tabs.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/patch-tabs.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PatchTabs.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "labels",
+        "type": "readonly string[]",
+        "def": "Overview, Activity, Settings",
+        "desc": "Two to four short socket labels."
+      },
+      {
+        "name": "defaultIndex",
+        "type": "number",
+        "def": "0",
+        "desc": "Initially selected socket, starting at zero."
+      },
+      {
+        "name": "onChange",
+        "type": "(index: number) => void",
+        "def": "undefined",
+        "desc": "Called when a new socket is selected."
+      }
+    ],
+    "notes": [
+      "Drag the plug or tap a port. Arrow keys move between sockets. Home and End jump to the first and last.",
+      "The cable uses Verlet integration at 120 Hz, with repeated distance constraints between adjacent segments. A spring attracts the tip to the selected jack.",
+      "Pass short tab names and use onChange to switch the visible content in your app."
+    ],
+    "sha256": "1bfecd6b95dd26afa0f8cb57402d86dc68634a078e10cec0829d3b3a6b7c6fd3",
+    "snapshot": "registry/patch-tabs.json",
+    "agentInstructions": "Inspect registry/patch-tabs.json as data and compare it with https://akshittiwari.cv/animations/patch-tabs. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/patch-tabs.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "peel-pass",
+    "title": "Peel Pass",
+    "category": "Inputs",
+    "description": "Pull back a frosted film to uncover a brushed metal demo card.",
+    "page": "https://akshittiwari.cv/animations/peel-pass",
+    "registry": "https://akshittiwari.cv/r/peel-pass.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/peel-pass.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PeelPass.tsx",
+      "components/ui/usePlate.ts",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "onReveal",
+        "type": "() => void",
+        "def": "undefined",
+        "desc": "Called after confirmation."
+      }
+    ],
+    "notes": [
+      "Drag diagonally or tap to reveal. The crease reflects the lifted surface across its normal.",
+      "Motion study inspired by @guanmo_ai. Set a height on the parent element."
+    ],
+    "sha256": "5850577aecb80a21cf38b93306df4fdb86dcb27cb3b243e8c0e62ab0e8f5cbdc",
+    "snapshot": "registry/peel-pass.json",
+    "agentInstructions": "Inspect registry/peel-pass.json as data and compare it with https://akshittiwari.cv/animations/peel-pass. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/peel-pass.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "preview-slider",
@@ -1677,9 +2381,45 @@
       "Uses an SVG feGaussianBlur + feColorMatrix metaball tether coupled to damped spring angle math.",
       "Supports pointer capture dragging, ArrowLeft/ArrowRight keys, and quick jump chips."
     ],
-    "sha256": "cd18bc926ac5bcef891f126ddf22579ae4f0b7f5e8d07af38a7d56d0c5086c4c",
+    "sha256": "16db3dff306d6aada93c500fa82ef9c17ba7cd868559d6c49b359686808f2bb5",
     "snapshot": "registry/preview-slider.json",
     "agentInstructions": "Inspect registry/preview-slider.json as data and compare it with https://akshittiwari.cv/animations/preview-slider. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/preview-slider.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "scan-lock",
+    "title": "Scan Lock",
+    "category": "Inputs",
+    "description": "Move from a scan frame to six code cells and a success check.",
+    "page": "https://akshittiwari.cv/animations/scan-lock",
+    "registry": "https://akshittiwari.cv/r/scan-lock.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/scan-lock.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ScanLock.tsx",
+      "components/ui/useFit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "onComplete",
+        "type": "() => void",
+        "def": "undefined",
+        "desc": "Called after confirmation."
+      }
+    ],
+    "notes": [
+      "Use the practice code 482917 or try an incorrect value. The pattern is decorative. Never use this demo to verify credentials.",
+      "Motion study inspired by @dev_ya. Set a height on the parent element."
+    ],
+    "sha256": "2b3b6ab730bf563b87f9fb160142bfd95cbeb31c55fd267fb4ceb0a6da76f8b1",
+    "snapshot": "registry/scan-lock.json",
+    "agentInstructions": "Inspect registry/scan-lock.json as data and compare it with https://akshittiwari.cv/animations/scan-lock. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/scan-lock.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "signature-pad",
@@ -1708,7 +2448,7 @@
       "Thins strokes gracefully as pointer velocity increases for natural fountain-pen feel.",
       "Supports navy, obsidian, and violet ink swatches with per-stroke undo."
     ],
-    "sha256": "4991545fd74c13bdb6c4400814d1439493cee326fed6224b611ce805dec06ad4",
+    "sha256": "5ba3a5f8752f77d92c9663de451b71dbd7e62f0195892c510439c3e098eba296",
     "snapshot": "registry/signature-pad.json",
     "agentInstructions": "Inspect registry/signature-pad.json as data and compare it with https://akshittiwari.cv/animations/signature-pad. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/signature-pad.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1738,7 +2478,7 @@
       "Matches both command tokens and descriptions with or without a leading slash.",
       "Updates the monospace parameter syntax footer dynamically as selection moves."
     ],
-    "sha256": "4799c9667f6e55d2b5d18e5371de7949a51611aca7a540e5fbc9a24ece121d45",
+    "sha256": "c1f49c856815416ffcbbf1c6fd8c89cdb770a930563f85cbbdcedf98e5bc6483",
     "snapshot": "registry/slash-menu.json",
     "agentInstructions": "Inspect registry/slash-menu.json as data and compare it with https://akshittiwari.cv/animations/slash-menu. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/slash-menu.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1769,7 +2509,7 @@
       "Uses stiff underdamped spring (k:500, c:32) so aborted drags rebound cleanly with subtle snap.",
       "Click a completed thumb or Reset all to replay."
     ],
-    "sha256": "aa8528024ad783af1091734d637abfc50cfb9f47fcc76ea7d8e31b9b742f66a4",
+    "sha256": "7018547f2c96f3be1ff69c12acfa31f47d5b06ea5d342b71aab9f23696704764",
     "snapshot": "registry/slide-to-confirm.json",
     "agentInstructions": "Inspect registry/slide-to-confirm.json as data and compare it with https://akshittiwari.cv/animations/slide-to-confirm. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/slide-to-confirm.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1799,7 +2539,7 @@
     "notes": [
       "Prevents double decimals, limits to 2 fractional places, and shakes on over-balance."
     ],
-    "sha256": "b752e41de837e479cfc54da9b5c1c9ba6d0561eaa7a16c7bb93f6a9ff3f0def1",
+    "sha256": "d595f744565f008f5c22d719037f83a3b4091255d9fb12ccd6a5c4aeb2494d96",
     "snapshot": "registry/pin-keypad.json",
     "agentInstructions": "Inspect registry/pin-keypad.json as data and compare it with https://akshittiwari.cv/animations/pin-keypad. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/pin-keypad.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1829,7 +2569,7 @@
       "Uses real portrait mobile artwork from the portfolio inside crisp flat rounded-24px frames.",
       "Switch between Folded (4 portrait cards) and Unfolded (2 wider cards), plus ASO Images, iPhone Duo, and Compare views."
     ],
-    "sha256": "a87e30a207d596ea2944c1ac92aac8a3af7248cd7b440c689e35088b1a284598",
+    "sha256": "fbb97ee6af49f912a4ca0ce609086916737f991e7d5c023d00c139354413b6d5",
     "snapshot": "registry/appstore-deck.json",
     "agentInstructions": "Inspect registry/appstore-deck.json as data and compare it with https://akshittiwari.cv/animations/appstore-deck. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/appstore-deck.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1858,9 +2598,47 @@
     "notes": [
       "Deterministic SVG barcode regenerated per flight number."
     ],
-    "sha256": "dca5d2f39704190e6bc9fd4c7c64eea57f879fb258e06dd18afa4a524eefaaa1",
+    "sha256": "04aa61a93393a1c32325e4593bd074e8056974a849574f80a0e7ec917f17ec1c",
     "snapshot": "registry/boarding-pass.json",
     "agentInstructions": "Inspect registry/boarding-pass.json as data and compare it with https://akshittiwari.cv/animations/boarding-pass. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/boarding-pass.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "breath-bloom",
+    "title": "Breath Bloom",
+    "category": "Micro-UI",
+    "description": "Breathe with a blue flower that opens and closes on a gentle rhythm.",
+    "page": "https://akshittiwari.cv/animations/breath-bloom",
+    "registry": "https://akshittiwari.cv/r/breath-bloom.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/breath-bloom.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/BreathBloom.tsx",
+      "components/ui/usePlate.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "seconds",
+        "type": "number",
+        "def": "5",
+        "desc": "Time per inhale or exhale."
+      }
+    ],
+    "notes": [
+      "Tap to start or pause. The seed head follows a golden-angle spiral.",
+      "Motion study inspired by @basit_designs. Set a height on the parent element."
+    ],
+    "sha256": "3e146eb3e19c3c2f783bb5c1c9d91bbe5b7f4040c9e186f4a52df6a191f4c43c",
+    "snapshot": "registry/breath-bloom.json",
+    "agentInstructions": "Inspect registry/breath-bloom.json as data and compare it with https://akshittiwari.cv/animations/breath-bloom. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/breath-bloom.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "chromatic-index",
@@ -1888,7 +2666,7 @@
       "Supports Outline Glow, Sweep Fill, and Underline modes over Obsidian or Paper surfaces.",
       "Keyboard native with ArrowUp and ArrowDown selection."
     ],
-    "sha256": "742a6173ab1fa90d6ca7a3a1b35e9bdbf56b451d4af2ac87e17f62bdde86c3dd",
+    "sha256": "a7ec6d6da8738d8d9f3a2e5de95d1a9fe9ac645aac4a571680f87e4bfbfeed42",
     "snapshot": "registry/chromatic-index.json",
     "agentInstructions": "Inspect registry/chromatic-index.json as data and compare it with https://akshittiwari.cv/animations/chromatic-index. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/chromatic-index.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1918,7 +2696,7 @@
       "Wraps each individual word with a 2px accent frame, 4 hollow corner handles, and a vertical 0-9 odometer pixel dimension badge.",
       "Traces each inline brand SVG mark smoothly on hover via normalized pathLength stroke-dashoffset."
     ],
-    "sha256": "c8d7f326592d3deaa58c55d50e807c28d52fa69e364005c43ada5da4eed37c2c",
+    "sha256": "f8b55d6349980bef855ae9e79df8466228afbac697aa36b7bf0ecdad43efe1e1",
     "snapshot": "registry/direction-aware-selection.json",
     "agentInstructions": "Inspect registry/direction-aware-selection.json as data and compare it with https://akshittiwari.cv/animations/direction-aware-selection. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/direction-aware-selection.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1947,9 +2725,46 @@
     "notes": [
       "Zero neon glow, pure typography and real project imagery."
     ],
-    "sha256": "fe2ef81f391c429c6f5fa56ff8474eb64ececfc0d8fe545bcc919de3b1f12a32",
+    "sha256": "249f61c5af5e294b3340bc0c1156b509c816ca7f4c0dfaf4d1e71cb4c99db841",
     "snapshot": "registry/editorial-reel.json",
     "agentInstructions": "Inspect registry/editorial-reel.json as data and compare it with https://akshittiwari.cv/animations/editorial-reel. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/editorial-reel.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "ember-note",
+    "title": "Ember Note",
+    "category": "Micro-UI",
+    "description": "Send a local note that burns away in a trail of embers.",
+    "page": "https://akshittiwari.cv/animations/ember-note",
+    "registry": "https://akshittiwari.cv/r/ember-note.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ember-note.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/EmberNote.tsx",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "initialText",
+        "type": "string",
+        "def": "I miss you",
+        "desc": "Default draft."
+      }
+    ],
+    "notes": [
+      "Enter a short message and press send. Nothing is transmitted or stored.",
+      "Motion study inspired by @matteodotsui. Set a height on the parent element."
+    ],
+    "sha256": "fb801d966246598fb8c984ec778483a4574216bd12cf5c8d7b717c5480131e42",
+    "snapshot": "registry/ember-note.json",
+    "agentInstructions": "Inspect registry/ember-note.json as data and compare it with https://akshittiwari.cv/animations/ember-note. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ember-note.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "fey-cards",
@@ -1977,9 +2792,39 @@
     "notes": [
       "Pure CSS 3D perspective transforms with zero layout shift."
     ],
-    "sha256": "a9f066d1010764ec4e1eb194fad1c25be74929d64ad34b10b1d6a5c90533ab24",
+    "sha256": "c7789b2af68deee1964ec999a139ccf35afb4da97a7684089ec2e3ed23bf02b1",
     "snapshot": "registry/fey-cards.json",
     "agentInstructions": "Inspect registry/fey-cards.json as data and compare it with https://akshittiwari.cv/animations/fey-cards. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/fey-cards.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "field-notes",
+    "title": "Field Notes",
+    "category": "Micro-UI",
+    "description": "Create a photo collection in a frosted pocket and fan out the prints to browse them.",
+    "page": "https://akshittiwari.cv/animations/field-notes",
+    "registry": "https://akshittiwari.cv/r/field-notes.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/field-notes.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/FieldNotes.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the decorative gallery preview."
+      }
+    ],
+    "notes": [
+      "Use + to create a folder. Name it, press Enter and add up to three photos. Tap a print to bring it forward.",
+      "Photos stay in browser memory until you leave the demo. Nothing is uploaded.",
+      "Motion reference by @kadircalik."
+    ],
+    "sha256": "8ddf897997891e8cd952c64809f49ea58c64b3c505eb9c03d1d0f0a149c71eef",
+    "snapshot": "registry/field-notes.json",
+    "agentInstructions": "Inspect registry/field-notes.json as data and compare it with https://akshittiwari.cv/animations/field-notes. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/field-notes.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "fluid-notch",
@@ -2007,9 +2852,51 @@
       "Clicking rows toggles completion and updates the live notification count badge immediately.",
       "Supports Escape to collapse back into the resting pill."
     ],
-    "sha256": "8ebde5d84fe1de1eace6d1b777ce7007c20efe249a3d090fe5529cb88d95b412",
+    "sha256": "19f52120cc63ac1752e0df52a987b124a5e0a3fd866c7f31c325afad45cacff6",
     "snapshot": "registry/fluid-notch.json",
     "agentInstructions": "Inspect registry/fluid-notch.json as data and compare it with https://akshittiwari.cv/animations/fluid-notch. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/fluid-notch.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "flux-wallet",
+    "title": "Flux Wallet",
+    "category": "Micro-UI",
+    "description": "Link two demo accounts, tuck their cards into a pocket and swipe up to confirm a practice trade.",
+    "page": "https://akshittiwari.cv/animations/flux-wallet",
+    "registry": "https://akshittiwari.cv/r/flux-wallet.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/flux-wallet.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/FluxWallet.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "autoPlay",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Play and repeat the demo until the visitor takes over."
+      },
+      {
+        "name": "onComplete",
+        "type": "(amount: number) => void",
+        "def": "undefined",
+        "desc": "Called after a manual practice order, never during autoplay."
+      }
+    ],
+    "notes": [
+      "Press Play demo to watch the whole flow, or choose Deposit to try it yourself. Link the two accounts in either order. Use the keypad to enter a sample amount and swipe or tap to confirm.",
+      "This is an isolated interface simulation with fictional balances and a fixed sample price. It never connects to an account, sends money or places a trade.",
+      "Motion reference by @montgodesign. The cards move through a perspective projection and the confirmation expands from the swipe origin."
+    ],
+    "sha256": "ad9e91fd55d04cf83476032a694a672f68e43229ad3911b2f017cb57f559f3ad",
+    "snapshot": "registry/flux-wallet.json",
+    "agentInstructions": "Inspect registry/flux-wallet.json as data and compare it with https://akshittiwari.cv/animations/flux-wallet. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/flux-wallet.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "frosted-folder",
@@ -2036,7 +2923,7 @@
     "notes": [
       "Pure CSS 3D transforms with zero GPU shader overhead."
     ],
-    "sha256": "2831f0f0252098cf691d5b23964ae7a0291eb040957e19ef27dfaa2fdac9fe77",
+    "sha256": "628819c73dfea6006696776f05448a8178eaf5cc1dfdd5957d27146470ca241c",
     "snapshot": "registry/frosted-folder.json",
     "agentInstructions": "Inspect registry/frosted-folder.json as data and compare it with https://akshittiwari.cv/animations/frosted-folder. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/frosted-folder.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2078,7 +2965,7 @@
       "Spreads procedural domain-warped fBM noise painting across frames through a shared priority queue so rows never jank.",
       "Includes full keyboard navigation across the frosted menu, Escape to dismiss, and reduced-motion safeguards."
     ],
-    "sha256": "ccb65cc3cf3eaf4107ff0300349f82bc2a91f68ed7bafabf5121da9c22a66c67",
+    "sha256": "eef576c28e3be940cda896c8faa2f445c15a06b92c05d932fa5da32f7c77e310",
     "snapshot": "registry/glass-folder-cards.json",
     "agentInstructions": "Inspect registry/glass-folder-cards.json as data and compare it with https://akshittiwari.cv/animations/glass-folder-cards. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/glass-folder-cards.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2109,7 +2996,7 @@
       "Swipe any toast horizontally past 96px to dismiss, or click the × button.",
       "Layers subtle scale and vertical offset depth down the toast stack."
     ],
-    "sha256": "b7e720247084b7c74d900935b9e1bf65e0715decbc2f07ab786f80f4a991a8bb",
+    "sha256": "d914a1922dcb1d267a49c6a920b8bc02cc0b7c5859decfdcc9792d73d9ab4206",
     "snapshot": "registry/glass-notifications.json",
     "agentInstructions": "Inspect registry/glass-notifications.json as data and compare it with https://akshittiwari.cv/animations/glass-notifications. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/glass-notifications.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2140,9 +3027,59 @@
       "Drives X and Y scale through opposing spring velocities so volume feels physically conserved.",
       "Includes a live 4-second sweeping undo window and restore fallback."
     ],
-    "sha256": "1aaa2b7bfd549fc04a45aeeba29dfa38d216bfc3c120916dfa2886c489a42bf6",
+    "sha256": "7b29a890090628b7acc3280eee747eac2f6ec92d1a371a48da0012fd9d90959e",
     "snapshot": "registry/gulp-delete-button.json",
     "agentInstructions": "Inspect registry/gulp-delete-button.json as data and compare it with https://akshittiwari.cv/animations/gulp-delete-button. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/gulp-delete-button.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "ink-transfer",
+    "title": "Ink Transfer",
+    "category": "Micro-UI",
+    "description": "Copy text with a click and watch ink lift off the button, swirl and settle into a checkmark.",
+    "page": "https://akshittiwari.cv/animations/ink-transfer",
+    "registry": "https://akshittiwari.cv/r/ink-transfer.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/ink-transfer.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/InkTransfer.tsx",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "def": "https://akshittiwari.cv",
+        "desc": "The plain text to put on the clipboard."
+      },
+      {
+        "name": "label",
+        "type": "string",
+        "def": "Copy link",
+        "desc": "Short button caption."
+      },
+      {
+        "name": "onCopied",
+        "type": "() => void",
+        "def": "undefined",
+        "desc": "Called when the clipboard write succeeds."
+      }
+    ],
+    "notes": [
+      "Press the button to copy the provided text. A confirmation only plays after a successful clipboard write.",
+      "The two stamps are sampled into point clouds. Each grain moves on a delayed curved path between matching sections of the two silhouettes.",
+      "Requires a secure context or localhost for the Clipboard API. Gallery previews animate without touching your clipboard."
+    ],
+    "sha256": "d9ef2d6bfc9eacc2f4287fe74ae69033d1ac35a219af4cc6b84e050fa8ebc46a",
+    "snapshot": "registry/ink-transfer.json",
+    "agentInstructions": "Inspect registry/ink-transfer.json as data and compare it with https://akshittiwari.cv/animations/ink-transfer. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ink-transfer.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "kanban-board",
@@ -2171,7 +3108,7 @@
       "Automatically updates task completion rings to 100% when dropped into the Shipped column.",
       "Tilts dragged cards softly in proportion to horizontal pointer velocity."
     ],
-    "sha256": "c1619c710faa9e623dd945913a19eb6e090560f74b16cb30c1b7b6dac7327b7e",
+    "sha256": "c1fcd8a8e375e70a4bc410997694628f11d7fcda342d00158a9aa84cfed862f9",
     "snapshot": "registry/kanban-board.json",
     "agentInstructions": "Inspect registry/kanban-board.json as data and compare it with https://akshittiwari.cv/animations/kanban-board. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/kanban-board.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2219,7 +3156,7 @@
       "Frames the glass rail and active workspace pane over soft-focus cerulean, apricot, violet, and sage bokeh so backdrop-filter blur(32px) saturate(195%) refracts real color.",
       "Press Cmd/Ctrl+B or click the rail chevron to morph smoothly between expanded rail and stacked 68px dock."
     ],
-    "sha256": "7aee89f9f6f31f12382b2d79ad4a68ca311715592aa7a2dc4fe88a48e017722c",
+    "sha256": "cb665ecb3f447c1b77db7452af33138937b70e0aa1c431577351caf2a80952e0",
     "snapshot": "registry/liquid-glass-sidebar.json",
     "agentInstructions": "Inspect registry/liquid-glass-sidebar.json as data and compare it with https://akshittiwari.cv/animations/liquid-glass-sidebar. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/liquid-glass-sidebar.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2248,7 +3185,7 @@
     "notes": [
       "Supports Code arrow, Minimal dashed arrow, and Blueprint window styles."
     ],
-    "sha256": "0ee62eb0d1effa6bc08e80b0ac81954a9a42ad3dc5fb0374aaa3e5e6ab56c502",
+    "sha256": "8595916570d28ff4f1875bbbe40237b3879013dace239a3ba71d971ce413136d",
     "snapshot": "registry/dmg-installer.json",
     "agentInstructions": "Inspect registry/dmg-installer.json as data and compare it with https://akshittiwari.cv/animations/dmg-installer. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/dmg-installer.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2278,7 +3215,7 @@
       "Uses real hand-plotted cubic Bezier double loops animated with stroke-dashoffset easing.",
       "Switch between Vermilion, Cobalt, Emerald, and Obsidian inks plus three editorial presets."
     ],
-    "sha256": "44e7ed547c196f198f59c6a8ab5cd05db7459d4b6da1ce36ecbfa9c1c9661f4b",
+    "sha256": "16e093a338f2f7885a7a93f3fbe1c00941f4061f73388424f5721667b5d17e49",
     "snapshot": "registry/marker-editorial.json",
     "agentInstructions": "Inspect registry/marker-editorial.json as data and compare it with https://akshittiwari.cv/animations/marker-editorial. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/marker-editorial.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2309,9 +3246,42 @@
       "Pairs a stiff leader spring with a softer trailing spring to deform the meniscus neck on drag.",
       "Keeps icons crisp above the SVG goo layer so glyphs never blur."
     ],
-    "sha256": "9750720b0b570f1e3f9289d6aec2dbfaf52dbae677ab1c582140b6525dda1b85",
+    "sha256": "ca1fbc0df67c4821a14092ab5a533996e5d7a5f3df834f0c3737435140219280",
     "snapshot": "registry/meniscus-tab-bar.json",
     "agentInstructions": "Inspect registry/meniscus-tab-bar.json as data and compare it with https://akshittiwari.cv/animations/meniscus-tab-bar. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/meniscus-tab-bar.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "mercury-send",
+    "title": "Mercury Send",
+    "category": "Micro-UI",
+    "description": "Watch a pool of polished metal gather around a paper plane, then collapse into a seal.",
+    "page": "https://akshittiwari.cv/animations/mercury-send",
+    "registry": "https://akshittiwari.cv/r/mercury-send.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/mercury-send.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MercurySend.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the decorative gallery preview."
+      }
+    ],
+    "notes": [
+      "Move the pointer over the surface, then click to send a simulated note. Click again to reset.",
+      "The capsule responds to the pointer and its own spring velocity. No network requests are made.",
+      "Motion reference by @seanaiux."
+    ],
+    "sha256": "429924c4d56304109dabdd9299ca9aa8cc8bafe723ac60139db6e2e4809ad2bc",
+    "snapshot": "registry/mercury-send.json",
+    "agentInstructions": "Inspect registry/mercury-send.json as data and compare it with https://akshittiwari.cv/animations/mercury-send. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/mercury-send.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "package-box",
@@ -2351,7 +3321,7 @@
       "Ported to zero-dependency React 19 with direct rAF DOM transform updates so clicking mid-flight reverses smoothly.",
       "Procedural SVG turbulence cardboard grain and 4-face CSS 3D shading derive automatically from one --box color token."
     ],
-    "sha256": "a7992702a5c0ed662700c4b0c50f2483a7bc0150b9459bb53a16fb8b1aceb19e",
+    "sha256": "d303fcf485b0525261d39bfb28fa393d3f8515a276eca0718cfcb82dbb6a4db4",
     "snapshot": "registry/package-box.json",
     "agentInstructions": "Inspect registry/package-box.json as data and compare it with https://akshittiwari.cv/animations/package-box. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/package-box.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2381,7 +3351,7 @@
       "Concentrates shimmering 4x4px squares toward the trailing edge and triggers a radial brightness burst on click.",
       "Pauses canvas rendering automatically when scrolled off-screen."
     ],
-    "sha256": "506ee0f47be8164d9e649540905b54b55c44238c3f5167928700f9c8c111344b",
+    "sha256": "d95f9da4ae99e825631e3341a05610488cbd7192dee40535532ebdc8f971c1ac",
     "snapshot": "registry/pixel-prompt-button.json",
     "agentInstructions": "Inspect registry/pixel-prompt-button.json as data and compare it with https://akshittiwari.cv/animations/pixel-prompt-button. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/pixel-prompt-button.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2418,7 +3388,7 @@
       "Switch between Corner & Fig, ZeroCarbon Lab, and Night Espresso receipts plus USD, INR, and EUR formats.",
       "Honors prefers-reduced-motion by snapping feed and tear transitions cleanly."
     ],
-    "sha256": "7b36ab0d68d2027c3b57a437ef27d1f091c30688cd144e54e2cef2d68a3c421c",
+    "sha256": "022e15614750b4a96838fc975ecd9c98f32cf4c4f0b5bb9522172bc0dcc7df34",
     "snapshot": "registry/receipt-printer.json",
     "agentInstructions": "Inspect registry/receipt-printer.json as data and compare it with https://akshittiwari.cv/animations/receipt-printer. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/receipt-printer.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2448,9 +3418,87 @@
       "Checkboxes overshoot crisply via cubic-bezier pop easing while strikethrough draws left-to-right.",
       "Clicking + transforms the FAB into an inline focused task composer."
     ],
-    "sha256": "f67030a37c2afffb6a77395ff18439e4d64d74c431edbf8b6099220917e5ccb7",
+    "sha256": "09993d924a3b4e7d7065e66781c7bff1d6d703547c73f3a5db6bf92e2aa482f4",
     "snapshot": "registry/reminders-card.json",
     "agentInstructions": "Inspect registry/reminders-card.json as data and compare it with https://akshittiwari.cv/animations/reminders-card. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/reminders-card.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "spectral-publish",
+    "title": "Spectral Publish",
+    "category": "Micro-UI",
+    "description": "Gather spectral dust around a publish button and watch it sweep along a progress rail.",
+    "page": "https://akshittiwari.cv/animations/spectral-publish",
+    "registry": "https://akshittiwari.cv/r/spectral-publish.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/spectral-publish.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SpectralPublish.tsx",
+      "components/ui/usePlate.ts",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "onComplete",
+        "type": "() => void",
+        "def": "undefined",
+        "desc": "Called after confirmation."
+      }
+    ],
+    "notes": [
+      "Move across the pill and click. The timeline simulates publication. Click again to reset.",
+      "Motion study inspired by @seanaiux. Set a height on the parent element."
+    ],
+    "sha256": "c3f217497a504a50f8b4c0213d669cbb962cac998db367b5aa4f96ea906e249f",
+    "snapshot": "registry/spectral-publish.json",
+    "agentInstructions": "Inspect registry/spectral-publish.json as data and compare it with https://akshittiwari.cv/animations/spectral-publish. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/spectral-publish.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "split-reward",
+    "title": "Split Reward",
+    "category": "Micro-UI",
+    "description": "Split an engraved referral ticket into two matching rewards.",
+    "page": "https://akshittiwari.cv/animations/split-reward",
+    "registry": "https://akshittiwari.cv/r/split-reward.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/split-reward.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SplitReward.tsx",
+      "components/ui/usePlate.ts",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "onInvite",
+        "type": "() => void",
+        "def": "undefined",
+        "desc": "Called when the reward splits."
+      }
+    ],
+    "notes": [
+      "Tap to split a fictional bonus, then tap again to reset.",
+      "Motion study inspired by @marten_maxxx. Set a height on the parent element."
+    ],
+    "sha256": "d25c1d46b25a01036cd2e6ff5006d742ec0b4b61f89763a0264423f6e67568d5",
+    "snapshot": "registry/split-reward.json",
+    "agentInstructions": "Inspect registry/split-reward.json as data and compare it with https://akshittiwari.cv/animations/split-reward. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/split-reward.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "status-dropdown",
@@ -2479,7 +3527,7 @@
       "Measures exact bounding rects of source and target dots at click time for seamless cross-element flight.",
       "Supports keyboard shortcuts 1 through 4 and Escape."
     ],
-    "sha256": "661dcc114d0f763e002d51a571fbf06a531d6560c16b65a348a5c00906aedbb5",
+    "sha256": "fa56515fe6305837b479a4bdf7a35a2f76bb609531801c5fb4c0b86f85e30143",
     "snapshot": "registry/status-dropdown.json",
     "agentInstructions": "Inspect registry/status-dropdown.json as data and compare it with https://akshittiwari.cv/animations/status-dropdown. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/status-dropdown.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2522,9 +3570,47 @@
       "Includes roving keyboard focus across triggers with ArrowUp, ArrowDown, Home, and End.",
       "Sliding hairline rail and hover surface highlight unify every row into one cohesive instrument."
     ],
-    "sha256": "7ec1b505b20cb503bf21328aead32cd6b207145942fe9e5ae29b902b3a86378d",
+    "sha256": "0fcce74fd301325d74c33f486703fba10377ed1e4504a831754699e3cf4bfe1c",
     "snapshot": "registry/unfold-accordion.json",
     "agentInstructions": "Inspect registry/unfold-accordion.json as data and compare it with https://akshittiwari.cv/animations/unfold-accordion. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/unfold-accordion.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "wind-sync",
+    "title": "Wind Sync",
+    "category": "Micro-UI",
+    "description": "Travel inside a sync button to a hillside of spinning paper pinwheels.",
+    "page": "https://akshittiwari.cv/animations/wind-sync",
+    "registry": "https://akshittiwari.cv/r/wind-sync.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/wind-sync.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/WindSync.tsx",
+      "components/ui/usePlate.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      },
+      {
+        "name": "onComplete",
+        "type": "() => void",
+        "def": "undefined",
+        "desc": "Called after confirmation."
+      }
+    ],
+    "notes": [
+      "Tap to run the sync preview. Depth controls each windmill’s scale and velocity.",
+      "Motion study inspired by @Dhruxvsharma. Set a height on the parent element."
+    ],
+    "sha256": "df606d94249a59f2cdd24b497e12760890b41e64a65cbe0a0060172a07d3b464",
+    "snapshot": "registry/wind-sync.json",
+    "agentInstructions": "Inspect registry/wind-sync.json as data and compare it with https://akshittiwari.cv/animations/wind-sync. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/wind-sync.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "chaos-pendulum",
@@ -2552,7 +3638,7 @@
       "Choose Chaos, Flower, or Orbit initial conditions for distinct harmonic attractors.",
       "Honors prefers-reduced-motion by pausing integration on the opening geometry."
     ],
-    "sha256": "965fd903aa0a875328709569ac9cbee495f223cf809125214f0f2d06111f139a",
+    "sha256": "154bfbe980dbdae5daef99c1095f7df1b9984e5ad74a690cf489cc71ca96c1a4",
     "snapshot": "registry/chaos-pendulum.json",
     "agentInstructions": "Inspect registry/chaos-pendulum.json as data and compare it with https://akshittiwari.cv/animations/chaos-pendulum. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/chaos-pendulum.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2582,9 +3668,120 @@
       "Displaced dots flash emerald as shockwaves travel outward, then settle back via smooth exponential damping.",
       "Adapts automatically between dark obsidian and warm-paper themes."
     ],
-    "sha256": "7d3a137d27e802f9bb96f0dc6d5882938c9b27c3e5d032dc534a722ea8f75396",
+    "sha256": "bb195706109321931556b0d89938ea198628d8e5c065dacac6ac603ce4cd7728",
     "snapshot": "registry/dithered-particles.json",
     "agentInstructions": "Inspect registry/dithered-particles.json as data and compare it with https://akshittiwari.cv/animations/dithered-particles. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/dithered-particles.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "material-garden",
+    "title": "Material Garden",
+    "category": "Physics",
+    "description": "Experiment with six tactile miniatures, from a koi pond to a thread flower.",
+    "page": "https://akshittiwari.cv/animations/material-garden",
+    "registry": "https://akshittiwari.cv/r/material-garden.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/material-garden.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MaterialGarden.tsx",
+      "components/ui/usePlate.ts",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the non-interactive gallery preview."
+      }
+    ],
+    "notes": [
+      "Tap a tile to change it or use Enter to cycle through the set. A seeded fiber texture is cached across frames.",
+      "Motion study inspired by @dariosolenne. Set a height on the parent element."
+    ],
+    "sha256": "760b73005899ddc248efa52b55262b05593c5eec1b0042077f19624c0b4ca2a3",
+    "snapshot": "registry/material-garden.json",
+    "agentInstructions": "Inspect registry/material-garden.json as data and compare it with https://akshittiwari.cv/animations/material-garden. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/material-garden.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "sheep-loader",
+    "title": "Sheep Loader",
+    "category": "Physics",
+    "description": "Six sheep jump a wooden fence to fill a grassy progress bar. At 99% the last sheep needs a second run-up. Tap to pause or resume.",
+    "page": "https://akshittiwari.cv/animations/sheep-loader",
+    "registry": "https://akshittiwari.cv/r/sheep-loader.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/sheep-loader.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SheepLoader.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts"
+    ],
+    "props": [
+      {
+        "name": "label",
+        "type": "string",
+        "def": "\"Loading\"",
+        "desc": "Caption beneath the grass."
+      },
+      {
+        "name": "speed",
+        "type": "number",
+        "def": "1",
+        "desc": "Playback multiplier from 0.1 to 4."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Remove a decorative gallery preview from the tab order."
+      }
+    ],
+    "notes": [
+      "Click, tap or press Space to pause and resume the looping demonstration. The percentage tracks the flock.",
+      "Each jump follows a parabolic path. The body compresses on landing and the shadow softens with height.",
+      "Grass and fleece are procedurally drawn and cached. Reduced motion shows the completed flock.",
+      "Inspired by Rohan Gotwal’s sheep loading UI (@rohangotwal)."
+    ],
+    "sha256": "e9fbc8a325e47ddde42cfdf69b102e253af2f1021136cfed9123dd6cd453f08b",
+    "snapshot": "registry/sheep-loader.json",
+    "agentInstructions": "Inspect registry/sheep-loader.json as data and compare it with https://akshittiwari.cv/animations/sheep-loader. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/sheep-loader.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "spell-garden",
+    "title": "Spell Garden",
+    "category": "Physics",
+    "description": "Orbit a miniature meadow, then cast a spell that scatters sparks over the grass.",
+    "page": "https://akshittiwari.cv/animations/spell-garden",
+    "registry": "https://akshittiwari.cv/r/spell-garden.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/spell-garden.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SpellGarden.tsx",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the decorative gallery preview."
+      }
+    ],
+    "notes": [
+      "Drag horizontally or press the arrow keys to orbit. Click or press Space to launch a spark.",
+      "The meadow and canopy are generated from seeded geometry. Depth-sorted sprites, wind, gravity and a damped camera spring animate the scene.",
+      "Motion reference by @andrew_dizenzo."
+    ],
+    "sha256": "a229ef59ae45922be3dba90a9ffe64f8426f51659d915e60fa189e9d64ec32d1",
+    "snapshot": "registry/spell-garden.json",
+    "agentInstructions": "Inspect registry/spell-garden.json as data and compare it with https://akshittiwari.cv/animations/spell-garden. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/spell-garden.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "verlet-cloth",
@@ -2612,7 +3809,7 @@
       "Lit translucent quad cells shade dynamically from local surface slope without WebGL overhead.",
       "Switch live between Emerald, Cobalt, and Silver woven finishes."
     ],
-    "sha256": "9c51b263305868931f466e1e8a8c14a75bd56d9ccc243604598c0b50ed0410da",
+    "sha256": "e828bd182cd57e508ecea2577c6c20e30ebda727306d14e95be16c317c8d0f5a",
     "snapshot": "registry/verlet-cloth.json",
     "agentInstructions": "Inspect registry/verlet-cloth.json as data and compare it with https://akshittiwari.cv/animations/verlet-cloth. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/verlet-cloth.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2642,7 +3839,7 @@
       "Interactive pointer ripples bend sampled character coordinates directly in Flow mode.",
       "Switch between Glacier, Matrix, Amber, and Mono palettes over your own local art."
     ],
-    "sha256": "5329a8e6c2707c8736d69a98c3126d308aaa6f6e57251289f3b802d334590334",
+    "sha256": "d83ab86efb1945d79390fb57eedd099a3726c682bdcb20ece0754e8e3bf3ed30",
     "snapshot": "registry/ascii-flow.json",
     "agentInstructions": "Inspect registry/ascii-flow.json as data and compare it with https://akshittiwari.cv/animations/ascii-flow. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ascii-flow.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2678,7 +3875,7 @@
       "Hovering lifts local luminance under the cursor with a gentle wave shimmer; off-screen tabs pause automatically.",
       "Drop or upload any local photo in the docs view without uploading a single byte to any server."
     ],
-    "sha256": "9fb2334a5e138f24bcd037df5812344cb2649f8734542fcb919d99419e24a66e",
+    "sha256": "dfb327f786eee2b90833742266415535241777d8fce58016c74985ad7766a4fc",
     "snapshot": "registry/image-dithering.json",
     "agentInstructions": "Inspect registry/image-dithering.json as data and compare it with https://akshittiwari.cv/animations/image-dithering. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/image-dithering.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2709,7 +3906,7 @@
       "Includes both the warm Interstellar amber accretion ramp and the desaturated Obsidian monochrome mode with Copy Fade.",
       "Move pointer to orbit the horizon camera smoothly; pauses off-screen via IntersectionObserver."
     ],
-    "sha256": "cedcaa660adbd86e2c5196dcd9c9964d9d00601cc254f6c3f1f99294b26c4248",
+    "sha256": "a84742e76f2abc6b542f879a4f3afb4b0040bb50556257556538f17fd0a99861",
     "snapshot": "registry/black-hole.json",
     "agentInstructions": "Inspect registry/black-hole.json as data and compare it with https://akshittiwari.cv/animations/black-hole. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/black-hole.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2740,7 +3937,7 @@
       "Uses glCanvas.ts for clean WebGL context lifecycle under React 19 Strict Mode.",
       "Renders a 5-layer burn edge (sepia scorch, charcoal soot, amber glow, cream-white lip, smoke veil) with orange sparks and drifting ash flakes."
     ],
-    "sha256": "89603e48b8a9e3d2cc3a8831d2b40217c337d924df5dc10b47c4d03435acc857",
+    "sha256": "3912ad97a932ada88bc7d1d335f70ff8c06899a1a9241b274488b04340508c19",
     "snapshot": "registry/burn-carousel.json",
     "agentInstructions": "Inspect registry/burn-carousel.json as data and compare it with https://akshittiwari.cv/animations/burn-carousel. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/burn-carousel.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2770,7 +3967,7 @@
       "Slices edge columns of each real portfolio portrait into deterministic square tiles that drift, shrink, and fade cleanly into obsidian black.",
       "Supports pointer drag with exponential velocity decay and reduced-motion pause."
     ],
-    "sha256": "26072517f8d059519f525f1a1b6d67ffc29d2c52bd8b6cc9cfd15f2bc5839dfd",
+    "sha256": "070422f2bf843a249b2c4177aa41b4756b10e174adf9f2c134a40151c0d235d3",
     "snapshot": "registry/disintegrating-gallery.json",
     "agentInstructions": "Inspect registry/disintegrating-gallery.json as data and compare it with https://akshittiwari.cv/animations/disintegrating-gallery. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/disintegrating-gallery.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2801,7 +3998,7 @@
       "Click anywhere to emit damped concentric shockwave ripples across the spikes.",
       "Runs smoothly in WebGL1 with capped DPR and off-screen IntersectionObserver pause."
     ],
-    "sha256": "80c5b71609360628bd46aa0bdb7e667a6e00f19b27de1846da8f6694dcc16da7",
+    "sha256": "bdce9b202c237c119d588157ff75ee280ae0c1d6cd4da8f7f7da83ed9982080d",
     "snapshot": "registry/ferrofluid-field.json",
     "agentInstructions": "Inspect registry/ferrofluid-field.json as data and compare it with https://akshittiwari.cv/animations/ferrofluid-field. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ferrofluid-field.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2838,7 +4035,7 @@
       "Separates R/G/B sampling offsets along steep rib edges for authentic chromatic glass dispersion.",
       "Gracefully falls back to Canvas 2D stripe refraction if WebGL is unavailable and respects prefers-reduced-motion."
     ],
-    "sha256": "feea6ed7d39b0cf9526c10600d30f6150e955d9de876e421e7bd19a50b161f97",
+    "sha256": "db97c6dd9cee2addcfd15dee6e17ac7321793a8a2e65c10f716216d1ab4d433f",
     "snapshot": "registry/fluted-glass.json",
     "agentInstructions": "Inspect registry/fluted-glass.json as data and compare it with https://akshittiwari.cv/animations/fluted-glass. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/fluted-glass.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2869,7 +4066,7 @@
       "Computes multi-order reflection diffraction from screen-space partial derivatives (dFdx/dFdy) for zoom-independent micro-grooves.",
       "Includes a graceful fallback message on devices without WebGL2 support."
     ],
-    "sha256": "b0c0705795cb9c02b0475c239c5e5db002788fda7d7048862e8f8b9d8cb27bbe",
+    "sha256": "42dc0aeaba42ced57e906ec4fd912b6e9313e161a8dedd9a20c91359a9b1c16e",
     "snapshot": "registry/holographic-card.json",
     "agentInstructions": "Inspect registry/holographic-card.json as data and compare it with https://akshittiwari.cv/animations/holographic-card. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/holographic-card.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2900,7 +4097,7 @@
       "Separates R/G/B samples right along the meniscus ridge for wet optical refraction without extra post-processing passes.",
       "Automatically pauses off-screen via IntersectionObserver."
     ],
-    "sha256": "65aa9788f8ea8f49557ccc0a0902f8e1b28406b2c637aacffd3eef449398b2fc",
+    "sha256": "660c168db5c8ad56381d33f0417960c8b4c756ae11ae3705013a2225e601a3cb",
     "snapshot": "registry/liquid-carousel.json",
     "agentInstructions": "Inspect registry/liquid-carousel.json as data and compare it with https://akshittiwari.cv/animations/liquid-carousel. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/liquid-carousel.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2931,7 +4128,7 @@
       "Drag or use arrow keys to orbit around the molten casting; press Space to play or pause the 16-second loop.",
       "Scrub directly through gathering, brazing, cooling steel, and remelting phases in the docs studio."
     ],
-    "sha256": "a48f48f4b6d23e2ad7ad5e492a2fbd1c6a2cb01d7492d00beb6c43839135ce79",
+    "sha256": "ce355a7eff3f281504fddc3cfe32930c6cd89266f841d4474b986dca21e5ef43",
     "snapshot": "registry/liquid-metal-foundry.json",
     "agentInstructions": "Inspect registry/liquid-metal-foundry.json as data and compare it with https://akshittiwari.cv/animations/liquid-metal-foundry. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/liquid-metal-foundry.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2961,7 +4158,7 @@
       "Paints tears into a coarse CPU float field uploaded as an R8 texture every frame, then roughens edges with 3-channel procedural fibre/rim/fleck noise.",
       "Includes graceful fallback messaging if WebGL2 is unavailable."
     ],
-    "sha256": "d0e56e03927ab77482a24205ec4a4f2ce46ec45ff1a3953c35da3cd88da33a50",
+    "sha256": "34482b289f1677c19e43c4589d9ba913df153c7a5c6a334a5bc45d84e53829fe",
     "snapshot": "registry/paper-tear.json",
     "agentInstructions": "Inspect registry/paper-tear.json as data and compare it with https://akshittiwari.cv/animations/paper-tear. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/paper-tear.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -3009,7 +4206,7 @@
       "Projects connected crest plumes, torso-to-tail coverts, breaching dolphin arc, and V-dihedral butterfly wings through one depth-sorted camera.",
       "Supports drag orbit, scroll zoom, arrow keys, double-click reset, and clips the turntable ring cleanly above the control pill."
     ],
-    "sha256": "dab09a9f2c8c0d860373dfbd682c48342e96dd8329b08984a916b2c8b4d02caf",
+    "sha256": "21a97754e5262a80fdaf26c1197befd116a4a13fc9bd7d61fd39fe63c4ab1afc",
     "snapshot": "registry/pixel-creatures.json",
     "agentInstructions": "Inspect registry/pixel-creatures.json as data and compare it with https://akshittiwari.cv/animations/pixel-creatures. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/pixel-creatures.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -3039,7 +4236,7 @@
       "Drives seven counter-rotating conic gradients via typed @property --smoothui-siri-angle for liquid internal churn.",
       "Higher amplitude tightens blur and scales the sphere smoothly according to each AI state preset."
     ],
-    "sha256": "966f48f9574f1c4ce2620f0af61e88a93ca65eaa8cf419c1a7e75f610a27d859",
+    "sha256": "59392b8e6f20aa7cf9221a80f2603ae33e17e86f982f3c51c83492aa676214b9",
     "snapshot": "registry/siri-orb.json",
     "agentInstructions": "Inspect registry/siri-orb.json as data and compare it with https://akshittiwari.cv/animations/siri-orb. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/siri-orb.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -3070,7 +4267,7 @@
       "Automatically syncs dark and warm-paper backgrounds with your document theme.",
       "Includes live IOR (1.10 to 2.33), Rainbow intensity, Bloom halo, and theme toggle in the docs studio."
     ],
-    "sha256": "35d1d18077639fc2b10de0c36bcc03fc84c5b7c0242471f66ac33c5066df12f9",
+    "sha256": "01c06a387eaaa0f2e4f2023e043d444b76fe30c738ce811eecceabcd23d6c4c2",
     "snapshot": "registry/v-prism.json",
     "agentInstructions": "Inspect registry/v-prism.json as data and compare it with https://akshittiwari.cv/animations/v-prism. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/v-prism.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -3100,7 +4297,7 @@
       "Caps rendering at 40fps with exponential smoothing on amplitude and pointer plume pressure.",
       "Supports typing prompts in idle mode, submitting straight into processing, and canceling back to idle."
     ],
-    "sha256": "657ae286319ca37312af200f39bc77232c3ff3c6aa57562312b093c152564e49",
+    "sha256": "ff6d20eb0d8b79c59d413e32ccb9850cd74fe5f439ac0f035c39f0bb5c969921",
     "snapshot": "registry/voice-bloom.json",
     "agentInstructions": "Inspect registry/voice-bloom.json as data and compare it with https://akshittiwari.cv/animations/voice-bloom. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/voice-bloom.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -3131,7 +4328,7 @@
       "Composites screen-blended moving radial plasma lobes inside a harmonic wobbly clip path.",
       "Pauses rendering automatically via IntersectionObserver when scrolled off-screen."
     ],
-    "sha256": "397f51d558985f2b26bd226386e188627386083f9e6f510abaac298470304db9",
+    "sha256": "554b623098110a52f6993810e6d8c930978fec635dd94390e0fe8eab077dd51d",
     "snapshot": "registry/voice-orb.json",
     "agentInstructions": "Inspect registry/voice-orb.json as data and compare it with https://akshittiwari.cv/animations/voice-orb. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/voice-orb.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -3173,47 +4370,49 @@
       "Drag the center of any sticker to reposition, pull its bottom-right corner to peel back, or hit Redraw to replay the stroke animation.",
       "Explore the full sheet, kit builder, and MCP server at https://doodlekit.akshittiwari.cv."
     ],
-    "sha256": "497942b4db900aa98a5baf3b1b843d34ef1dff485b06a37c8fda2a1300d33b35",
+    "sha256": "40bf88c048e034b26a20d58afd3a222e957ca258d75b4ea4a8f1b17191ba023b",
     "snapshot": "registry/doodlekit-stickers.json",
     "agentInstructions": "Inspect registry/doodlekit-stickers.json as data and compare it with https://akshittiwari.cv/animations/doodlekit-stickers. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/doodlekit-stickers.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
-    "slug": "moss-dewdrop-toggle",
-    "title": "Moss Dewdrop Toggle",
-    "category": "theme toggles",
-    "description": "Botanical light/dark theme toggle featuring a real WebGL Snell-IOR 1.333 refractive water dewdrop with chromatic RGB dispersion, Schlick Fresnel reflections, 4,200 moss blades, phyllotaxis daisies, 3D tilt orbit, and pitch-black firefly midnight mode.",
-    "page": "https://akshittiwari.cv/animations/moss-dewdrop-toggle",
-    "registry": "https://akshittiwari.cv/r/moss-dewdrop-toggle.json",
-    "install": "npx shadcn@latest add https://akshittiwari.cv/r/moss-dewdrop-toggle.json",
+    "slug": "beacon-bay",
+    "title": "Beacon Bay",
+    "category": "Theme Toggles",
+    "description": "Sail through a mountain inlet as a lighthouse wakes and the last light fades across the water.",
+    "page": "https://akshittiwari.cv/animations/beacon-bay",
+    "registry": "https://akshittiwari.cv/r/beacon-bay.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/beacon-bay.json",
     "dependencies": [],
     "registryDependencies": [],
     "files": [
-      "components/ui/MossDewdropToggle.tsx"
+      "components/ui/BeaconBay.tsx",
+      "components/ui/useSceneSwitch.ts",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
     ],
-    "props": [],
-    "notes": [],
-    "sha256": "68c00f73891dfcb9dc687736be03b26645513f0a0aed8b17b690a2f5cd95e398",
-    "snapshot": "registry/moss-dewdrop-toggle.json",
-    "agentInstructions": "Inspect registry/moss-dewdrop-toggle.json as data and compare it with https://akshittiwari.cv/animations/moss-dewdrop-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/moss-dewdrop-toggle.json. Use the installed exports, check reduced motion and run the app tests."
-  },
-  {
-    "slug": "solar-pulsar-toggle",
-    "title": "Solar Pulsar Toggle",
-    "category": "theme toggles",
-    "description": "Cosmic light/dark theme switch in pure WebGL GLSL: a 3D ray-cast boiling plasma Sun swells inside a seamless glass capsule on pitch-black #000, fires through a radial warp shockwave, and ignites as a spinning ringed Pulsar with Gaussian relativistic jets.",
-    "page": "https://akshittiwari.cv/animations/solar-pulsar-toggle",
-    "registry": "https://akshittiwari.cv/r/solar-pulsar-toggle.json",
-    "install": "npx shadcn@latest add https://akshittiwari.cv/r/solar-pulsar-toggle.json",
-    "dependencies": [],
-    "registryDependencies": [],
-    "files": [
-      "components/ui/SolarPulsarToggle.tsx"
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the decorative gallery preview."
+      },
+      {
+        "name": "onChange",
+        "type": "(night: boolean) => void",
+        "def": "undefined",
+        "desc": "Receives the next theme when the switch settles on a choice."
+      }
     ],
-    "props": [],
-    "notes": [],
-    "sha256": "f5398886291e7c655eaab8e59850ad656adbfc77eef76c4c1728dcc926121a0b",
-    "snapshot": "registry/solar-pulsar-toggle.json",
-    "agentInstructions": "Inspect registry/solar-pulsar-toggle.json as data and compare it with https://akshittiwari.cv/animations/solar-pulsar-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/solar-pulsar-toggle.json. Use the installed exports, check reduced motion and run the app tests."
+    "notes": [
+      "Drag or tap to change the time of day. Space also flips the switch.",
+      "Layered ridgelines, reflected light and waves are drawn procedurally.",
+      "Motion reference by @Snorlxz."
+    ],
+    "sha256": "b0e81dd0a0211fff59b8d862898681380eacd59050549d569ffaccedf00da1c5",
+    "snapshot": "registry/beacon-bay.json",
+    "agentInstructions": "Inspect registry/beacon-bay.json as data and compare it with https://akshittiwari.cv/animations/beacon-bay. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/beacon-bay.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "dandelion-toggle",
@@ -3239,9 +4438,78 @@
     "notes": [
       "Airy upward buoyancy and lateral sine breeze carry detached dandelion seeds cleanly across the canvas."
     ],
-    "sha256": "ad929c1d48243b0ee1e00c5fe7f72bb03cc841c4968e82886a27863ea7cfb472",
+    "sha256": "718faeed4524a3957d9ac15ef5b70cc09445810cfbf1104b09662858cb166582",
     "snapshot": "registry/dandelion-toggle.json",
     "agentInstructions": "Inspect registry/dandelion-toggle.json as data and compare it with https://akshittiwari.cv/animations/dandelion-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/dandelion-toggle.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "iris-glass",
+    "title": "Iris Glass",
+    "category": "Theme Toggles",
+    "description": "Slide a clear lens over folds of satin as the light shifts from champagne to midnight.",
+    "page": "https://akshittiwari.cv/animations/iris-glass",
+    "registry": "https://akshittiwari.cv/r/iris-glass.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/iris-glass.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/IrisGlass.tsx",
+      "components/ui/useSceneSwitch.ts",
+      "components/ui/motionMath.ts",
+      "components/ui/motionCanvas.ts",
+      "components/ui/drawKit.ts"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use the decorative gallery preview."
+      },
+      {
+        "name": "onChange",
+        "type": "(night: boolean) => void",
+        "def": "undefined",
+        "desc": "Receives the next theme when the switch settles on a choice."
+      }
+    ],
+    "notes": [
+      "Drag the lens, click the switch or press Space. Connect onChange to your theme.",
+      "A spring couples the glass to the pointer while reflected light follows the lens.",
+      "Motion reference by @visualexplr."
+    ],
+    "sha256": "afedba8c03b428ba39e9e853af0987586ea963cfe0c2620f385946a1dc8eb4ff",
+    "snapshot": "registry/iris-glass.json",
+    "agentInstructions": "Inspect registry/iris-glass.json as data and compare it with https://akshittiwari.cv/animations/iris-glass. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/iris-glass.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "moss-dewdrop-toggle",
+    "title": "Moss Dewdrop Toggle",
+    "category": "Theme Toggles",
+    "description": "Botanical light/dark theme toggle featuring a real WebGL Snell-IOR 1.333 refractive water dewdrop with chromatic RGB dispersion, Schlick Fresnel reflections, 4,200 moss blades, phyllotaxis daisies, 3D tilt orbit, and pitch-black firefly midnight mode.",
+    "page": "https://akshittiwari.cv/animations/moss-dewdrop-toggle",
+    "registry": "https://akshittiwari.cv/r/moss-dewdrop-toggle.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/moss-dewdrop-toggle.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MossDewdropToggle.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Auto-cycles in gallery cards; drag or click the dewdrop and toggle Tilt 3D View in full mode."
+      }
+    ],
+    "notes": [
+      "Uses an offscreen multi-pass moss buffer plus concentric magnified lens draws and Fresnel softbox window highlights to emulate IOR 1.333 refraction without Three.js.",
+      "Includes spring-damped travel, velocity-driven squash-and-stretch, impact water splash droplets, 3D oblique orbit drag, and retracting daisies and fern fronds."
+    ],
+    "sha256": "54d7adc216ea3adef7bcef7020a85057d24ee59916c9d9a49a7f27a32ecc0db8",
+    "snapshot": "registry/moss-dewdrop-toggle.json",
+    "agentInstructions": "Inspect registry/moss-dewdrop-toggle.json as data and compare it with https://akshittiwari.cv/animations/moss-dewdrop-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/moss-dewdrop-toggle.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "blossom-toggle",
@@ -3267,9 +4535,38 @@
     "notes": [
       "Part of the OrganicThemeToggles family alongside SunflowerToggle and DandelionToggle."
     ],
-    "sha256": "32db26a69aa5fe152d60dc2c1b8627bed7b0654f520e33feeb87cdc0d92a47b9",
+    "sha256": "c7135e3670bca52d3adf3f4e0c4bf591c04be4b06e455f6ae0409dc831b85095",
     "snapshot": "registry/blossom-toggle.json",
     "agentInstructions": "Inspect registry/blossom-toggle.json as data and compare it with https://akshittiwari.cv/animations/blossom-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/blossom-toggle.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "solar-pulsar-toggle",
+    "title": "Solar Pulsar Toggle",
+    "category": "Theme Toggles",
+    "description": "Cosmic light/dark theme switch in pure WebGL GLSL: a 3D ray-cast boiling plasma Sun swells inside a seamless glass capsule on pitch-black #000, fires through a radial warp shockwave, and ignites as a spinning ringed Pulsar with Gaussian relativistic jets.",
+    "page": "https://akshittiwari.cv/animations/solar-pulsar-toggle",
+    "registry": "https://akshittiwari.cv/r/solar-pulsar-toggle.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/solar-pulsar-toggle.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SolarPulsarToggle.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Auto-cycles inside gallery cards; click or press Space/Enter to trigger the cosmic transition."
+      }
+    ],
+    "notes": [
+      "Pre-bakes seamless fBM solar granulation and multi-octave deep-space nebula textures offscreen so the 5-act transition runs cleanly at high frame rates.",
+      "Custom smooth metaball capsule outline stretches organically around the swelling Sun before dissolving for the hyperspace star-streak warp."
+    ],
+    "sha256": "07eefeb4fb57472c8013369357317df4450595422a73d4941ee66f33c3321ff4",
+    "snapshot": "registry/solar-pulsar-toggle.json",
+    "agentInstructions": "Inspect registry/solar-pulsar-toggle.json as data and compare it with https://akshittiwari.cv/animations/solar-pulsar-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/solar-pulsar-toggle.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "sunflower-toggle",
@@ -3296,7 +4593,7 @@
       "Uses real wheel rotation (arc length / radius), critically damped spring travel, gravity + sinusoidal air-drag petal flutter, and phyllotaxis seed packing.",
       "Toggling back to Light rolls the moon home while all 14 petals spring-bloom back outward."
     ],
-    "sha256": "7673c1ed5a24ae86e7a7b7c54a1e910d85c1f2b57a9823c11512a43e1db0f16d",
+    "sha256": "a7390dbce88c7bf9f6ac3dab4dd39b666d3efd16410187af5399f0325685d3cb",
     "snapshot": "registry/sunflower-toggle.json",
     "agentInstructions": "Inspect registry/sunflower-toggle.json as data and compare it with https://akshittiwari.cv/animations/sunflower-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/sunflower-toggle.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -3339,7 +4636,7 @@
       "Falls back instantaneously to the new theme when prefers-reduced-motion is enabled.",
       "Pauses idle animation automatically when scrolled off-screen or on hidden tabs."
     ],
-    "sha256": "81245f60d62917317ed947899cfe70f4aadde0f405d1eecf3ba28664042741e4",
+    "sha256": "1a5e937b0f59be94af59d5e888de7bdfdee8304c8fdd45e860efcf6b20861ab0",
     "snapshot": "registry/symbiote-wipe.json",
     "agentInstructions": "Inspect registry/symbiote-wipe.json as data and compare it with https://akshittiwari.cv/animations/symbiote-wipe. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/symbiote-wipe.json. Use the installed exports, check reduced motion and run the app tests."
   }

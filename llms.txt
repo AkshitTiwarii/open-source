@@ -4,6 +4,10 @@
 
 Use [catalog.json](./catalog.json) for tested gallery versions, entry points, source availability and Pocket Worlds checksums. A private repository requires access. Prefer its linked demo, package or release. Never derive a package name from a display name.
 
+## Remote discovery
+
+Connect at https://akshittiwari.cv/connect for read-only access to search_catalog, get_animation and get_project. Always review the requested source and ask before editing or installing. Offline discovery also works without a login.
+
 ## Published npm packages
 
 - [Latest releases](./npm.json) — authoritative hub index for public npm installs, tags, dependencies, published files and per-release agent instructions.
@@ -14,7 +18,7 @@ Run `npm run catalog` to list project IDs or `node scripts/catalog.mjs chartcoal
 
 ## Website animations
 
-- [Animation catalog](./animations.json) — 103 exact pages, shadcn commands, source URLs, offline snapshots, dependencies, props and per-animation agent instructions.
+- [Animation catalog](./animations.json) — 135 exact pages, shadcn commands, source URLs, offline snapshots, dependencies, props and per-animation agent instructions.
 - [Animation directory](./docs/ANIMATIONS.md) — setup and commands.
 - [Live gallery](https://akshittiwari.cv/animations) — check new entries here.
 - [Lookup CLI](./scripts/animation.mjs) — run `node scripts/animation.mjs show contribution-skyline` or replace show with source for verified code.
@@ -79,3 +83,20 @@ Run `npm run catalog` to list project IDs or `node scripts/catalog.mjs chartcoal
 - [Project guide](./docs/PROJECTS.md) — first tasks, limitations, source visibility and licensing.
 - [Tour](./docs/TOUR.md) — text alternative to the onboarding film.
 - [Hub license](./LICENSE) — MIT for original code and documentation.
+
+## Library documentation
+
+- [Pocket Worlds](https://akshittiwari.cv/libraries/pocket-worlds)
+- [Presence](https://akshittiwari.cv/libraries/presence-room)
+- [Blinkkin](https://akshittiwari.cv/libraries/blinkkin)
+- [Doodlekit](https://akshittiwari.cv/libraries/doodlekit)
+- [Holofoil](https://akshittiwari.cv/libraries/holofoil)
+- [Partenza](https://akshittiwari.cv/libraries/partenza)
+- [Penned](https://akshittiwari.cv/libraries/penned)
+- [Chartcoal](https://akshittiwari.cv/libraries/chartcoal)
+- [Keyart](https://akshittiwari.cv/libraries/keyart)
+- [Lunetta](https://akshittiwari.cv/libraries/lunetta)
+- [Decoupage](https://akshittiwari.cv/libraries/decoupage)
+- [Toran](https://akshittiwari.cv/libraries/toran)
+
+[Built with my libraries](https://akshittiwari.cv/showcase) accepts live projects for review. Credit is optional.

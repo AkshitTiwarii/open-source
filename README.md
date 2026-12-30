@@ -1,5 +1,5 @@
 <h1 align="center">Akshit Tiwari · Open source</h1>
-<p align="center">103 website animations · Web libraries · Open-source agent tools</p>
+<p align="center">135 website animations · Web libraries · Open-source agent tools</p>
 <p align="center">
 <a href="https://github.com/AkshitTiwarii/open-source"><img alt="GitHub Stars" src="https://img.shields.io/badge/GitHub-%E2%98%85_Star_this_repo-20262e?style=flat-square&amp;logo=github"></a>
 <a href="https://akshittiwari.cv"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-akshittiwari.cv-12584b?style=flat-square"></a>
@@ -28,6 +28,16 @@ Use this repository to bring an effect from [my animation gallery](https://akshi
 | Work with a coding agent | Copy a prompt below or explore the [agent tools](#agents) for approvals, planning and discovery. |
 
 You can use the directory directly in your browser. Cloning is only necessary for the local examples and offline command-line tools.
+
+## Connect with MCP
+
+[Open Motion Lab](https://akshittiwari.cv/connect) to copy the prompt, choose a compatible client and review what your agent can read. After the hosted service is configured, run the following in Codex.
+
+```sh
+codex mcp add akshit-motion --url https://akshittiwari.cv/api/mcp
+```
+
+Approve the requesting client in your browser. Ask it to search the catalog, read an animation’s source or look up a project. Access lasts one day and can be revoked at the connection page. The gallery, registry and offline tools remain public.
 
 <h2 align="center">Start with your coding agent</h2>
 <p align="center">
@@ -75,7 +85,7 @@ local steps and stop there.
 
 ## Use a website animation
 
-Browse [103 animations with install commands](docs/ANIMATIONS.md) or [preview them live](https://akshittiwari.cv/animations). For example, to add a [Contribution Skyline](https://akshittiwari.cv/animations/contribution-skyline) to a dashboard, review its [source files](registry/contribution-skyline.json) and run this command in your shadcn-configured application.
+Browse [135 animations with install commands](docs/ANIMATIONS.md) or [preview them live](https://akshittiwari.cv/animations). For example, to add a [Contribution Skyline](https://akshittiwari.cv/animations/contribution-skyline) to a dashboard, review its [source files](registry/contribution-skyline.json) and run this command in your shadcn-configured application.
 
 ```sh
 npx shadcn@latest add https://akshittiwari.cv/r/contribution-skyline.json
@@ -185,3 +195,30 @@ The original hub code and documentation use the [MIT license](LICENSE). The [pro
 ---
 
 Built by **[Akshit Tiwari](https://akshittiwari.cv)** · [GitHub](https://github.com/AkshitTiwarii) · [X @akshittiwarii](https://x.com/akshittiwarii) · [GitHub Sponsors](https://github.com/sponsors/AkshitTiwarii) · [Buy Me a Coffee](https://buymeacoffee.com/akshittiwarii)
+
+## Library documentation
+
+- [Pocket Worlds](https://akshittiwari.cv/libraries/pocket-worlds)
+- [Presence](https://akshittiwari.cv/libraries/presence-room)
+- [Blinkkin](https://akshittiwari.cv/libraries/blinkkin)
+- [Doodlekit](https://akshittiwari.cv/libraries/doodlekit)
+- [Holofoil](https://akshittiwari.cv/libraries/holofoil)
+- [Partenza](https://akshittiwari.cv/libraries/partenza)
+- [Penned](https://akshittiwari.cv/libraries/penned)
+- [Chartcoal](https://akshittiwari.cv/libraries/chartcoal)
+- [Keyart](https://akshittiwari.cv/libraries/keyart)
+- [Lunetta](https://akshittiwari.cv/libraries/lunetta)
+- [Decoupage](https://akshittiwari.cv/libraries/decoupage)
+- [Toran](https://akshittiwari.cv/libraries/toran)
+
+[Built with my libraries](https://akshittiwari.cv/showcase) accepts live projects for review. Credit is optional.
+
+## Attribution (Optional)
+
+No visible credit is required. The collection adds no badges. See each UI library for optional credit controls. Keep applicable license notices when distributing code.
+
+## Colophon / Credit Snippet
+
+    Built with [Akshit Tiwari libraries](https://akshittiwari.cv/open-source)
+
+    Built with <a href="https://akshittiwari.cv/open-source">Akshit Tiwari libraries</a>
