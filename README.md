@@ -1,5 +1,5 @@
 <h1 align="center">Akshit Tiwari · Open source</h1>
-<p align="center">135 website animations · Web libraries · Open-source agent tools</p>
+<p align="center">141 website animations · Web libraries · Open-source agent tools</p>
 <p align="center">
 <a href="https://github.com/AkshitTiwarii/open-source"><img alt="GitHub Stars" src="https://img.shields.io/badge/GitHub-%E2%98%85_Star_this_repo-20262e?style=flat-square&amp;logo=github"></a>
 <a href="https://akshittiwari.cv"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-akshittiwari.cv-12584b?style=flat-square"></a>
@@ -37,7 +37,7 @@ You can use the directory directly in your browser. Cloning is only necessary fo
 codex mcp add akshit-motion --url https://akshittiwari.cv/api/mcp
 ```
 
-Approve the requesting client in your browser. Ask it to search the catalog, read an animation’s source or look up a project. Access lasts one day and can be revoked at the connection page. The gallery, registry and offline tools remain public.
+Approve the requesting client in your browser. Ask it to search the catalog, preview an animation or look up a project. To see the component alongside its source, call `get_animation` with `{"slug":"image-loader","preview":true,"source":true}`. Text-only clients can open the returned `previewUrl`. Access lasts one day and can be revoked at the connection page. The gallery, registry and offline tools remain public.
 
 <h2 align="center">Start with your coding agent</h2>
 <p align="center">
@@ -85,7 +85,7 @@ local steps and stop there.
 
 ## Use a website animation
 
-Browse [135 animations with install commands](docs/ANIMATIONS.md) or [preview them live](https://akshittiwari.cv/animations). For example, to add a [Contribution Skyline](https://akshittiwari.cv/animations/contribution-skyline) to a dashboard, review its [source files](registry/contribution-skyline.json) and run this command in your shadcn-configured application.
+Browse [141 animations with install commands](docs/ANIMATIONS.md) or [preview them live](https://akshittiwari.cv/animations). For example, to add a [Contribution Skyline](https://akshittiwari.cv/animations/contribution-skyline) to a dashboard, review its [source files](registry/contribution-skyline.json) and run this command in your shadcn-configured application.
 
 ```sh
 npx shadcn@latest add https://akshittiwari.cv/r/contribution-skyline.json

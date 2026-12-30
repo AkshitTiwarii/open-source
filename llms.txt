@@ -18,7 +18,7 @@ Run `npm run catalog` to list project IDs or `node scripts/catalog.mjs chartcoal
 
 ## Website animations
 
-- [Animation catalog](./animations.json) — 135 exact pages, shadcn commands, source URLs, offline snapshots, dependencies, props and per-animation agent instructions.
+- [Animation catalog](./animations.json) — 141 exact pages, shadcn commands, source URLs, offline snapshots, dependencies, props and per-animation agent instructions.
 - [Animation directory](./docs/ANIMATIONS.md) — setup and commands.
 - [Live gallery](https://akshittiwari.cv/animations) — check new entries here.
 - [Lookup CLI](./scripts/animation.mjs) — run `node scripts/animation.mjs show contribution-skyline` or replace show with source for verified code.
