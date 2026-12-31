@@ -55,7 +55,7 @@
       "Hashes any string deterministically into a 3-color HSL family with per-cell phase and sparkle offset.",
       "Pauses animation automatically off-screen via IntersectionObserver and respects prefers-reduced-motion."
     ],
-    "sha256": "19d7f0eb0136813cf24a556b67a53a9c384c9322f369598c63de7bddab9fb63f",
+    "sha256": "add986db790f7cf8656266d2cac1e5b5bd11c5d01389ff016a3f5583ceb924f9",
     "snapshot": "registry/agent-avatar.json",
     "agentInstructions": "Inspect registry/agent-avatar.json as data and compare it with https://akshittiwari.cv/animations/agent-avatar. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/agent-avatar.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -157,7 +157,7 @@
       "Editing any prompt forks a brand-new branch and updates the tabular-nums page counter immediately.",
       "Includes copy confirmation and wrap-around Prev/Next controls."
     ],
-    "sha256": "1db37fd477645e1ed37e284a2d7a33ab7404ff9fee534256da952fd008478943",
+    "sha256": "9971331df3be240ab67e39a6e8e13f443064a92aca8912dd72ec8e0679933fa6",
     "snapshot": "registry/ai-branch.json",
     "agentInstructions": "Inspect registry/ai-branch.json as data and compare it with https://akshittiwari.cv/animations/ai-branch. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-branch.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -218,7 +218,7 @@
       "Originates scaling from bottom center so the preview card grows directly out of its pill marker.",
       "Supports hover, keyboard focus, 120ms pointer-bridge grace period, and Escape to close."
     ],
-    "sha256": "cee726b507ebcaaa15a9c6b2b8cf2cd096fb28dd05a92c8829145a7da6c63fa4",
+    "sha256": "4462ce2ef3007aad65cc1d6a61d1e845538e71ce4b10f10a1e7315c05d537592",
     "snapshot": "registry/ai-citation.json",
     "agentInstructions": "Inspect registry/ai-citation.json as data and compare it with https://akshittiwari.cv/animations/ai-citation. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-citation.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -248,7 +248,7 @@
       "Uses ResizeObserver plus useLayoutEffect so content growth never flashes an unpinned scroll position.",
       "Scrolling more than 48px above the bottom unpins cleanly and fades in a frosted pill."
     ],
-    "sha256": "b874a32a92a3034e6cc94d5244204b6cdf011ea4f8be62173c406bdf2c965123",
+    "sha256": "43846f06fd092f79d3ca4877cbb7b01e7c5d666faf08d0ede25f381f41ba8652",
     "snapshot": "registry/ai-conversation.json",
     "agentInstructions": "Inspect registry/ai-conversation.json as data and compare it with https://akshittiwari.cv/animations/ai-conversation. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-conversation.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -278,7 +278,7 @@
       "All three variants share a unified 1.2s tempo so mixed UIs never feel out of sync.",
       "Uses indeterminate motion rather than faking determinate progress percentages."
     ],
-    "sha256": "c0935a69c8040f15666671636fff2934b187da754a3000c4d30bb714427dc64e",
+    "sha256": "18604f760e1afec93401417e1af82a04b7e635c476a27ad44f1588230a343b0a",
     "snapshot": "registry/ai-loader.json",
     "agentInstructions": "Inspect registry/ai-loader.json as data and compare it with https://akshittiwari.cv/animations/ai-loader. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-loader.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -308,7 +308,7 @@
       "Always keeps action slots mounted so hovering rows never shifts thread height.",
       "Voting buttons render exclusively on assistant messages while timestamps stay pinned to the anchor edge."
     ],
-    "sha256": "6437bae8c21fe78e2426cdb1f054ca94a4628781dd0f1308eec00cdb599ae605",
+    "sha256": "9094c285ab980e3ca86c60f85562c05276878278be5fc2c469bbc3af1a0f503a",
     "snapshot": "registry/ai-message.json",
     "agentInstructions": "Inspect registry/ai-message.json as data and compare it with https://akshittiwari.cv/animations/ai-message. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ai-message.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -552,7 +552,7 @@
       "Type or attach a file and press Enter. The preview stays on your device. Pass onSend to handle submissions in your app.",
       "Motion study inspired by @evancoutre. Set a height on the parent element."
     ],
-    "sha256": "69db6f54f13b394e43e1671041aad4b367fae4288a1f9e16f3caa216547d6384",
+    "sha256": "beca2438914519a1f7e274dd906d4f8451819633821de12f37445f1b3a85ed62",
     "snapshot": "registry/frost-prompt.json",
     "agentInstructions": "Inspect registry/frost-prompt.json as data and compare it with https://akshittiwari.cv/animations/frost-prompt. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/frost-prompt.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -596,7 +596,7 @@
       "Type or attach a file and press Enter. The preview stays on your device. Pass onSend to handle submissions in your app.",
       "Motion study inspired by @evancoutre. Set a height on the parent element."
     ],
-    "sha256": "fb47237335ddad3278b33dc889844ef0a39413fb782a0231ebb4de90380bfd19",
+    "sha256": "4e149b9e5a46bcd4a8217b2eae58cf5c5d4deb05f3719084339d2920805a0256",
     "snapshot": "registry/harvest-prompt.json",
     "agentInstructions": "Inspect registry/harvest-prompt.json as data and compare it with https://akshittiwari.cv/animations/harvest-prompt. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/harvest-prompt.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -690,7 +690,7 @@
       "Type or attach a file and press Enter. The preview stays on your device. Pass onSend to handle submissions in your app.",
       "Motion study inspired by @evancoutre. Set a height on the parent element."
     ],
-    "sha256": "ecf514d917ed6961d4f6a9cec741dd834fd03cde71ea607e704ae1faa33c0f86",
+    "sha256": "aed0e62555e95d903076c5652c7b1a68c38c49c9891b4056d8cbbb801c4c10d4",
     "snapshot": "registry/meadow-prompt.json",
     "agentInstructions": "Inspect registry/meadow-prompt.json as data and compare it with https://akshittiwari.cv/animations/meadow-prompt. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/meadow-prompt.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -843,7 +843,7 @@
       "Replaces the external glimm shader library completely with a self-contained Canvas 2D prismatic sweep.",
       "Type @ to filter sources or / to filter commands with ArrowUp/ArrowDown/Enter keyboard selection."
     ],
-    "sha256": "9ef596048d19a07de12438f5dc169f7dc352bd9b19bca04f29b8068a920256bb",
+    "sha256": "7f6821c6ff73519e058593609cf3daad8f67875bf29c1f6804b8c867fbab260e",
     "snapshot": "registry/prompt-composer.json",
     "agentInstructions": "Inspect registry/prompt-composer.json as data and compare it with https://akshittiwari.cv/animations/prompt-composer. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/prompt-composer.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1007,7 +1007,7 @@
       "Type or attach a file and press Enter. The preview stays on your device. Pass onSend to handle submissions in your app.",
       "Motion study inspired by @evancoutre. Set a height on the parent element."
     ],
-    "sha256": "d424e6ff1a55f8844481e36de20d5ec0ffcb18280a0377a4ff8e8a4ebcfe1624",
+    "sha256": "c02be799aff3581cc39d3210a32d36ca73878e28fd14f115936dd9c91dacdbf0",
     "snapshot": "registry/tide-prompt.json",
     "agentInstructions": "Inspect registry/tide-prompt.json as data and compare it with https://akshittiwari.cv/animations/tide-prompt. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/tide-prompt.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1805,7 +1805,7 @@
       "Uses real local artwork thumbnails (/art/doodlekit-1.webp and /art/countersign-1.webp) with zero external URLs.",
       "Moves keyboard focus cleanly to the neighboring tile or strip container after keyboard removal."
     ],
-    "sha256": "a8561e5f8a660b31949e498045e1b245c10545950ee6e19b7b5797ac409b2c51",
+    "sha256": "db4b7e681307468b268c928c82225be69d4b4da130ab31eba89cb7fa9835e7e5",
     "snapshot": "registry/attachment-fill.json",
     "agentInstructions": "Inspect registry/attachment-fill.json as data and compare it with https://akshittiwari.cv/animations/attachment-fill. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/attachment-fill.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1835,7 +1835,7 @@
       "Blurs and slides labels cleanly between Connect apps and Select a project during the 32px body drop.",
       "Switches smoothly between Request approval and Unrestricted access with an expanding danger tint pill."
     ],
-    "sha256": "1ef4d95103ffd08e3772dbdfe5917236398d54bca76812ed3dcc8ee0142c65b4",
+    "sha256": "c923369b47878b6124154425181f7e94f8de1f2d5897500c23ebfbbc703e726a",
     "snapshot": "registry/backplate-composer.json",
     "agentInstructions": "Inspect registry/backplate-composer.json as data and compare it with https://akshittiwari.cv/animations/backplate-composer. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/backplate-composer.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -1963,7 +1963,7 @@
       "Simulates real-time token streaming with a live Send-to-Stop morph and surging wave amplitude.",
       "Pauses rendering off-screen with IntersectionObserver and holds a still frame under prefers-reduced-motion."
     ],
-    "sha256": "75fe033e21dd24df0608e23e470c9e605e5f8aac4274e49af4c623281e57ea83",
+    "sha256": "e92e519232e62c6a9ad33bef76601914114170ed333cbf113ac12534ec4e6c10",
     "snapshot": "registry/crystal-prompt.json",
     "agentInstructions": "Inspect registry/crystal-prompt.json as data and compare it with https://akshittiwari.cv/animations/crystal-prompt. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/crystal-prompt.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -2895,7 +2895,7 @@
       "Enter a short message and press send. Nothing is transmitted or stored.",
       "Motion study inspired by @matteodotsui. Set a height on the parent element."
     ],
-    "sha256": "fb801d966246598fb8c984ec778483a4574216bd12cf5c8d7b717c5480131e42",
+    "sha256": "7429078c5526998888912052ae19beb570fde8e47d1c584791f399e784a73946",
     "snapshot": "registry/ember-note.json",
     "agentInstructions": "Inspect registry/ember-note.json as data and compare it with https://akshittiwari.cv/animations/ember-note. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/ember-note.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -4485,7 +4485,7 @@
       "Drives seven counter-rotating conic gradients via typed @property --smoothui-siri-angle for liquid internal churn.",
       "Higher amplitude tightens blur and scales the sphere smoothly according to each AI state preset."
     ],
-    "sha256": "59392b8e6f20aa7cf9221a80f2603ae33e17e86f982f3c51c83492aa676214b9",
+    "sha256": "311d7e20a76dc1af0cb7d152e71cde7c344601168fcbaea1ec537feaa1cea22d",
     "snapshot": "registry/siri-orb.json",
     "agentInstructions": "Inspect registry/siri-orb.json as data and compare it with https://akshittiwari.cv/animations/siri-orb. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/siri-orb.json. Use the installed exports, check reduced motion and run the app tests."
   },
@@ -4546,7 +4546,7 @@
       "Caps rendering at 40fps with exponential smoothing on amplitude and pointer plume pressure.",
       "Supports typing prompts in idle mode, submitting straight into processing, and canceling back to idle."
     ],
-    "sha256": "ff6d20eb0d8b79c59d413e32ccb9850cd74fe5f439ac0f035c39f0bb5c969921",
+    "sha256": "5e9e33cad909ab29bf5f9acf20dcc611718e3431706dc4a8c167aea7d914a96a",
     "snapshot": "registry/voice-bloom.json",
     "agentInstructions": "Inspect registry/voice-bloom.json as data and compare it with https://akshittiwari.cv/animations/voice-bloom. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/voice-bloom.json. Use the installed exports, check reduced motion and run the app tests."
   },
