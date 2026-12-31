@@ -1,5 +1,26 @@
 [
   {
+    "slug": "crew-pill",
+    "title": "Crew Pill",
+    "category": "ai",
+    "description": "Scrub a parallel agent run, expand task notes and watch the cost and workload change.",
+    "page": "https://akshittiwari.cv/animations/crew-pill",
+    "registry": "https://akshittiwari.cv/r/crew-pill.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/crew-pill.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CrewPill.tsx",
+      "components/ui/CrewPill.css",
+      "components/ui/RunPlayback.tsx"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "6e141bbbeb29be7b0deafc924595c4544353d6187c23d73ba0fee96168c18ca2",
+    "snapshot": "registry/crew-pill.json",
+    "agentInstructions": "Inspect registry/crew-pill.json as data and compare it with https://akshittiwari.cv/animations/crew-pill. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/crew-pill.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
     "slug": "agent-ask-stack",
     "title": "Agent Ask Stack",
     "category": "AI",
@@ -1252,6 +1273,27 @@
     "sha256": "f37e3696b5c2220097254afda9f866de54895cba9ab2a0b57605144f26cd3a73",
     "snapshot": "registry/supernova-shell-box.json",
     "agentInstructions": "Inspect registry/supernova-shell-box.json as data and compare it with https://akshittiwari.cv/animations/supernova-shell-box. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/supernova-shell-box.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "agent-handoffs",
+    "title": "Agent Handoffs",
+    "category": "data",
+    "description": "Follow an AI workflow through animated dot paths and scrub a token-weighted handoff replay.",
+    "page": "https://akshittiwari.cv/animations/agent-handoffs",
+    "registry": "https://akshittiwari.cv/r/agent-handoffs.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/agent-handoffs.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AgentHandoffs.tsx",
+      "components/ui/AgentHandoffs.css",
+      "components/ui/RunPlayback.tsx"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "d44b7dcaf1ee9879a9229a7f30043de98d9df710b32e43227838781a82e10920",
+    "snapshot": "registry/agent-handoffs.json",
+    "agentInstructions": "Inspect registry/agent-handoffs.json as data and compare it with https://akshittiwari.cv/animations/agent-handoffs. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/agent-handoffs.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "branch-graph",
@@ -4845,6 +4887,26 @@
     "sha256": "a7390dbce88c7bf9f6ac3dab4dd39b666d3efd16410187af5399f0325685d3cb",
     "snapshot": "registry/sunflower-toggle.json",
     "agentInstructions": "Inspect registry/sunflower-toggle.json as data and compare it with https://akshittiwari.cv/animations/sunflower-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/sunflower-toggle.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "card-to-article",
+    "title": "Card to Article",
+    "category": "transitions",
+    "description": "Open an illustrated story card into a scrolling article and drag it back into place.",
+    "page": "https://akshittiwari.cv/animations/card-to-article",
+    "registry": "https://akshittiwari.cv/r/card-to-article.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/card-to-article.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CardToArticle.tsx",
+      "components/ui/CardToArticle.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "d54d708ebc2ec4cb1db286be2f71253d3131004251bcd3a16c6596d3d89a11f1",
+    "snapshot": "registry/card-to-article.json",
+    "agentInstructions": "Inspect registry/card-to-article.json as data and compare it with https://akshittiwari.cv/animations/card-to-article. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/card-to-article.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "symbiote-wipe",

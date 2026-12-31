@@ -19,6 +19,12 @@ Run the chosen install command in your target app with shadcn configured. Review
 
 <!-- generated -->
 
+## ai
+
+Animation | Install in your app
+---|---
+[Crew Pill](https://akshittiwari.cv/animations/crew-pill) · [Source](../registry/crew-pill.json) · [Live JSON](https://akshittiwari.cv/r/crew-pill.json) | `npx shadcn@latest add https://akshittiwari.cv/r/crew-pill.json`
+
 ## AI
 
 Animation | Install in your app
@@ -64,6 +70,12 @@ Animation | Install in your app
 [Spiral Galaxy Box](https://akshittiwari.cv/animations/spiral-galaxy-box) · [Source](../registry/spiral-galaxy-box.json) · [Live JSON](https://akshittiwari.cv/r/spiral-galaxy-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/spiral-galaxy-box.json`
 [Storm Cloud Box](https://akshittiwari.cv/animations/storm-cloud-box) · [Source](../registry/storm-cloud-box.json) · [Live JSON](https://akshittiwari.cv/r/storm-cloud-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/storm-cloud-box.json`
 [Supernova Remnant](https://akshittiwari.cv/animations/supernova-shell-box) · [Source](../registry/supernova-shell-box.json) · [Live JSON](https://akshittiwari.cv/r/supernova-shell-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/supernova-shell-box.json`
+
+## data
+
+Animation | Install in your app
+---|---
+[Agent Handoffs](https://akshittiwari.cv/animations/agent-handoffs) · [Source](../registry/agent-handoffs.json) · [Live JSON](https://akshittiwari.cv/r/agent-handoffs.json) | `npx shadcn@latest add https://akshittiwari.cv/r/agent-handoffs.json`
 
 ## Data
 
@@ -203,6 +215,12 @@ Animation | Install in your app
 [Sakura Eclipse Toggle](https://akshittiwari.cv/animations/blossom-toggle) · [Source](../registry/blossom-toggle.json) · [Live JSON](https://akshittiwari.cv/r/blossom-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/blossom-toggle.json`
 [Solar Pulsar Toggle](https://akshittiwari.cv/animations/solar-pulsar-toggle) · [Source](../registry/solar-pulsar-toggle.json) · [Live JSON](https://akshittiwari.cv/r/solar-pulsar-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/solar-pulsar-toggle.json`
 [Sunflower Theme Toggle](https://akshittiwari.cv/animations/sunflower-toggle) · [Source](../registry/sunflower-toggle.json) · [Live JSON](https://akshittiwari.cv/r/sunflower-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/sunflower-toggle.json`
+
+## transitions
+
+Animation | Install in your app
+---|---
+[Card to Article](https://akshittiwari.cv/animations/card-to-article) · [Source](../registry/card-to-article.json) · [Live JSON](https://akshittiwari.cv/r/card-to-article.json) | `npx shadcn@latest add https://akshittiwari.cv/r/card-to-article.json`
 
 ## Transitions
 
