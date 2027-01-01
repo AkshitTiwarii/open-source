@@ -1,5 +1,5 @@
 <h1 align="center">Akshit Tiwari · Open source</h1>
-<p align="center">144 website animations · Web libraries · Open-source agent tools</p>
+<p align="center">177 website animations · Web libraries · Open-source agent tools</p>
 <p align="center">
 <a href="https://github.com/AkshitTiwarii/open-source"><img alt="GitHub Stars" src="https://img.shields.io/badge/GitHub-%E2%98%85_Star_this_repo-20262e?style=flat-square&amp;logo=github"></a>
 <a href="https://akshittiwari.cv"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-akshittiwari.cv-12584b?style=flat-square"></a>
@@ -85,7 +85,7 @@ local steps and stop there.
 
 ## Use a website animation
 
-Browse [144 animations with install commands](docs/ANIMATIONS.md) or [preview them live](https://akshittiwari.cv/animations). For example, to add a [Contribution Skyline](https://akshittiwari.cv/animations/contribution-skyline) to a dashboard, review its [source files](registry/contribution-skyline.json) and run this command in your shadcn-configured application.
+Browse [177 animations with install commands](docs/ANIMATIONS.md) or [preview them live](https://akshittiwari.cv/animations). For example, to add a [Contribution Skyline](https://akshittiwari.cv/animations/contribution-skyline) to a dashboard, review its [source files](registry/contribution-skyline.json) and run this command in your shadcn-configured application.
 
 ```sh
 npx shadcn@latest add https://akshittiwari.cv/r/contribution-skyline.json

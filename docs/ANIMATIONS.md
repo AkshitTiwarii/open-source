@@ -19,6 +19,16 @@ Run the chosen install command in your target app with shadcn configured. Review
 
 <!-- generated -->
 
+## ai
+
+Animation | Install in your app
+---|---
+[Access Keys](https://akshittiwari.cv/animations/access-keys) · [Source](../registry/access-keys.json) · [Live JSON](https://akshittiwari.cv/r/access-keys.json) | `npx shadcn@latest add https://akshittiwari.cv/r/access-keys.json`
+[Access Map](https://akshittiwari.cv/animations/access-map) · [Source](../registry/access-map.json) · [Live JSON](https://akshittiwari.cv/r/access-map.json) | `npx shadcn@latest add https://akshittiwari.cv/r/access-map.json`
+[Quick Chat](https://akshittiwari.cv/animations/quick-chat) · [Source](../registry/quick-chat.json) · [Live JSON](https://akshittiwari.cv/r/quick-chat.json) | `npx shadcn@latest add https://akshittiwari.cv/r/quick-chat.json`
+[Research Grid](https://akshittiwari.cv/animations/live-grid) · [Source](../registry/live-grid.json) · [Live JSON](https://akshittiwari.cv/r/live-grid.json) | `npx shadcn@latest add https://akshittiwari.cv/r/live-grid.json`
+[Specialist Run](https://akshittiwari.cv/animations/specialist-run) · [Source](../registry/specialist-run.json) · [Live JSON](https://akshittiwari.cv/r/specialist-run.json) | `npx shadcn@latest add https://akshittiwari.cv/r/specialist-run.json`
+
 ## AI
 
 Animation | Install in your app
@@ -66,6 +76,17 @@ Animation | Install in your app
 [Storm Cloud Box](https://akshittiwari.cv/animations/storm-cloud-box) · [Source](../registry/storm-cloud-box.json) · [Live JSON](https://akshittiwari.cv/r/storm-cloud-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/storm-cloud-box.json`
 [Supernova Remnant](https://akshittiwari.cv/animations/supernova-shell-box) · [Source](../registry/supernova-shell-box.json) · [Live JSON](https://akshittiwari.cv/r/supernova-shell-box.json) | `npx shadcn@latest add https://akshittiwari.cv/r/supernova-shell-box.json`
 
+## data
+
+Animation | Install in your app
+---|---
+[Agent Usage](https://akshittiwari.cv/animations/agent-usage) · [Source](../registry/agent-usage.json) · [Live JSON](https://akshittiwari.cv/r/agent-usage.json) | `npx shadcn@latest add https://akshittiwari.cv/r/agent-usage.json`
+[Beeswarm](https://akshittiwari.cv/animations/beeswarm) · [Source](../registry/beeswarm.json) · [Live JSON](https://akshittiwari.cv/r/beeswarm.json) | `npx shadcn@latest add https://akshittiwari.cv/r/beeswarm.json`
+[Flow Builder](https://akshittiwari.cv/animations/flow-builder) · [Source](../registry/flow-builder.json) · [Live JSON](https://akshittiwari.cv/r/flow-builder.json) | `npx shadcn@latest add https://akshittiwari.cv/r/flow-builder.json`
+[Particle Brush](https://akshittiwari.cv/animations/particle-brush) · [Source](../registry/particle-brush.json) · [Live JSON](https://akshittiwari.cv/r/particle-brush.json) | `npx shadcn@latest add https://akshittiwari.cv/r/particle-brush.json`
+[Particle Terrain](https://akshittiwari.cv/animations/particle-terrain) · [Source](../registry/particle-terrain.json) · [Live JSON](https://akshittiwari.cv/r/particle-terrain.json) | `npx shadcn@latest add https://akshittiwari.cv/r/particle-terrain.json`
+[Volatility Surface](https://akshittiwari.cv/animations/vol-surface) · [Source](../registry/vol-surface.json) · [Live JSON](https://akshittiwari.cv/r/vol-surface.json) | `npx shadcn@latest add https://akshittiwari.cv/r/vol-surface.json`
+
 ## Data
 
 Animation | Install in your app
@@ -85,6 +106,19 @@ Animation | Install in your app
 [Telemetry Area Chart](https://akshittiwari.cv/animations/area-chart) · [Source](../registry/area-chart.json) · [Live JSON](https://akshittiwari.cv/r/area-chart.json) | `npx shadcn@latest add https://akshittiwari.cv/r/area-chart.json`
 [Timezone Planner](https://akshittiwari.cv/animations/timezone-planner) · [Source](../registry/timezone-planner.json) · [Live JSON](https://akshittiwari.cv/r/timezone-planner.json) | `npx shadcn@latest add https://akshittiwari.cv/r/timezone-planner.json`
 [Travel Relay](https://akshittiwari.cv/animations/travel-relay) · [Source](../registry/travel-relay.json) · [Live JSON](https://akshittiwari.cv/r/travel-relay.json) | `npx shadcn@latest add https://akshittiwari.cv/r/travel-relay.json`
+
+## inputs
+
+Animation | Install in your app
+---|---
+[Cursor Trail Draw](https://akshittiwari.cv/animations/cursor-trail-draw) · [Source](../registry/cursor-trail-draw.json) · [Live JSON](https://akshittiwari.cv/r/cursor-trail-draw.json) | `npx shadcn@latest add https://akshittiwari.cv/r/cursor-trail-draw.json`
+[Detent Dial](https://akshittiwari.cv/animations/detent-dial) · [Source](../registry/detent-dial.json) · [Live JSON](https://akshittiwari.cv/r/detent-dial.json) | `npx shadcn@latest add https://akshittiwari.cv/r/detent-dial.json`
+[Liquid Code](https://akshittiwari.cv/animations/gooey-code) · [Source](../registry/gooey-code.json) · [Live JSON](https://akshittiwari.cv/r/gooey-code.json) | `npx shadcn@latest add https://akshittiwari.cv/r/gooey-code.json`
+[Melt Calendar](https://akshittiwari.cv/animations/melt-days) · [Source](../registry/melt-days.json) · [Live JSON](https://akshittiwari.cv/r/melt-days.json) | `npx shadcn@latest add https://akshittiwari.cv/r/melt-days.json`
+[Selection Tools](https://akshittiwari.cv/animations/selection-tools) · [Source](../registry/selection-tools.json) · [Live JSON](https://akshittiwari.cv/r/selection-tools.json) | `npx shadcn@latest add https://akshittiwari.cv/r/selection-tools.json`
+[Stay Range](https://akshittiwari.cv/animations/price-range) · [Source](../registry/price-range.json) · [Live JSON](https://akshittiwari.cv/r/price-range.json) | `npx shadcn@latest add https://akshittiwari.cv/r/price-range.json`
+[Swipe Actions](https://akshittiwari.cv/animations/swipe-actions) · [Source](../registry/swipe-actions.json) · [Live JSON](https://akshittiwari.cv/r/swipe-actions.json) | `npx shadcn@latest add https://akshittiwari.cv/r/swipe-actions.json`
+[Type Raft](https://akshittiwari.cv/animations/type-raft) · [Source](../registry/type-raft.json) · [Live JSON](https://akshittiwari.cv/r/type-raft.json) | `npx shadcn@latest add https://akshittiwari.cv/r/type-raft.json`
 
 ## Inputs
 
@@ -116,6 +150,27 @@ Animation | Install in your app
 [Slash Menu](https://akshittiwari.cv/animations/slash-menu) · [Source](../registry/slash-menu.json) · [Live JSON](https://akshittiwari.cv/r/slash-menu.json) | `npx shadcn@latest add https://akshittiwari.cv/r/slash-menu.json`
 [Slide to Confirm](https://akshittiwari.cv/animations/slide-to-confirm) · [Source](../registry/slide-to-confirm.json) · [Live JSON](https://akshittiwari.cv/r/slide-to-confirm.json) | `npx shadcn@latest add https://akshittiwari.cv/r/slide-to-confirm.json`
 [Transfer Keypad](https://akshittiwari.cv/animations/pin-keypad) · [Source](../registry/pin-keypad.json) · [Live JSON](https://akshittiwari.cv/r/pin-keypad.json) | `npx shadcn@latest add https://akshittiwari.cv/r/pin-keypad.json`
+
+## mascots
+
+Animation | Install in your app
+---|---
+[Living Controls](https://akshittiwari.cv/animations/squib-inputs) · [Source](../registry/squib-inputs.json) · [Live JSON](https://akshittiwari.cv/r/squib-inputs.json) | `npx shadcn@latest add https://akshittiwari.cv/r/squib-inputs.json`
+[Living States](https://akshittiwari.cv/animations/squib-states) · [Source](../registry/squib-states.json) · [Live JSON](https://akshittiwari.cv/r/squib-states.json) | `npx shadcn@latest add https://akshittiwari.cv/r/squib-states.json`
+[Mood Pebble](https://akshittiwari.cv/animations/squib-emotions) · [Source](../registry/squib-emotions.json) · [Live JSON](https://akshittiwari.cv/r/squib-emotions.json) | `npx shadcn@latest add https://akshittiwari.cv/r/squib-emotions.json`
+
+## micro-ui
+
+Animation | Install in your app
+---|---
+[Celebrate Button](https://akshittiwari.cv/animations/celebrate-button) · [Source](../registry/celebrate-button.json) · [Live JSON](https://akshittiwari.cv/r/celebrate-button.json) | `npx shadcn@latest add https://akshittiwari.cv/r/celebrate-button.json`
+[Glass Island](https://akshittiwari.cv/animations/glass-island) · [Source](../registry/glass-island.json) · [Live JSON](https://akshittiwari.cv/r/glass-island.json) | `npx shadcn@latest add https://akshittiwari.cv/r/glass-island.json`
+[Pocket Transfer](https://akshittiwari.cv/animations/pocket-transfer) · [Source](../registry/pocket-transfer.json) · [Live JSON](https://akshittiwari.cv/r/pocket-transfer.json) | `npx shadcn@latest add https://akshittiwari.cv/r/pocket-transfer.json`
+[Reading Trail](https://akshittiwari.cv/animations/toc-progress) · [Source](../registry/toc-progress.json) · [Live JSON](https://akshittiwari.cv/r/toc-progress.json) | `npx shadcn@latest add https://akshittiwari.cv/r/toc-progress.json`
+[Spoiler Dust](https://akshittiwari.cv/animations/spoiler-dust) · [Source](../registry/spoiler-dust.json) · [Live JSON](https://akshittiwari.cv/r/spoiler-dust.json) | `npx shadcn@latest add https://akshittiwari.cv/r/spoiler-dust.json`
+[Undo Toast](https://akshittiwari.cv/animations/undo-toast) · [Source](../registry/undo-toast.json) · [Live JSON](https://akshittiwari.cv/r/undo-toast.json) | `npx shadcn@latest add https://akshittiwari.cv/r/undo-toast.json`
+[Year in Frames](https://akshittiwari.cv/animations/year-reel) · [Source](../registry/year-reel.json) · [Live JSON](https://akshittiwari.cv/r/year-reel.json) | `npx shadcn@latest add https://akshittiwari.cv/r/year-reel.json`
+[Zip Press](https://akshittiwari.cv/animations/zip-press) · [Source](../registry/zip-press.json) · [Live JSON](https://akshittiwari.cv/r/zip-press.json) | `npx shadcn@latest add https://akshittiwari.cv/r/zip-press.json`
 
 ## Micro-UI
 
@@ -193,6 +248,14 @@ Animation | Install in your app
 Animation | Install in your app
 ---|---
 [Doodlekit Stickers](https://akshittiwari.cv/animations/doodlekit-stickers) · [Source](../registry/doodlekit-stickers.json) · [Live JSON](https://akshittiwari.cv/r/doodlekit-stickers.json) | `npx shadcn@latest add https://akshittiwari.cv/r/doodlekit-stickers.json`
+
+## theme toggles
+
+Animation | Install in your app
+---|---
+[Bat Emblem Wipe](https://akshittiwari.cv/animations/bat-emblem-toggle) · [Source](../registry/bat-emblem-toggle.json) · [Live JSON](https://akshittiwari.cv/r/bat-emblem-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/bat-emblem-toggle.json`
+[Cat Stride Switch](https://akshittiwari.cv/animations/cat-stride-toggle) · [Source](../registry/cat-stride-toggle.json) · [Live JSON](https://akshittiwari.cv/r/cat-stride-toggle.json) | `npx shadcn@latest add https://akshittiwari.cv/r/cat-stride-toggle.json`
+[Venom Symbiote](https://akshittiwari.cv/animations/venom-symbiote) · [Source](../registry/venom-symbiote.json) · [Live JSON](https://akshittiwari.cv/r/venom-symbiote.json) | `npx shadcn@latest add https://akshittiwari.cv/r/venom-symbiote.json`
 
 ## Theme Toggles
 

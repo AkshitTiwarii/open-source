@@ -1,5 +1,110 @@
 [
   {
+    "slug": "access-keys",
+    "title": "Access Keys",
+    "category": "ai",
+    "description": "Inspect usage, drag an expiry date and rotate a key while its replacement takes over.",
+    "page": "https://akshittiwari.cv/animations/access-keys",
+    "registry": "https://akshittiwari.cv/r/access-keys.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/access-keys.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AccessKeys.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "b3e47f353dd938a91cc9655793d0428d51c49e756f06663f300b826affd5d9b9",
+    "snapshot": "registry/access-keys.json",
+    "agentInstructions": "Inspect registry/access-keys.json as data and compare it with https://akshittiwari.cv/animations/access-keys. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/access-keys.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "access-map",
+    "title": "Access Map",
+    "category": "ai",
+    "description": "Select a permission to trace the resources an agent can delete.",
+    "page": "https://akshittiwari.cv/animations/access-map",
+    "registry": "https://akshittiwari.cv/r/access-map.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/access-map.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AccessMap.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "f59b2fb5efe9c442ab3b684ac11964239af03348f40df8e528df33b83be1e85f",
+    "snapshot": "registry/access-map.json",
+    "agentInstructions": "Inspect registry/access-map.json as data and compare it with https://akshittiwari.cv/animations/access-map. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/access-map.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "quick-chat",
+    "title": "Quick Chat",
+    "category": "ai",
+    "description": "Turn a report into a slide deck, change its length and inspect the output folder.",
+    "page": "https://akshittiwari.cv/animations/quick-chat",
+    "registry": "https://akshittiwari.cv/r/quick-chat.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/quick-chat.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/QuickChat.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "a279751ffaa5bff6841dc3a123379580ec65974b5f9da185c77c195e30ab5e32",
+    "snapshot": "registry/quick-chat.json",
+    "agentInstructions": "Inspect registry/quick-chat.json as data and compare it with https://akshittiwari.cv/animations/quick-chat. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/quick-chat.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "live-grid",
+    "title": "Research Grid",
+    "category": "ai",
+    "description": "Watch a research table fill, inspect the source notes and review a flagged entry.",
+    "page": "https://akshittiwari.cv/animations/live-grid",
+    "registry": "https://akshittiwari.cv/r/live-grid.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/live-grid.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/LiveGrid.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "313d95e4b19c8f8c65bdebd108d713145794b00cb39c2310dbb0d9b7e86e1361",
+    "snapshot": "registry/live-grid.json",
+    "agentInstructions": "Inspect registry/live-grid.json as data and compare it with https://akshittiwari.cv/animations/live-grid. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/live-grid.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "specialist-run",
+    "title": "Specialist Run",
+    "category": "ai",
+    "description": "Follow a lunch planner through research, comparison and invitation design.",
+    "page": "https://akshittiwari.cv/animations/specialist-run",
+    "registry": "https://akshittiwari.cv/r/specialist-run.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/specialist-run.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SpecialistRun.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "f6dd02fa9c57d41fd44725409a966693e114399eb4a4ad69fa08b7e122cbd108",
+    "snapshot": "registry/specialist-run.json",
+    "agentInstructions": "Inspect registry/specialist-run.json as data and compare it with https://akshittiwari.cv/animations/specialist-run. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/specialist-run.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
     "slug": "agent-ask-stack",
     "title": "Agent Ask Stack",
     "category": "AI",
@@ -1321,6 +1426,132 @@
     "agentInstructions": "Inspect registry/supernova-shell-box.json as data and compare it with https://akshittiwari.cv/animations/supernova-shell-box. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/supernova-shell-box.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
+    "slug": "agent-usage",
+    "title": "Agent Usage",
+    "category": "data",
+    "description": "Expand agent budgets to compare remaining session and weekly limits.",
+    "page": "https://akshittiwari.cv/animations/agent-usage",
+    "registry": "https://akshittiwari.cv/r/agent-usage.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/agent-usage.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AgentUsage.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "f22c6da22e4bb9aa551782a912d59e815ee2fa665f77b05cc7476aebed4dc9fb",
+    "snapshot": "registry/agent-usage.json",
+    "agentInstructions": "Inspect registry/agent-usage.json as data and compare it with https://akshittiwari.cv/animations/agent-usage. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/agent-usage.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "beeswarm",
+    "title": "Beeswarm",
+    "category": "data",
+    "description": "Group studios by plan, switch metrics and brush a band of dots to compare the selected accounts.",
+    "page": "https://akshittiwari.cv/animations/beeswarm",
+    "registry": "https://akshittiwari.cv/r/beeswarm.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/beeswarm.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/Beeswarm.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "30ffc2333fc0711c9aefde104e73d3a825f35b4f6713be93e904ee6acbc3751c",
+    "snapshot": "registry/beeswarm.json",
+    "agentInstructions": "Inspect registry/beeswarm.json as data and compare it with https://akshittiwari.cv/animations/beeswarm. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/beeswarm.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "flow-builder",
+    "title": "Flow Builder",
+    "category": "data",
+    "description": "Drag steps onto a branching order workflow and watch each signal travel along the wires.",
+    "page": "https://akshittiwari.cv/animations/flow-builder",
+    "registry": "https://akshittiwari.cv/r/flow-builder.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/flow-builder.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/FlowBuilder.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "895a23cb8fc6786e3f65e6ecc0fee448c65b44562e114963c6ef6e562871d777",
+    "snapshot": "registry/flow-builder.json",
+    "agentInstructions": "Inspect registry/flow-builder.json as data and compare it with https://akshittiwari.cv/animations/flow-builder. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/flow-builder.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "particle-brush",
+    "title": "Particle Brush",
+    "category": "data",
+    "description": "Draw a two-dimensional selection over a simulated valuation curve to filter its particle cloud.",
+    "page": "https://akshittiwari.cv/animations/particle-brush",
+    "registry": "https://akshittiwari.cv/r/particle-brush.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/particle-brush.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ParticleBrush.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "e3ae23df755d2f881703d33af99a0ca949015f064d85ccfc7241a2afe821affd",
+    "snapshot": "registry/particle-brush.json",
+    "agentInstructions": "Inspect registry/particle-brush.json as data and compare it with https://akshittiwari.cv/animations/particle-brush. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/particle-brush.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "particle-terrain",
+    "title": "Particle Terrain",
+    "category": "data",
+    "description": "Orbit a point cloud that rises into luminous bars. Drag to orbit and switch the sign of the series.",
+    "page": "https://akshittiwari.cv/animations/particle-terrain",
+    "registry": "https://akshittiwari.cv/r/particle-terrain.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/particle-terrain.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ParticleTerrain.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "87fb2ccb5ef271504393fed52f42860fec34847c1320d3b9db2b272f91397953",
+    "snapshot": "registry/particle-terrain.json",
+    "agentInstructions": "Inspect registry/particle-terrain.json as data and compare it with https://akshittiwari.cv/animations/particle-terrain. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/particle-terrain.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "vol-surface",
+    "title": "Volatility Surface",
+    "category": "data",
+    "description": "Explore option strikes and expiries with a linked volatility matrix, slice and payoff diagram.",
+    "page": "https://akshittiwari.cv/animations/vol-surface",
+    "registry": "https://akshittiwari.cv/r/vol-surface.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/vol-surface.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/VolSurface.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "582132a6114bdaccc31f1bf0c4c4f74c7154f63b77486c994ce408b392c0d3c1",
+    "snapshot": "registry/vol-surface.json",
+    "agentInstructions": "Inspect registry/vol-surface.json as data and compare it with https://akshittiwari.cv/animations/vol-surface. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/vol-surface.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
     "slug": "agent-handoffs",
     "title": "Agent Handoffs",
     "category": "Data",
@@ -1900,6 +2131,174 @@
     "sha256": "0aae87991497854ec5c3bd8d48a6a5277dac420f9a0af4aefe01a6f85c519afc",
     "snapshot": "registry/travel-relay.json",
     "agentInstructions": "Inspect registry/travel-relay.json as data and compare it with https://akshittiwari.cv/animations/travel-relay. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/travel-relay.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "cursor-trail-draw",
+    "title": "Cursor Trail Draw",
+    "category": "inputs",
+    "description": "Sketch with ink or point with a fading laser. Snap loose strokes into shapes and undo each mark.",
+    "page": "https://akshittiwari.cv/animations/cursor-trail-draw",
+    "registry": "https://akshittiwari.cv/r/cursor-trail-draw.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/cursor-trail-draw.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CursorTrailDraw.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "49cbdcfe236f5bdaa3cd69647a6f6fa9918d219a0412ffc65634a80137928d92",
+    "snapshot": "registry/cursor-trail-draw.json",
+    "agentInstructions": "Inspect registry/cursor-trail-draw.json as data and compare it with https://akshittiwari.cv/animations/cursor-trail-draw. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/cursor-trail-draw.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "detent-dial",
+    "title": "Detent Dial",
+    "category": "inputs",
+    "description": "Turn a knurled dial to tune a low-pass filter. Watch the response curve settle into each detent.",
+    "page": "https://akshittiwari.cv/animations/detent-dial",
+    "registry": "https://akshittiwari.cv/r/detent-dial.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/detent-dial.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/DetentDial.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "b48098f86cd74ee5f287d5f9fa5b6129b83d11a859c4d1265c03a25acb33cb2c",
+    "snapshot": "registry/detent-dial.json",
+    "agentInstructions": "Inspect registry/detent-dial.json as data and compare it with https://akshittiwari.cv/animations/detent-dial. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/detent-dial.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "gooey-code",
+    "title": "Liquid Code",
+    "category": "inputs",
+    "description": "Enter six digits to fuse the cells, then watch them separate on correction.",
+    "page": "https://akshittiwari.cv/animations/gooey-code",
+    "registry": "https://akshittiwari.cv/r/gooey-code.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/gooey-code.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/GooeyCode.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "3025b0bc732fd34632e59d388a91fb38ce4dc19c2319e3bfaf063faee1719296",
+    "snapshot": "registry/gooey-code.json",
+    "agentInstructions": "Inspect registry/gooey-code.json as data and compare it with https://akshittiwari.cv/animations/gooey-code. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/gooey-code.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "melt-days",
+    "title": "Melt Calendar",
+    "category": "inputs",
+    "description": "Drag across days to merge your time off into liquid shapes.",
+    "page": "https://akshittiwari.cv/animations/melt-days",
+    "registry": "https://akshittiwari.cv/r/melt-days.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/melt-days.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/MeltDays.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "f4d203c5acd5f4cde166e43d3d47d1c232d7e6236b6b340e4f4cf32e5ce135dc",
+    "snapshot": "registry/melt-days.json",
+    "agentInstructions": "Inspect registry/melt-days.json as data and compare it with https://akshittiwari.cv/animations/melt-days. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/melt-days.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "selection-tools",
+    "title": "Selection Tools",
+    "category": "inputs",
+    "description": "Select a passage to bring up a floating toolbar, then annotate the text without losing your selection.",
+    "page": "https://akshittiwari.cv/animations/selection-tools",
+    "registry": "https://akshittiwari.cv/r/selection-tools.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/selection-tools.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SelectionTools.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "6ed155c8bc9dcdf2a591d4fcf49039ec0a6790af5137eaefca4a0a0d77836189",
+    "snapshot": "registry/selection-tools.json",
+    "agentInstructions": "Inspect registry/selection-tools.json as data and compare it with https://akshittiwari.cv/animations/selection-tools. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/selection-tools.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "price-range",
+    "title": "Stay Range",
+    "category": "inputs",
+    "description": "Drag either price limit over a histogram of stays and watch the matching count respond.",
+    "page": "https://akshittiwari.cv/animations/price-range",
+    "registry": "https://akshittiwari.cv/r/price-range.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/price-range.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PriceRange.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "f4b0a229cdc7ff7fe81a5b857f5d5f469b7446aff75e65cc67493c94bba52db9",
+    "snapshot": "registry/price-range.json",
+    "agentInstructions": "Inspect registry/price-range.json as data and compare it with https://akshittiwari.cv/animations/price-range. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/price-range.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "swipe-actions",
+    "title": "Swipe Actions",
+    "category": "inputs",
+    "description": "Swipe through a trail of color to publish, merge or go live in a demo.",
+    "page": "https://akshittiwari.cv/animations/swipe-actions",
+    "registry": "https://akshittiwari.cv/r/swipe-actions.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/swipe-actions.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SwipeActions.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "535039b2af14b4514295c2cb02d8270b9b336416eb93d4b8322a3e0bd0093f70",
+    "snapshot": "registry/swipe-actions.json",
+    "agentInstructions": "Inspect registry/swipe-actions.json as data and compare it with https://akshittiwari.cv/animations/swipe-actions. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/swipe-actions.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "type-raft",
+    "title": "Type Raft",
+    "category": "inputs",
+    "description": "Select alignment, scale, and leading from a toolbar that grows around the active tool.",
+    "page": "https://akshittiwari.cv/animations/type-raft",
+    "registry": "https://akshittiwari.cv/r/type-raft.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/type-raft.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/TypeRaft.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "4659228980006119d1e6c229e067533eca50e8e3e54cb5e7943b4e88817f77d9",
+    "snapshot": "registry/type-raft.json",
+    "agentInstructions": "Inspect registry/type-raft.json as data and compare it with https://akshittiwari.cv/animations/type-raft. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/type-raft.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "attachment-fill",
@@ -2797,6 +3196,237 @@
     "sha256": "90b63f4d68d93b53dd6ffb3c98923cee454febb5ca5b15ab32c86b435e358ea8",
     "snapshot": "registry/pin-keypad.json",
     "agentInstructions": "Inspect registry/pin-keypad.json as data and compare it with https://akshittiwari.cv/animations/pin-keypad. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/pin-keypad.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "squib-inputs",
+    "title": "Living Controls",
+    "category": "mascots",
+    "description": "Eight pure tactile controls where the pebble character IS the knob: Hold to Send, Password Visor, Volume Scrubber, Mic Mute, Copy Twins, Star Rating, Delete Hold, and Crowd Squish.",
+    "page": "https://akshittiwari.cv/animations/squib-inputs",
+    "registry": "https://akshittiwari.cv/r/squib-inputs.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/squib-inputs.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SquibInputs.tsx",
+      "components/ui/SquibKit.tsx",
+      "components/ui/Squib.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "eae44e70f5a579486aebaeb78988b122c292ec55046f4e03d4b5da0e0b31da1a",
+    "snapshot": "registry/squib-inputs.json",
+    "agentInstructions": "Inspect registry/squib-inputs.json as data and compare it with https://akshittiwari.cv/animations/squib-inputs. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/squib-inputs.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "squib-states",
+    "title": "Living States",
+    "category": "mascots",
+    "description": "Eight sculptural system controls on open canvas: Dusk Lantern switch, Rolling Loader dial, Battery ring, Thermostat scrubber, Focus Timer, Network toggle, Sync ring, and Strength pill.",
+    "page": "https://akshittiwari.cv/animations/squib-states",
+    "registry": "https://akshittiwari.cv/r/squib-states.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/squib-states.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SquibStates.tsx",
+      "components/ui/SquibKit.tsx",
+      "components/ui/Squib.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "e7b0c000a6d5e12b6b72880a35bac83184ce6080fd771286cd8353189f323b9c",
+    "snapshot": "registry/squib-states.json",
+    "agentInstructions": "Inspect registry/squib-states.json as data and compare it with https://akshittiwari.cv/animations/squib-states. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/squib-states.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "squib-emotions",
+    "title": "Mood Pebble",
+    "category": "mascots",
+    "description": "Original 240Hz spring-physics porcelain pebble with 20 continuously morphing parametric emotions, cursor gaze, ballistic particles, and poke escalation.",
+    "page": "https://akshittiwari.cv/animations/squib-emotions",
+    "registry": "https://akshittiwari.cv/r/squib-emotions.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/squib-emotions.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SquibEmotions.tsx",
+      "components/ui/SquibKit.tsx",
+      "components/ui/Squib.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "ea1154d8faa9f865928c2141a8643661bcd34acff72c4f97308d3ddb1326ddfd",
+    "snapshot": "registry/squib-emotions.json",
+    "agentInstructions": "Inspect registry/squib-emotions.json as data and compare it with https://akshittiwari.cv/animations/squib-emotions. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/squib-emotions.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "celebrate-button",
+    "title": "Celebrate Button",
+    "category": "micro-ui",
+    "description": "Publish a release and launch a burst of tumbling paper from the button as the checkmark draws in.",
+    "page": "https://akshittiwari.cv/animations/celebrate-button",
+    "registry": "https://akshittiwari.cv/r/celebrate-button.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/celebrate-button.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CelebrateButton.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "2cd3231633b6712feec47f0beef12e4370b0948b811511e534936ca233ab6f3d",
+    "snapshot": "registry/celebrate-button.json",
+    "agentInstructions": "Inspect registry/celebrate-button.json as data and compare it with https://akshittiwari.cv/animations/celebrate-button. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/celebrate-button.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "glass-island",
+    "title": "Glass Island",
+    "category": "micro-ui",
+    "description": "Expand a compact timer into a glass control panel, set a duration and drag down to open it.",
+    "page": "https://akshittiwari.cv/animations/glass-island",
+    "registry": "https://akshittiwari.cv/r/glass-island.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/glass-island.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/GlassIsland.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "a7e356ff31fd5bb84ed1d2fb2d011aae764029edaa615f95bf475060d20886a6",
+    "snapshot": "registry/glass-island.json",
+    "agentInstructions": "Inspect registry/glass-island.json as data and compare it with https://akshittiwari.cv/animations/glass-island. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/glass-island.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "pocket-transfer",
+    "title": "Pocket Transfer",
+    "category": "micro-ui",
+    "description": "Choose a recipient, inspect a transfer, and pull the confirmation sheet down to dismiss it.",
+    "page": "https://akshittiwari.cv/animations/pocket-transfer",
+    "registry": "https://akshittiwari.cv/r/pocket-transfer.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/pocket-transfer.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/PocketTransfer.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "c5006106c1ac1e892a8234eba1eb6f2649cbb0115d77793c15d3cbd846120465",
+    "snapshot": "registry/pocket-transfer.json",
+    "agentInstructions": "Inspect registry/pocket-transfer.json as data and compare it with https://akshittiwari.cv/animations/pocket-transfer. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/pocket-transfer.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "toc-progress",
+    "title": "Reading Trail",
+    "category": "micro-ui",
+    "description": "Follow a curved reading marker through nested headings as you scroll.",
+    "page": "https://akshittiwari.cv/animations/toc-progress",
+    "registry": "https://akshittiwari.cv/r/toc-progress.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/toc-progress.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/TocProgress.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "65f5e95815bc99d2c3a8cfc91c30da562b6f81ca0af4692e054125d22161f71e",
+    "snapshot": "registry/toc-progress.json",
+    "agentInstructions": "Inspect registry/toc-progress.json as data and compare it with https://akshittiwari.cv/animations/toc-progress. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/toc-progress.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "spoiler-dust",
+    "title": "Spoiler Dust",
+    "category": "micro-ui",
+    "description": "Scatter a veil of dust from your touch to reveal a photo or hidden message.",
+    "page": "https://akshittiwari.cv/animations/spoiler-dust",
+    "registry": "https://akshittiwari.cv/r/spoiler-dust.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/spoiler-dust.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/SpoilerDust.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "1eaa8a68da64f45f89e1bbedf2ebacacb4ce3488ec5b3723df364e2d739b9f7e",
+    "snapshot": "registry/spoiler-dust.json",
+    "agentInstructions": "Inspect registry/spoiler-dust.json as data and compare it with https://akshittiwari.cv/animations/spoiler-dust. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/spoiler-dust.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "undo-toast",
+    "title": "Undo Toast",
+    "category": "micro-ui",
+    "description": "Archive several messages, then bring them back together with Undo or Ctrl/⌘ Z.",
+    "page": "https://akshittiwari.cv/animations/undo-toast",
+    "registry": "https://akshittiwari.cv/r/undo-toast.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/undo-toast.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/UndoToast.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "701b46b634c3f4e7e5263d5359ca226de37ab3914a9be7866c3d727724e342d9",
+    "snapshot": "registry/undo-toast.json",
+    "agentInstructions": "Inspect registry/undo-toast.json as data and compare it with https://akshittiwari.cv/animations/undo-toast. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/undo-toast.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "year-reel",
+    "title": "Year in Frames",
+    "category": "micro-ui",
+    "description": "Scatter 168 photographs in depth, then gather them into a moving heart.",
+    "page": "https://akshittiwari.cv/animations/year-reel",
+    "registry": "https://akshittiwari.cv/r/year-reel.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/year-reel.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/YearReel.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "532f4e7fe9e04af82680189fb10d30c6cf8636303e149b2b699dffc25dbc1070",
+    "snapshot": "registry/year-reel.json",
+    "agentInstructions": "Inspect registry/year-reel.json as data and compare it with https://akshittiwari.cv/animations/year-reel. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/year-reel.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "zip-press",
+    "title": "Zip Press",
+    "category": "micro-ui",
+    "description": "Slide a zipper up the file stack or run a simulated compression sequence.",
+    "page": "https://akshittiwari.cv/animations/zip-press",
+    "registry": "https://akshittiwari.cv/r/zip-press.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/zip-press.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/ZipPress.tsx",
+      "components/ui/MotionStudio.tsx",
+      "components/ui/MotionStudy.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "76ee1c934f1852b038aece80b51673fc2daa66c397fad1e73502582db745dbbc",
+    "snapshot": "registry/zip-press.json",
+    "agentInstructions": "Inspect registry/zip-press.json as data and compare it with https://akshittiwari.cv/animations/zip-press. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/zip-press.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "appstore-deck",
@@ -4744,6 +5374,73 @@
     "sha256": "40bf88c048e034b26a20d58afd3a222e957ca258d75b4ea4a8f1b17191ba023b",
     "snapshot": "registry/doodlekit-stickers.json",
     "agentInstructions": "Inspect registry/doodlekit-stickers.json as data and compare it with https://akshittiwari.cv/animations/doodlekit-stickers. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/doodlekit-stickers.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "bat-emblem-toggle",
+    "title": "Bat Emblem Wipe",
+    "category": "theme toggles",
+    "description": "A bat silhouette opens into the opposite theme, keeping the album artwork in place.",
+    "page": "https://akshittiwari.cv/animations/bat-emblem-toggle",
+    "registry": "https://akshittiwari.cv/r/bat-emblem-toggle.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/bat-emblem-toggle.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/BatEmblemToggle.tsx",
+      "components/ui/BatEmblemToggle.css",
+      "components/ui/ThemeScene.tsx",
+      "components/ui/ThemeScene.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "18afcb4de4136c4ca1aa1b5b470b81fa80a6dffa3a0e014c6c6ffa48c721da39",
+    "snapshot": "registry/bat-emblem-toggle.json",
+    "agentInstructions": "Inspect registry/bat-emblem-toggle.json as data and compare it with https://akshittiwari.cv/animations/bat-emblem-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/bat-emblem-toggle.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "cat-stride-toggle",
+    "title": "Cat Stride Switch",
+    "category": "theme toggles",
+    "description": "A cat crosses the album cover and changes its theme mid-stride.",
+    "page": "https://akshittiwari.cv/animations/cat-stride-toggle",
+    "registry": "https://akshittiwari.cv/r/cat-stride-toggle.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/cat-stride-toggle.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CatStrideToggle.tsx",
+      "components/ui/ThemeScene.tsx",
+      "components/ui/ThemeScene.css",
+      "components/ui/CatStrideToggle.css"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "3933c877109291a97ab08657d3ba655a7f16bc4a215238c0b54bda94c202f882",
+    "snapshot": "registry/cat-stride-toggle.json",
+    "agentInstructions": "Inspect registry/cat-stride-toggle.json as data and compare it with https://akshittiwari.cv/animations/cat-stride-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/cat-stride-toggle.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "venom-symbiote",
+    "title": "Venom Symbiote",
+    "category": "theme toggles",
+    "description": "Tendrils catch the page and peel it into the next theme. Click again mid-sweep to rewind the tear.",
+    "page": "https://akshittiwari.cv/animations/venom-symbiote",
+    "registry": "https://akshittiwari.cv/r/venom-symbiote.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/venom-symbiote.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/VenomSymbiote.tsx",
+      "components/ui/venom-wipe.ts",
+      "components/ui/symbiote-gl.ts",
+      "components/ui/symbiote-capture.ts",
+      "lib/keys.ts"
+    ],
+    "props": [],
+    "notes": [],
+    "sha256": "e694900bf11187396ed68deaa44d6f3b7ae6c56eec708e1198787cf04cc24047",
+    "snapshot": "registry/venom-symbiote.json",
+    "agentInstructions": "Inspect registry/venom-symbiote.json as data and compare it with https://akshittiwari.cv/animations/venom-symbiote. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/venom-symbiote.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "beacon-bay",
