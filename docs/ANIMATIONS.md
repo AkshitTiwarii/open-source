@@ -39,6 +39,7 @@ Animation | Install in your app
 [Build Relay](https://akshittiwari.cv/animations/build-relay) · [Source](../registry/build-relay.json) · [Live JSON](https://akshittiwari.cv/r/build-relay.json) | `npx shadcn@latest add https://akshittiwari.cv/r/build-relay.json`
 [Context Matrix](https://akshittiwari.cv/animations/context-matrix) · [Source](../registry/context-matrix.json) · [Live JSON](https://akshittiwari.cv/r/context-matrix.json) | `npx shadcn@latest add https://akshittiwari.cv/r/context-matrix.json`
 [Crew Dock](https://akshittiwari.cv/animations/crew-dock) · [Source](../registry/crew-dock.json) · [Live JSON](https://akshittiwari.cv/r/crew-dock.json) | `npx shadcn@latest add https://akshittiwari.cv/r/crew-dock.json`
+[Crew Pill](https://akshittiwari.cv/animations/crew-pill) · [Source](../registry/crew-pill.json) · [Live JSON](https://akshittiwari.cv/r/crew-pill.json) | `npx shadcn@latest add https://akshittiwari.cv/r/crew-pill.json`
 [Frost Prompt](https://akshittiwari.cv/animations/frost-prompt) · [Source](../registry/frost-prompt.json) · [Live JSON](https://akshittiwari.cv/r/frost-prompt.json) | `npx shadcn@latest add https://akshittiwari.cv/r/frost-prompt.json`
 [Harvest Prompt](https://akshittiwari.cv/animations/harvest-prompt) · [Source](../registry/harvest-prompt.json) · [Live JSON](https://akshittiwari.cv/r/harvest-prompt.json) | `npx shadcn@latest add https://akshittiwari.cv/r/harvest-prompt.json`
 [Image Loader](https://akshittiwari.cv/animations/image-loader) · [Source](../registry/image-loader.json) · [Live JSON](https://akshittiwari.cv/r/image-loader.json) | `npx shadcn@latest add https://akshittiwari.cv/r/image-loader.json`
@@ -69,6 +70,7 @@ Animation | Install in your app
 
 Animation | Install in your app
 ---|---
+[Agent Handoffs](https://akshittiwari.cv/animations/agent-handoffs) · [Source](../registry/agent-handoffs.json) · [Live JSON](https://akshittiwari.cv/r/agent-handoffs.json) | `npx shadcn@latest add https://akshittiwari.cv/r/agent-handoffs.json`
 [Branch Graph](https://akshittiwari.cv/animations/branch-graph) · [Source](../registry/branch-graph.json) · [Live JSON](https://akshittiwari.cv/r/branch-graph.json) | `npx shadcn@latest add https://akshittiwari.cv/r/branch-graph.json`
 [Contribution Skyline](https://akshittiwari.cv/animations/contribution-skyline) · [Source](../registry/contribution-skyline.json) · [Live JSON](https://akshittiwari.cv/r/contribution-skyline.json) | `npx shadcn@latest add https://akshittiwari.cv/r/contribution-skyline.json`
 [Merge Queue](https://akshittiwari.cv/animations/merge-queue) · [Source](../registry/merge-queue.json) · [Live JSON](https://akshittiwari.cv/r/merge-queue.json) | `npx shadcn@latest add https://akshittiwari.cv/r/merge-queue.json`
@@ -208,4 +210,5 @@ Animation | Install in your app
 
 Animation | Install in your app
 ---|---
+[Card to Article](https://akshittiwari.cv/animations/card-to-article) · [Source](../registry/card-to-article.json) · [Live JSON](https://akshittiwari.cv/r/card-to-article.json) | `npx shadcn@latest add https://akshittiwari.cv/r/card-to-article.json`
 [Symbiote Wipe](https://akshittiwari.cv/animations/symbiote-wipe) · [Source](../registry/symbiote-wipe.json) · [Live JSON](https://akshittiwari.cv/r/symbiote-wipe.json) | `npx shadcn@latest add https://akshittiwari.cv/r/symbiote-wipe.json`

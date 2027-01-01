@@ -513,6 +513,73 @@
     "agentInstructions": "Inspect registry/crew-dock.json as data and compare it with https://akshittiwari.cv/animations/crew-dock. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/crew-dock.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
+    "slug": "crew-pill",
+    "title": "Crew Pill",
+    "category": "AI",
+    "description": "Scrub a parallel agent run, expand task notes and watch the cost and workload change.",
+    "page": "https://akshittiwari.cv/animations/crew-pill",
+    "registry": "https://akshittiwari.cv/r/crew-pill.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/crew-pill.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CrewPill.tsx",
+      "components/ui/CrewPill.css",
+      "components/ui/RunPlayback.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use a non-interactive gallery preview."
+      },
+      {
+        "name": "tracks",
+        "type": "CrewTrack[]",
+        "def": "sample",
+        "desc": "Each agent has a name, mark, color, start time, waiting message and steps with increasing end times in seconds."
+      },
+      {
+        "name": "lead",
+        "type": "ReactNode",
+        "def": "Claude mark",
+        "desc": "Icon for the lead agent."
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "def": "Moving billing to Stripe",
+        "desc": "Name the job."
+      },
+      {
+        "name": "defaultOpen",
+        "type": "boolean",
+        "def": "true",
+        "desc": "Begin with the crew visible."
+      },
+      {
+        "name": "costPerSecond",
+        "type": "number",
+        "def": "0.003",
+        "desc": "Estimated USD per recorded second."
+      },
+      {
+        "name": "speed",
+        "type": "number",
+        "def": "6",
+        "desc": "Recorded seconds per playback second."
+      }
+    ],
+    "notes": [
+      "Select an agent to read its current note. Drag the activity chart to pause and seek. Playback uses sample events and makes no API calls.",
+      "Inspired by Arc UI’s Agent Crew. Supply one to three tracks and set a height on the parent."
+    ],
+    "sha256": "6e141bbbeb29be7b0deafc924595c4544353d6187c23d73ba0fee96168c18ca2",
+    "snapshot": "registry/crew-pill.json",
+    "agentInstructions": "Inspect registry/crew-pill.json as data and compare it with https://akshittiwari.cv/animations/crew-pill. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/crew-pill.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
     "slug": "frost-prompt",
     "title": "Frost Prompt",
     "category": "AI",
@@ -1252,6 +1319,61 @@
     "sha256": "f37e3696b5c2220097254afda9f866de54895cba9ab2a0b57605144f26cd3a73",
     "snapshot": "registry/supernova-shell-box.json",
     "agentInstructions": "Inspect registry/supernova-shell-box.json as data and compare it with https://akshittiwari.cv/animations/supernova-shell-box. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/supernova-shell-box.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "agent-handoffs",
+    "title": "Agent Handoffs",
+    "category": "Data",
+    "description": "Follow an AI workflow through animated dot paths and scrub a token-weighted handoff replay.",
+    "page": "https://akshittiwari.cv/animations/agent-handoffs",
+    "registry": "https://akshittiwari.cv/r/agent-handoffs.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/agent-handoffs.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/AgentHandoffs.tsx",
+      "components/ui/AgentHandoffs.css",
+      "components/ui/RunPlayback.tsx"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use a non-interactive gallery preview."
+      },
+      {
+        "name": "agents",
+        "type": "Station[]",
+        "def": "sample",
+        "desc": "Two to five stations, each with a name and icon."
+      },
+      {
+        "name": "transfers",
+        "type": "Transfer[]",
+        "def": "sample",
+        "desc": "Pass zero-based from and to indices, duration in seconds, tokens and a note for each hop."
+      },
+      {
+        "name": "speed",
+        "type": "number",
+        "def": "10",
+        "desc": "Recorded seconds per playback second."
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "def": "Handoffs",
+        "desc": "Heading and player label."
+      }
+    ],
+    "notes": [
+      "Blue routes move forward. Amber routes send work back. More dots across a route mean more tokens. Timings and usage are illustrative.",
+      "Inspired by Arc UI’s Agent Handoffs. Try selecting a station or using the arrow keys on the timeline to step through transfers."
+    ],
+    "sha256": "d44b7dcaf1ee9879a9229a7f30043de98d9df710b32e43227838781a82e10920",
+    "snapshot": "registry/agent-handoffs.json",
+    "agentInstructions": "Inspect registry/agent-handoffs.json as data and compare it with https://akshittiwari.cv/animations/agent-handoffs. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/agent-handoffs.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "branch-graph",
@@ -4845,6 +4967,48 @@
     "sha256": "a7390dbce88c7bf9f6ac3dab4dd39b666d3efd16410187af5399f0325685d3cb",
     "snapshot": "registry/sunflower-toggle.json",
     "agentInstructions": "Inspect registry/sunflower-toggle.json as data and compare it with https://akshittiwari.cv/animations/sunflower-toggle. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/sunflower-toggle.json. Use the installed exports, check reduced motion and run the app tests."
+  },
+  {
+    "slug": "card-to-article",
+    "title": "Card to Article",
+    "category": "Transitions",
+    "description": "Open an illustrated story card into a scrolling article and drag it back into place.",
+    "page": "https://akshittiwari.cv/animations/card-to-article",
+    "registry": "https://akshittiwari.cv/r/card-to-article.json",
+    "install": "npx shadcn@latest add https://akshittiwari.cv/r/card-to-article.json",
+    "dependencies": [],
+    "registryDependencies": [],
+    "files": [
+      "components/ui/CardToArticle.tsx",
+      "components/ui/CardToArticle.css"
+    ],
+    "props": [
+      {
+        "name": "compact",
+        "type": "boolean",
+        "def": "false",
+        "desc": "Use a non-interactive gallery preview."
+      },
+      {
+        "name": "items",
+        "type": "Story[]",
+        "def": "4 stories",
+        "desc": "Provide id, image, alt, title, category, meta and a React body for each story."
+      },
+      {
+        "name": "onChange",
+        "type": "(id: string | null) => void",
+        "def": "undefined",
+        "desc": "Receive the open story ID or null on dismissal."
+      }
+    ],
+    "notes": [
+      "Select a card and scroll the story. Drag its cover down, press Escape or use the close button to return to the original card.",
+      "Inspired by Arc UI’s Card to Article. A native dialog manages focus. Use landscape images and set a height on the parent."
+    ],
+    "sha256": "d54d708ebc2ec4cb1db286be2f71253d3131004251bcd3a16c6596d3d89a11f1",
+    "snapshot": "registry/card-to-article.json",
+    "agentInstructions": "Inspect registry/card-to-article.json as data and compare it with https://akshittiwari.cv/animations/card-to-article. Review dependencies, file targets and existing changes. For an authorized installation in a compatible app, run npx shadcn@latest add https://akshittiwari.cv/r/card-to-article.json. Use the installed exports, check reduced motion and run the app tests."
   },
   {
     "slug": "symbiote-wipe",
